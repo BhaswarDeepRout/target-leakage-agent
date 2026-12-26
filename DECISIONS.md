@@ -157,6 +157,13 @@ For reference only, also run a larger untrained model (Qwen3-8B, 4-bit). It does
 | 26 Dec 2026 | Hotel: `adults`, `children`, `meal`, `country`, `assigned_room_type` and `required_car_parking_spaces` moved from honest to unclear. Found by the project owner. Both AI readers had missed them. | The paper names the first five in the same passage. None of the 7,416 bookings with a parking space was cancelled or a no-show. |
 | 26 Dec 2026 | **One label audit**, run once, before any agent or rival. It covers every honest column of test B and every base-table column that is honest at the table's first prediction moment. A hit is a single value, a blank, or "not blank" that covers at least 1% of rows and has one outcome in at least 99% of them. A hit that chance explains (one-sided binomial p of 0.001 or more at the table's own outcome rate) stays as it is. For every other hit the source is read again, and the column becomes unclear unless the source rules out late filling. The audit only moves columns to unclear, and every hit is logged in `results/label_audit.json`. | Two AI readers can agree and both be wrong. The cutoffs were written before the audit ran. |
 | 26 Dec 2026 | Column notes: each note describes its own column only. Modelling advice that states the verdict is removed and logged in `results/note_changes.json`. | A note must not hand the agent the answer or another column's text. |
+| 27 Dec 2026 | **All rows dated 27 Dec 2026 were added after seeing the Milestone 2 development results, and before any training.** The project owner made these changes to the plan. | So that readers can tell them from rules fixed before any result. |
+| 27 Dec 2026 | A second kind of case, the **plain case**: real columns only, the published note only, no timing sentence and no log. 100 development cases as a separate slice, about 40% of training cases, and 10 per table in test A as a separate slice. The main number stays the average over the original kind of case. This is not one of the two "harder versions". | Every Milestone 2 case says somewhere when a column was filled in, or shows it in the values. Real tables in test B have no logs and few timing notes, so there the agent must judge from what a column means. |
+| 27 Dec 2026 | The question limit is 12, **or the number of columns plus 2 if that is larger**. | With 12 questions a real table of 20 columns could not be checked in full. This also gives 13 questions in the existing cases with 11 columns. |
+| 27 Dec 2026 | New **rival 6, the meaning matcher**: a small sentence embedding model matches the goal, notes and log events by meaning, and feeds the matches into rivals 2 and 3. It is tuned on train tables only. | Rivals 1 to 3 compare shared words, so they could lose only because of wording. |
+| 27 Dec 2026 | On test A the agent must beat **every** rival, not only the best one on development. | Rules lead on the 5 development tables, but LightGBM leads over all 22 train and development tables. |
+| 27 Dec 2026 | The test A wordings are written and frozen with a checksum before any training, by a sub-agent that sees only the timeline cards. | Nobody can then fit them to a trained model or to the training wordings. |
+| 27 Dec 2026 | The Milestone 2 stop conditions apply again, to each development slice on its own: rival 1, 2, 3 or 6 at 0.85 or more, or the untrained model at 0.80 or more. Work also stops if **every** rival scores below 0.35 on the plain slice. | A slice that is too easy needs no agent. A slice that nobody can score on may have labels that cannot be guessed from the notes. |
 
 ## Outcomes and cutoffs
 
@@ -256,3 +263,31 @@ The other 22 tables keep the moments on their timeline cards. A case at a later 
 - Intervals resample whole development tables (10,000 draws). With 5 tables they are rough.
 - **Flip scores are reported separately** for planted and original columns. In development only the two crash tables have original columns that flip.
 - Test A and test B data are not opened in this milestone.
+
+## Milestone 3 rules
+
+Written on 27 December 2026, after the Milestone 2 development results and **before any plain case was built and before any training**.
+
+### Plain cases
+
+- **Columns:** real columns with their original names and unchanged values, labelled by the timeline card. Unclear columns stay out. 9 to 20 columns. A table with fewer than 9 usable columns shows what it has.
+- **Note:** the published description, cut at 300 characters. Nothing is added. A column without one says "no description".
+- **Log:** none, so `filled_when` always says "no log".
+- **Moment:** the words on the timeline card. The added second moments of one-moment tables are not used, because their cards do not contain them.
+- **Leaks:** about 30% of cases have none. The others have at least one, as many as the draw gives. The outcome's own columns appear in at most 1 case in 8.
+- **Pairs:** half of the cases of a table with two or more moments come in early and late pairs where at least one column flips. One-moment tables cannot have pairs.
+- **Development:** 20 cases for each of the 5 tables. The 300 existing cases keep their contents, checked by a checksum of every goal, name, value, note, log and answer.
+- **Training cap: no real column appears in more than 40 plain cases of one training set.** The train tables have only 239 usable real columns. If the cap leaves too few plain cases for 40% of the training set, the set shrinks. The cap is not raised.
+- Plain scores are always reported apart from the original cases, never averaged with them.
+
+### Rivals on two kinds of case
+
+- An investigator can see which kind a case is, because plain cases have no log at all. So each rival is fitted for each kind, on train tables only. For plain cases it may learn from plain training cases alone or from both kinds, whichever scores better on train tables held out in turn.
+- Rival 6 tries the meaning features in rules and in LightGBM, and keeps the version that scores better on held-out train tables.
+- The untrained model runs with the same prompts as in Milestone 2, except for the new question limit.
+
+### Shortcut checks on plain cases
+
+- **Without the goal:** runs on the columns that flip. Few real columns flip in development, so it says little there.
+- **Style, position and name length:** runs with the same limit of 0.60. Names and notes are real, so a high value cannot be repaired by rewording. It is reported.
+- **Planted or real:** cannot apply, because nothing is planted.
