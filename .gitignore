@@ -7,14 +7,14 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Raw data (kept outside the repo)
-data/
-leakdata/
+/data/
+/leakdata/
 *.parquet
 *.arff
 
 # Model weights and checkpoints
-models/
-checkpoints/
+/models/
+/checkpoints/
 *.safetensors
 *.gguf
 *.bin
