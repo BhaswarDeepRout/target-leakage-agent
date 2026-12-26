@@ -15,6 +15,7 @@ def cell(text):
 
 
 info, tables = read("configs/tables.json"), read("results/tables.json")
+audit = read("results/label_audit.json")
 cards, labels, agreement = read("configs/timeline_cards.json"), read("configs/test_b_labels.json"), read("results/label_agreement.json")
 out = ["""# Data and models
 
@@ -67,6 +68,8 @@ for key, label in (("base", "Base tables"), ("test_b", "Test B"), ("all", "All")
 out.append("""
 An answer is "before", "after" or "unclear" for one column at one prediction moment. Both readings are kept in `results/label_check.json`.
 
+After this check, the project owner found six hotel columns that both readers had wrongly called honest, and one label audit moved more columns to unclear. See [TEST_B_LABELS.md](TEST_B_LABELS.md).
+
 ## Models
 
 None yet.
@@ -86,8 +89,13 @@ Every column of every real test table, with the prediction moment and the source
 - **Honest:** known at the prediction moment.
 - **Unclear:** the source does not settle it. These columns are hidden from the agent and every rival.
 
-Both readings were done by AI models, not by people. No scan, rival or model has been run on these tables. Text in brackets is a factual note where the source gives no description.
-"""]
+Both readings were done by AI models, not by people. No rival or model has been run on these tables.
+
+## What both readers missed
+
+Two AI readers can agree and both be wrong. Both called six hotel columns honest: `adults`, `children`, `meal`, `country`, `assigned_room_type` and `required_car_parking_spaces`. **The project owner, a person, found them** by reading the paper again and checking the data. The paper names the first five in one passage, because guests change such details at check-in. None of the 7,416 bookings with a parking space was cancelled or a no-show. All six are now unclear and hidden.
+
+That led to one label audit over every honest column here and every base-table column that is honest at the first prediction moment. It looks for a value or a blank that almost always goes with one outcome, and rereads the source for each hit. It can only move a column to unclear. """ + f"It checked {audit['columns_checked']} columns, reread {audit['columns_reread']} and moved {audit['columns_moved']}, {sum(1 for t, c in {(h['table'], h['column']) for h in audit['hits'] if h['decision'] == 'moved to unclear'} if t in labels)} of them in test B. The audit was decided by an AI model. Every hit, including those that stay, is in `results/label_audit.json`.\n"]
 for n, t in labels.items():
     page += [f"\n## {info[n]['title']}\n", f"- **Source:** {info[n]['documentation']} ({info[n]['licence']})",
              f"- **Predict:** {t['outcome']}", f"- **Moment:** {t['moment']}\n", "| Label | Columns | Source text | Why |", "|---|---|---|---|"]

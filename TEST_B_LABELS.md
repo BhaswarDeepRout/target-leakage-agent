@@ -6,7 +6,13 @@ Every column of every real test table, with the prediction moment and the source
 - **Honest:** known at the prediction moment.
 - **Unclear:** the source does not settle it. These columns are hidden from the agent and every rival.
 
-Both readings were done by AI models, not by people. No scan, rival or model has been run on these tables. Text in brackets is a factual note where the source gives no description.
+Both readings were done by AI models, not by people. No rival or model has been run on these tables.
+
+## What both readers missed
+
+Two AI readers can agree and both be wrong. Both called six hotel columns honest: `adults`, `children`, `meal`, `country`, `assigned_room_type` and `required_car_parking_spaces`. **The project owner, a person, found them** by reading the paper again and checking the data. The paper names the first five in one passage, because guests change such details at check-in. None of the 7,416 bookings with a parking space was cancelled or a no-show. All six are now unclear and hidden.
+
+That led to one label audit over every honest column here and every base-table column that is honest at the first prediction moment. It looks for a value or a blank that almost always goes with one outcome, and rereads the source for each hit. It can only move a column to unclear. It checked 571 columns, reread 41 and moved 14, 0 of them in test B. The audit was decided by an AI model. Every hit, including those that stay, is in `results/label_audit.json`.
 
 
 ## Bank marketing
@@ -22,7 +28,7 @@ Both readings were done by AI models, not by people. No scan, rival or model has
 | unclear | `cons.price.idx` | consumer price index - monthly indicator (numeric) | the two readings differ and the source does not settle it |
 | unclear | `cons.conf.idx` | consumer confidence index - monthly indicator (numeric) | the two readings differ and the source does not settle it |
 | unclear | `nr.employed` | number of employees - quarterly indicator (numeric) | the two readings differ and the source does not settle it |
-| honest | `age` | (numeric) | bank client data |
+| honest | `age` | Age (numeric) | bank client data |
 | honest | `job` | type of job (categorical: "admin.","blue-collar","entrepreneur","housemaid","management","retired","self-employed","services","student","technician","unemployed","unknown") | bank client data |
 | honest | `marital` | marital status (categorical: "divorced","married","single","unknown"; note: "divorced" means divorced or widowed) | bank client data |
 | honest | `education` | (categorical: "basic.4y","basic.6y","basic.9y","high.school","illiterate","professional.course","university.degree","unknown") | bank client data |
@@ -67,9 +73,11 @@ Both readings were done by AI models, not by people. No scan, rival or model has
 | leak | `reservation_status_date` | Date at which the last status was set | set at check-out, no-show or cancellation |
 | unclear | `stays_in_weekend_nights` | Number of weekend nights (Saturday or Sunday) the guest stayed or booked to stay at the hotel | "stayed or booked" mixes two times |
 | unclear | `stays_in_week_nights` | Number of week nights (Monday to Friday) the guest stayed or booked to stay at the hotel | "stayed or booked" mixes two times |
+| unclear | `adults`, `children`, `meal`, `country`, `assigned_room_type` | for both of the hotels, the distribution of variables like Adults, Children, StaysInWeekendNights, StaysInWeekNights, Meal, Country and AssignedRoomType is clearly different between non-canceled and canceled bookings | the paper says such details can change at check-in; added after both readers missed it |
 | unclear | `booking_changes` | Number of changes/amendments made to the booking from the moment the booking was entered on the PMS until the moment of check-in or cancellation | the count runs up to check-in, past the day before arrival |
 | unclear | `adr` | Calculated by dividing the sum of all lodging transactions by the total number of staying nights | charges can be added during the stay |
-| honest | `hotel`, `arrival_date_year`, `arrival_date_month`, `arrival_date_week_number`, `arrival_date_day_of_month`, `adults`, `children`, `babies`, `meal`, `country`, `market_segment`, `distribution_channel`, `reserved_room_type`, `assigned_room_type`, `agent`, `company`, `customer_type`, `required_car_parking_spaces`, `total_of_special_requests` | the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date | value as of the day before arrival |
+| unclear | `required_car_parking_spaces` | Number of car parking spaces required by the customer | none of the 7,416 bookings with a space was cancelled or a no-show, and the paper does not say when it is recorded; both readers missed it |
+| honest | `hotel`, `arrival_date_year`, `arrival_date_month`, `arrival_date_week_number`, `arrival_date_day_of_month`, `babies`, `market_segment`, `distribution_channel`, `reserved_room_type`, `agent`, `company`, `customer_type`, `total_of_special_requests` | the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date | value as of the day before arrival |
 | honest | `lead_time` | Number of days that elapsed between the entering date of the booking into the PMS and the arrival date | fixed at booking |
 | honest | `is_repeated_guest` | if the customer profile creation date was prior to the creation date for the booking on the PMS database it was assumed the booking was from a repeated guest | history |
 | honest | `previous_cancellations` | Number of previous bookings that were cancelled by the customer prior to the current booking | history |
@@ -119,39 +127,39 @@ Both readings were done by AI models, not by people. No scan, rival or model has
 
 | Label | Columns | Source text | Why |
 |---|---|---|---|
-| leak | `DepTime` | Actual Departure Time (local time: hhmm) DepDelay Difference in minutes between scheduled and actual departure | recorded on the day of the flight |
-| leak | `DepDelay` | Difference in minutes between scheduled and actual departure time. Early departures show negative numbers. Ana | recorded on the day of the flight |
-| leak | `DepDel15` | Departure Delay Indicator, 15 Minutes or More (1=Yes) Analysis DepartureDelayGroups Departure Delay intervals, | recorded on the day of the flight |
-| leak | `TaxiOut` | Taxi Out Time, in Minutes Analysis WheelsOff Wheels Off Time (local time: hhmm) Arrival Performance WheelsOn W | recorded on the day of the flight |
-| leak | `WheelsOff` | Wheels Off Time (local time: hhmm) Arrival Performance WheelsOn Wheels On Time (local time: hhmm) TaxiIn Taxi  | recorded on the day of the flight |
-| leak | `WheelsOn` | Wheels On Time (local time: hhmm) TaxiIn Taxi In Time, in Minutes Analysis CRSArrTime CRS Arrival Time (local  | recorded on the day of the flight |
-| leak | `TaxiIn` | Taxi In Time, in Minutes Analysis CRSArrTime CRS Arrival Time (local time: hhmm) ArrTime Actual Arrival Time ( | recorded on the day of the flight |
-| leak | `ArrTime` | Actual Arrival Time (local time: hhmm) ArrDelay Difference in minutes between scheduled and actual arrival tim | recorded on the day of the flight |
-| leak | `ArrDelay` | Difference in minutes between scheduled and actual arrival time. Early arrivals show negative numbers. Analysi | recorded on the day of the flight |
-| leak | `ArrDelayMinutes` | Difference in minutes between scheduled and actual arrival time. Early arrivals set to 0. Analysis ArrDel15 Ar | recorded on the day of the flight |
-| leak | `ArrivalDelayGroups` | Arrival Delay intervals, every (15-minutes from 180) Analysis ArrTimeBlk CRS Arrival Time Block, Hourly Interv | recorded on the day of the flight |
-| leak | `ActualElapsedTime` | Elapsed Time of Flight, in Minutes Analysis AirTime Flight Time, in Minutes Analysis Flights Number of Flights | recorded on the day of the flight |
-| leak | `AirTime` | Flight Time, in Minutes Analysis Flights Number of Flights Analysis Distance Distance between airports (miles) | recorded on the day of the flight |
-| leak | `CarrierDelay` | Carrier Delay, in Minutes Analysis WeatherDelay Weather Delay, in Minutes Analysis NASDelay National Air Syste | recorded on the day of the flight |
-| leak | `WeatherDelay` | Weather Delay, in Minutes Analysis NASDelay National Air System Delay, in Minutes Analysis SecurityDelay Secur | recorded on the day of the flight |
-| leak | `NASDelay` | National Air System Delay, in Minutes Analysis SecurityDelay Security Delay, in Minutes Analysis LateAircraftD | recorded on the day of the flight |
-| leak | `SecurityDelay` | Security Delay, in Minutes Analysis LateAircraftDelay Late Aircraft Delay, in Minutes Analysis Gate Return Inf | recorded on the day of the flight |
-| leak | `LateAircraftDelay` | Late Aircraft Delay, in Minutes Analysis Gate Return Information at Origin Airport (Data starts 10/2008) First | recorded on the day of the flight |
-| honest | `Month` | Month Analysis DayofMonth Day of Month DayOfWeek Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airlin | part of the published schedule |
-| honest | `DayofMonth` | Day of Month DayOfWeek Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airline Marketing_Airline_Networ | part of the published schedule |
-| honest | `DayOfWeek` | Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airline Marketing_Airline_Network Unique Marketing Carr | part of the published schedule |
+| leak | `DepTime` | Actual Departure Time (local time: hhmm) | recorded on the day of the flight |
+| leak | `DepDelay` | Difference in minutes between scheduled and actual departure time. Early departures show negative numbers. | recorded on the day of the flight |
+| leak | `DepDel15` | Departure Delay Indicator, 15 Minutes or More (1=Yes) | recorded on the day of the flight |
+| leak | `TaxiOut` | Taxi Out Time, in Minutes | recorded on the day of the flight |
+| leak | `WheelsOff` | Wheels Off Time (local time: hhmm) | recorded on the day of the flight |
+| leak | `WheelsOn` | Wheels On Time (local time: hhmm) | recorded on the day of the flight |
+| leak | `TaxiIn` | Taxi In Time, in Minutes | recorded on the day of the flight |
+| leak | `ArrTime` | Actual Arrival Time (local time: hhmm) | recorded on the day of the flight |
+| leak | `ArrDelay` | Difference in minutes between scheduled and actual arrival time. Early arrivals show negative numbers. | recorded on the day of the flight |
+| leak | `ArrDelayMinutes` | Difference in minutes between scheduled and actual arrival time. Early arrivals set to 0. | recorded on the day of the flight |
+| leak | `ArrivalDelayGroups` | Arrival Delay intervals, every (15-minutes from 180) | recorded on the day of the flight |
+| leak | `ActualElapsedTime` | Elapsed Time of Flight, in Minutes | recorded on the day of the flight |
+| leak | `AirTime` | Flight Time, in Minutes | recorded on the day of the flight |
+| leak | `CarrierDelay` | Carrier Delay, in Minutes | recorded on the day of the flight |
+| leak | `WeatherDelay` | Weather Delay, in Minutes | recorded on the day of the flight |
+| leak | `NASDelay` | National Air System Delay, in Minutes | recorded on the day of the flight |
+| leak | `SecurityDelay` | Security Delay, in Minutes | recorded on the day of the flight |
+| leak | `LateAircraftDelay` | Late Aircraft Delay, in Minutes | recorded on the day of the flight |
+| honest | `Month` | Month | part of the published schedule |
+| honest | `DayofMonth` | Day of Month | part of the published schedule |
+| honest | `DayOfWeek` | Day of Week | part of the published schedule |
 | honest | `Reporting_Airline` | Unique Carrier Code | part of the published schedule |
-| honest | `Origin` | as a category, you get percent of flights that depart from those airports and arrive on time. D gur0 4170q(p10 | part of the published schedule |
-| honest | `OriginState` | Origin Airport, State Code Analysis OriginStateFips Origin Airport, State Fips Analysis OriginStateName Origin | part of the published schedule |
-| honest | `Dest` | as a category, you get percent of flights that depart on time and arrive at those airports. D gur0 4170q(p108r | part of the published schedule |
-| honest | `DestState` | Destination Airport, State Code Analysis DestStateFips Destination Airport, State Fips Analysis DestStateName  | part of the published schedule |
-| honest | `CRSDepTime` | CRS Departure Time (local time: hhmm) DepTime Actual Departure Time (local time: hhmm) DepDelay Difference in  | part of the published schedule |
-| honest | `DepTimeBlk` | CRS Departure Time Block, Hourly Intervals Analysis TaxiOut Taxi Out Time, in Minutes Analysis WheelsOff Wheel | part of the published schedule |
-| honest | `CRSArrTime` | CRS Arrival Time (local time: hhmm) ArrTime Actual Arrival Time (local time: hhmm) ArrDelay Difference in minu | part of the published schedule |
-| honest | `ArrTimeBlk` | CRS Arrival Time Block, Hourly Intervals Analysis Cancellations and Diversions Cancelled Cancelled Flight Indi | part of the published schedule |
-| honest | `CRSElapsedTime` | CRS Elapsed Time of Flight, in Minutes Analysis ActualElapsedTime Elapsed Time of Flight, in Minutes Analysis  | part of the published schedule |
-| honest | `Distance` | Distance between airports (miles) Analysis DistanceGroup Distance Intervals, every 250 Miles, for Flight Segme | part of the published schedule |
-| honest | `DistanceGroup` | Distance Intervals, every 250 Miles, for Flight Segment Analysis Cause of Delay (Data starts 6/2003) CarrierDe | part of the published schedule |
+| honest | `Origin` | Origin Airport | part of the published schedule |
+| honest | `OriginState` | Origin Airport, State Code | part of the published schedule |
+| honest | `Dest` | Destination Airport | part of the published schedule |
+| honest | `DestState` | Destination Airport, State Code | part of the published schedule |
+| honest | `CRSDepTime` | CRS Departure Time (local time: hhmm) | part of the published schedule |
+| honest | `DepTimeBlk` | CRS Departure Time Block, Hourly Intervals | part of the published schedule |
+| honest | `CRSArrTime` | CRS Arrival Time (local time: hhmm) | part of the published schedule |
+| honest | `ArrTimeBlk` | CRS Arrival Time Block, Hourly Intervals | part of the published schedule |
+| honest | `CRSElapsedTime` | CRS Elapsed Time of Flight, in Minutes | part of the published schedule |
+| honest | `Distance` | Distance between airports (miles) | part of the published schedule |
+| honest | `DistanceGroup` | Distance Intervals, every 250 Miles, for Flight Segment | part of the published schedule |
 
 ## Clinical trials first posted in 2015
 
@@ -170,12 +178,10 @@ Both readings were done by AI models, not by people. No scan, rival or model has
 | leak | `results_first_posted` | The date on which summary results information was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded. | results come after the study |
 | leak | `status_verified` | The date on which the responsible party last verified the clinical study information in the entire ClinicalTrials.gov record for the clinical study | changes after registration |
 | unclear | `start_date` | The estimated date on which the clinical study will be open for recruitment of participants, or the actual date on which the first participant was enrolled. | the estimate and the real date are mixed |
-| unclear | `phases` | (phase of the study) | the definition gives no time, and the current record is used |
-| unclear | `sponsor_class` | (type of the lead sponsor) | the definition gives no time, and the current record is used |
+| unclear | `phases`, `sponsor_class`, `has_data_monitoring_committee` | no description in the source | the definition gives no time, and the current record is used |
 | unclear | `sex` | The sex of the participants eligible to participate in the clinical study. | the two readings differ and the source does not settle it |
 | unclear | `minimum_age`, `maximum_age` | The minimum and maximum age of potential participants eligible for the clinical study, provided in relevant units of time. | the two readings differ and the source does not settle it |
 | unclear | `healthy_volunteers` | Indication that participants who do not have a disease or condition, or related conditions or symptoms, under study in the clinical study are permitted to participate in the clinical study. | the two readings differ and the source does not settle it |
-| unclear | `has_data_monitoring_committee` | (whether the study has a data monitoring committee) | the definition gives no time, and the current record is used |
 | honest | `first_submitted` | The date on which the study sponsor or investigator first submitted a study record to ClinicalTrials.gov. | on or before the prediction day |
 | honest | `first_posted` | The date on which the study record was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded. | on or before the prediction day |
 | honest | `allocation` | The method by which participants are assigned to arms in a clinical trial. | the study plan, part of the registration |
@@ -208,7 +214,7 @@ Both readings were done by AI models, not by people. No scan, rival or model has
 | honest | `SBAGuaranteedApproval` | Amount of SBA's loan guaranty | fixed when the loan is approved |
 | honest | `ApprovalDate` | Date the loan was approved | fixed when the loan is approved |
 | honest | `ApprovalFY` | Fiscal year the loan was approved | fixed when the loan is approved |
-| honest | `ProcessingMethod` | Specific processing method loan was approved under. See SOP 50 10 5 for definitions and rules for each processing method. 7(a) Processing Methods: • 7a General = 7AG • 7a with EWCP = 7EW • 7(a) WCP = WCP • Builders Line of Credit (CAPLine) = SGC • Community Advantage Initiative = CAI • Community Advantage International Trade = CAT • Community Advantage RLOC = CAR • Community Advantage Recovery Loan = CRL • Contract Loan Line of Credit (CAPLine) = CTR • Export Express = EXP •  | fixed when the loan is approved |
+| honest | `ProcessingMethod` | Specific processing method loan was approved under. See SOP 50 10 5 for definitions and rules for each processing method. 7(a) Processing Methods: • 7a General = 7AG • 7a with EWCP = 7EW • 7(a) WCP = WCP • Builders Line of Credit (CAPLine) = SGC • Community Advantage Initiative = CAI • Community Advantage International Trade = CAT • Community Advantage RLOC = CAR • Community Advantage Recovery Loan = CRL • Contract Loan Line of Credit (CAPLine) = CTR • Export Express = EXP. | fixed when the loan is approved |
 | honest | `InitialInterestRate` | Initial interest rate - total interest rate (base rate plus spread) at time loan was approved | fixed when the loan is approved |
 | honest | `FixedorVariableInterestInd` | Fixed/variable interest rate indicator | fixed when the loan is approved |
 | honest | `NaicsCode` | North American Industry Classification System (NAICS) code | fixed when the loan is approved |

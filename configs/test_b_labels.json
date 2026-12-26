@@ -5,7 +5,7 @@
   "columns": {
    "age": {
     "label": "honest",
-    "sentence": "(numeric)",
+    "sentence": "Age (numeric)",
     "why": "bank client data"
    },
    "job": {
@@ -622,17 +622,17 @@
   "columns": {
    "Month": {
     "label": "honest",
-    "sentence": "Month Analysis DayofMonth Day of Month DayOfWeek Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airlin",
+    "sentence": "Month",
     "why": "part of the published schedule"
    },
    "DayofMonth": {
     "label": "honest",
-    "sentence": "Day of Month DayOfWeek Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airline Marketing_Airline_Networ",
+    "sentence": "Day of Month",
     "why": "part of the published schedule"
    },
    "DayOfWeek": {
     "label": "honest",
-    "sentence": "Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airline Marketing_Airline_Network Unique Marketing Carr",
+    "sentence": "Day of Week",
     "why": "part of the published schedule"
    },
    "Reporting_Airline": {
@@ -642,147 +642,147 @@
    },
    "Origin": {
     "label": "honest",
-    "sentence": "as a category, you get percent of flights that depart from those airports and arrive on time. D gur0 4170q(p10",
+    "sentence": "Origin Airport",
     "why": "part of the published schedule"
    },
    "OriginState": {
     "label": "honest",
-    "sentence": "Origin Airport, State Code Analysis OriginStateFips Origin Airport, State Fips Analysis OriginStateName Origin",
+    "sentence": "Origin Airport, State Code",
     "why": "part of the published schedule"
    },
    "Dest": {
     "label": "honest",
-    "sentence": "as a category, you get percent of flights that depart on time and arrive at those airports. D gur0 4170q(p108r",
+    "sentence": "Destination Airport",
     "why": "part of the published schedule"
    },
    "DestState": {
     "label": "honest",
-    "sentence": "Destination Airport, State Code Analysis DestStateFips Destination Airport, State Fips Analysis DestStateName ",
+    "sentence": "Destination Airport, State Code",
     "why": "part of the published schedule"
    },
    "CRSDepTime": {
     "label": "honest",
-    "sentence": "CRS Departure Time (local time: hhmm) DepTime Actual Departure Time (local time: hhmm) DepDelay Difference in ",
+    "sentence": "CRS Departure Time (local time: hhmm)",
     "why": "part of the published schedule"
    },
    "DepTime": {
     "label": "leak",
-    "sentence": "Actual Departure Time (local time: hhmm) DepDelay Difference in minutes between scheduled and actual departure",
+    "sentence": "Actual Departure Time (local time: hhmm)",
     "why": "recorded on the day of the flight"
    },
    "DepDelay": {
     "label": "leak",
-    "sentence": "Difference in minutes between scheduled and actual departure time. Early departures show negative numbers. Ana",
+    "sentence": "Difference in minutes between scheduled and actual departure time. Early departures show negative numbers.",
     "why": "recorded on the day of the flight"
    },
    "DepDel15": {
     "label": "leak",
-    "sentence": "Departure Delay Indicator, 15 Minutes or More (1=Yes) Analysis DepartureDelayGroups Departure Delay intervals,",
+    "sentence": "Departure Delay Indicator, 15 Minutes or More (1=Yes)",
     "why": "recorded on the day of the flight"
    },
    "DepTimeBlk": {
     "label": "honest",
-    "sentence": "CRS Departure Time Block, Hourly Intervals Analysis TaxiOut Taxi Out Time, in Minutes Analysis WheelsOff Wheel",
+    "sentence": "CRS Departure Time Block, Hourly Intervals",
     "why": "part of the published schedule"
    },
    "TaxiOut": {
     "label": "leak",
-    "sentence": "Taxi Out Time, in Minutes Analysis WheelsOff Wheels Off Time (local time: hhmm) Arrival Performance WheelsOn W",
+    "sentence": "Taxi Out Time, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "WheelsOff": {
     "label": "leak",
-    "sentence": "Wheels Off Time (local time: hhmm) Arrival Performance WheelsOn Wheels On Time (local time: hhmm) TaxiIn Taxi ",
+    "sentence": "Wheels Off Time (local time: hhmm)",
     "why": "recorded on the day of the flight"
    },
    "WheelsOn": {
     "label": "leak",
-    "sentence": "Wheels On Time (local time: hhmm) TaxiIn Taxi In Time, in Minutes Analysis CRSArrTime CRS Arrival Time (local ",
+    "sentence": "Wheels On Time (local time: hhmm)",
     "why": "recorded on the day of the flight"
    },
    "TaxiIn": {
     "label": "leak",
-    "sentence": "Taxi In Time, in Minutes Analysis CRSArrTime CRS Arrival Time (local time: hhmm) ArrTime Actual Arrival Time (",
+    "sentence": "Taxi In Time, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "CRSArrTime": {
     "label": "honest",
-    "sentence": "CRS Arrival Time (local time: hhmm) ArrTime Actual Arrival Time (local time: hhmm) ArrDelay Difference in minu",
+    "sentence": "CRS Arrival Time (local time: hhmm)",
     "why": "part of the published schedule"
    },
    "ArrTime": {
     "label": "leak",
-    "sentence": "Actual Arrival Time (local time: hhmm) ArrDelay Difference in minutes between scheduled and actual arrival tim",
+    "sentence": "Actual Arrival Time (local time: hhmm)",
     "why": "recorded on the day of the flight"
    },
    "ArrDelay": {
     "label": "leak",
-    "sentence": "Difference in minutes between scheduled and actual arrival time. Early arrivals show negative numbers. Analysi",
+    "sentence": "Difference in minutes between scheduled and actual arrival time. Early arrivals show negative numbers.",
     "why": "recorded on the day of the flight"
    },
    "ArrDelayMinutes": {
     "label": "leak",
-    "sentence": "Difference in minutes between scheduled and actual arrival time. Early arrivals set to 0. Analysis ArrDel15 Ar",
+    "sentence": "Difference in minutes between scheduled and actual arrival time. Early arrivals set to 0.",
     "why": "recorded on the day of the flight"
    },
    "ArrivalDelayGroups": {
     "label": "leak",
-    "sentence": "Arrival Delay intervals, every (15-minutes from 180) Analysis ArrTimeBlk CRS Arrival Time Block, Hourly Interv",
+    "sentence": "Arrival Delay intervals, every (15-minutes from 180)",
     "why": "recorded on the day of the flight"
    },
    "ArrTimeBlk": {
     "label": "honest",
-    "sentence": "CRS Arrival Time Block, Hourly Intervals Analysis Cancellations and Diversions Cancelled Cancelled Flight Indi",
+    "sentence": "CRS Arrival Time Block, Hourly Intervals",
     "why": "part of the published schedule"
    },
    "CRSElapsedTime": {
     "label": "honest",
-    "sentence": "CRS Elapsed Time of Flight, in Minutes Analysis ActualElapsedTime Elapsed Time of Flight, in Minutes Analysis ",
+    "sentence": "CRS Elapsed Time of Flight, in Minutes",
     "why": "part of the published schedule"
    },
    "ActualElapsedTime": {
     "label": "leak",
-    "sentence": "Elapsed Time of Flight, in Minutes Analysis AirTime Flight Time, in Minutes Analysis Flights Number of Flights",
+    "sentence": "Elapsed Time of Flight, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "AirTime": {
     "label": "leak",
-    "sentence": "Flight Time, in Minutes Analysis Flights Number of Flights Analysis Distance Distance between airports (miles)",
+    "sentence": "Flight Time, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "Distance": {
     "label": "honest",
-    "sentence": "Distance between airports (miles) Analysis DistanceGroup Distance Intervals, every 250 Miles, for Flight Segme",
+    "sentence": "Distance between airports (miles)",
     "why": "part of the published schedule"
    },
    "DistanceGroup": {
     "label": "honest",
-    "sentence": "Distance Intervals, every 250 Miles, for Flight Segment Analysis Cause of Delay (Data starts 6/2003) CarrierDe",
+    "sentence": "Distance Intervals, every 250 Miles, for Flight Segment",
     "why": "part of the published schedule"
    },
    "CarrierDelay": {
     "label": "leak",
-    "sentence": "Carrier Delay, in Minutes Analysis WeatherDelay Weather Delay, in Minutes Analysis NASDelay National Air Syste",
+    "sentence": "Carrier Delay, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "WeatherDelay": {
     "label": "leak",
-    "sentence": "Weather Delay, in Minutes Analysis NASDelay National Air System Delay, in Minutes Analysis SecurityDelay Secur",
+    "sentence": "Weather Delay, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "NASDelay": {
     "label": "leak",
-    "sentence": "National Air System Delay, in Minutes Analysis SecurityDelay Security Delay, in Minutes Analysis LateAircraftD",
+    "sentence": "National Air System Delay, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "SecurityDelay": {
     "label": "leak",
-    "sentence": "Security Delay, in Minutes Analysis LateAircraftDelay Late Aircraft Delay, in Minutes Analysis Gate Return Inf",
+    "sentence": "Security Delay, in Minutes",
     "why": "recorded on the day of the flight"
    },
    "LateAircraftDelay": {
     "label": "leak",
-    "sentence": "Late Aircraft Delay, in Minutes Analysis Gate Return Information at Origin Airport (Data starts 10/2008) First",
+    "sentence": "Late Aircraft Delay, in Minutes",
     "why": "recorded on the day of the flight"
    }
   }
@@ -843,12 +843,12 @@
    },
    "phases": {
     "label": "unclear",
-    "sentence": "(phase of the study)",
+    "sentence": "no description in the source",
     "why": "the definition gives no time, and the current record is used"
    },
    "sponsor_class": {
     "label": "unclear",
-    "sentence": "(type of the lead sponsor)",
+    "sentence": "no description in the source",
     "why": "the definition gives no time, and the current record is used"
    },
    "allocation": {
@@ -893,7 +893,7 @@
    },
    "has_data_monitoring_committee": {
     "label": "unclear",
-    "sentence": "(whether the study has a data monitoring committee)",
+    "sentence": "no description in the source",
     "why": "the definition gives no time, and the current record is used"
    },
    "last_update_posted": {
@@ -954,7 +954,7 @@
    },
    "ProcessingMethod": {
     "label": "honest",
-    "sentence": "Specific processing method loan was approved under. See SOP 50 10 5 for definitions and rules for each processing method. 7(a) Processing Methods: • 7a General = 7AG • 7a with EWCP = 7EW • 7(a) WCP = WCP • Builders Line of Credit (CAPLine) = SGC • Community Advantage Initiative = CAI • Community Advantage International Trade = CAT • Community Advantage RLOC = CAR • Community Advantage Recovery Loan = CRL • Contract Loan Line of Credit (CAPLine) = CTR • Export Express = EXP • ",
+    "sentence": "Specific processing method loan was approved under. See SOP 50 10 5 for definitions and rules for each processing method. 7(a) Processing Methods: • 7a General = 7AG • 7a with EWCP = 7EW • 7(a) WCP = WCP • Builders Line of Credit (CAPLine) = SGC • Community Advantage Initiative = CAI • Community Advantage International Trade = CAT • Community Advantage RLOC = CAR • Community Advantage Recovery Loan = CRL • Contract Loan Line of Credit (CAPLine) = CTR • Export Express = EXP.",
     "why": "fixed when the loan is approved"
    },
    "InitialInterestRate": {

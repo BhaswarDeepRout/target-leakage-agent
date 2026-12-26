@@ -205,13 +205,11 @@
    "number_of_existing_stories": 1,
    "number_of_proposed_stories": 1,
    "voluntary_soft_story_retrofit": 1,
-   "estimated_cost": 1,
    "revised_cost": 2,
    "existing_use": 1,
    "existing_units": 1,
    "proposed_use": 1,
    "proposed_units": 1,
-   "plansets": 1,
    "existing_construction_type": 1,
    "proposed_construction_type": 1,
    "site_permit": 1,
@@ -220,7 +218,9 @@
   "unclear": {
    "primary_priority": "may be set or changed after filing",
    "first_construction_document_date": "can come before or after the main permit is issued",
-   "fire_only_permit": "the two readings differ and the source does not settle it"
+   "fire_only_permit": "the two readings differ and the source does not settle it",
+   "estimated_cost": "label audit: 99.8% of blank rows were never completed, so the field may be filled as the permit moves forward.",
+   "plansets": "label audit: Plans are submitted with the application, but almost no blank row was ever completed, so the number may be entered later."
   }
  },
  "norfolk_permits": {
@@ -243,7 +243,6 @@
   "stage": {
    "permit_application_date": 1,
    "permit_issue_date": 2,
-   "permit_type": 1,
    "permit_status": 3,
    "permit_work_type": 1,
    "permit_structure": 1,
@@ -261,7 +260,8 @@
    "permit_total_balance": "running totals with no date",
    "permit_occupancy_required": "timing not documented",
    "inspection_type": "the two readings differ and the source does not settle it",
-   "inspection_status": "the two readings differ and the source does not settle it"
+   "inspection_status": "the two readings differ and the source does not settle it",
+   "permit_type": "label audit: The source describes the type of the permit that was issued, not the one applied for."
   }
  },
  "seattle_events": {
@@ -279,7 +279,6 @@
   "stage": {
    "application_date": 1,
    "permit_status": 2,
-   "permit_type": 1,
    "event_category": 1,
    "event_sub_category": 1,
    "event_start_date": 1,
@@ -289,7 +288,9 @@
    "precinct": 1,
    "attendance": 1
   },
-  "unclear": {}
+  "unclear": {
+   "permit_type": "label audit: The source does not say whether it is set at application or at the decision."
+  }
  },
  "sf_inspections": {
   "outcome": "a second payment notice is sent",
@@ -310,11 +311,9 @@
    }
   ],
   "stage": {
-   "inspection_type_description": 1,
    "battalion": 1,
    "station": 1,
    "inspection_start_date": 1,
-   "inspection_end_date": 1,
    "invoice_date": 2,
    "second_notice_date": 3,
    "final_notice_date": 4,
@@ -332,7 +331,9 @@
    "referral_agency": "timing not documented",
    "fee": "the two readings differ and the source does not settle it",
    "penalty_amount": "the two readings differ and the source does not settle it",
-   "posting_fee": "the two readings differ and the source does not settle it"
+   "posting_fee": "the two readings differ and the source does not settle it",
+   "inspection_end_date": "label audit: The source has no description. Blank end dates almost never lead to a second notice, so the field may be filled later.",
+   "inspection_type_description": "label audit: The source has no description of it."
   }
  },
  "sf_medical_calls": {
@@ -443,8 +444,6 @@
    }
   ],
   "stage": {
-   "sr_type_desc": 1,
-   "sr_department_desc": 1,
    "sr_method_received_desc": 1,
    "sr_status_desc": 2,
    "sr_status_date": 2,
@@ -455,7 +454,10 @@
    "sr_location_county": 1,
    "sr_location_council_district": 1
   },
-  "unclear": {}
+  "unclear": {
+   "sr_type_desc": "label audit: The source says updates may include \"changes to data in SR\", so the type can change later.",
+   "sr_department_desc": "label audit: It follows the request type, which can change later."
+  }
  },
  "austin_code": {
   "outcome": "the complaint becomes a violation case",
@@ -625,13 +627,14 @@
    "closed": 2,
    "coverage": 1,
    "subcoverage": 1,
-   "reason": 1,
-   "subreason": 1,
    "disposition": 2,
    "conclusion": 2,
    "recovery": 2
   },
-  "unclear": {}
+  "unclear": {
+   "reason": "label audit: The source gives no time for it, and a blank never goes with money recovered.",
+   "subreason": "label audit: The source gives no time for it, and a blank never goes with money recovered."
+  }
  },
  "school_funding": {
   "outcome": "the funding request is approved",
@@ -714,7 +717,6 @@
    "usda_rurality": 1,
    "edc": 1,
    "sector": 1,
-   "customer_type": 1,
    "grid_edge": 1,
    "small_business": 1,
    "low_income": 1,
@@ -743,7 +745,8 @@
    "gross_cost": "may be the planned or the final value",
    "total_capital_deployed": "timing not documented",
    "totaltaxrevenuegenerated": "timing not documented",
-   "total_jobs": "timing not documented"
+   "total_jobs": "timing not documented",
+   "customer_type": "label audit: The source does not say when the class is assigned."
   }
  },
  "garment_teams": {
@@ -1340,8 +1343,6 @@
   "stage": {
    "state": 1,
    "country": 1,
-   "reason_for_recall": 1,
-   "distribution_pattern": 1,
    "voluntary_mandated": 1,
    "initial_firm_notification": 1,
    "recall_initiation_date": 1,
@@ -1352,7 +1353,9 @@
    "classification": 2
   },
   "unclear": {
-   "product_quantity": "the two readings differ and the source does not settle it"
+   "product_quantity": "the two readings differ and the source does not settle it",
+   "reason_for_recall": "label audit: The source only says it describes the defect. It does not say the text is written on the day the recall starts.",
+   "distribution_pattern": "label audit: The area is where the product first went, but the source does not say when the text is written."
   }
  },
  "device_clearances": {
@@ -1419,7 +1422,6 @@
    "TOT_EXPER": 1,
    "MINE_EXPER": 1,
    "JOB_EXPER": 1,
-   "OCCUPATION": 1,
    "ACTIVITY": 2,
    "INJURY_SOURCE": 2,
    "INJ_BODY_PART": 2,
@@ -1435,7 +1437,8 @@
    "CAL_YR": "the two readings differ and the source does not settle it",
    "NO_INJURIES": "the two readings differ and the source does not settle it",
    "NATURE_INJURY": "the two readings differ and the source does not settle it",
-   "IMMED_NOTIFY": "the two readings differ and the source does not settle it"
+   "IMMED_NOTIFY": "the two readings differ and the source does not settle it",
+   "OCCUPATION": "label audit: \"No value found\" marks reports with no injured person, which is known only after the accident."
   },
   "settled_by_source": {
    "SUBUNIT": "Description of the subunit code referring to the location within a mine where the accident/injury/illness occurred: (01) Underground; (02) Surface at underground; (03) Strip, quarry, open pit; (04) Auger; (05) Culm bank/refuse pile; (06) Dredge; (12) Other mining; (17) Independent shops or yards; (30) Mill operation/preparation plant; (99) Office workers at mine site.",

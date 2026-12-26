@@ -89,7 +89,10 @@ def test_every_real_column_has_a_label_and_a_sentence_from_the_source(name):
     source = words(NOTES[name]["about"] + " " + " ".join(NOTES[name]["columns"].values()))
     for column, entry in columns.items():
         assert entry["label"] in {"honest", "leak", "unclear"}
-        assert entry["sentence"] and words(entry["sentence"]) in source, column
+        if entry["sentence"] == "no description in the source":
+            assert entry["label"] == "unclear", column
+        else:
+            assert entry["sentence"] and words(entry["sentence"]) in source, column
 
 
 def test_enough_leaky_and_clean_real_tables():
@@ -108,3 +111,68 @@ def test_reduced_file_matches_its_checksum(name):
         header = f.readline()
     assert header.count(",") >= len(TABLES[name]["columns"])
     assert TABLES[name]["rows"] <= 20_000
+
+
+FIELD = re.compile(r"\b\w*[a-z][A-Z][a-z]\w*\b|\b\w+_\w+\b")  # looks like a field name, such as ArrTime or koi_period
+LEFTOVER = re.compile(r"\bAnalys(?:is|i)?\b|\bAna$|\d{4}q\(")  # link text of the flight source page
+ORDINARY = {"ClinicalTrials", "kWh", "minNm", "at_home", "date_submitted"}
+
+
+def run_ons(notes):
+    """Columns whose note holds another field's name, page leftovers or the start of another note."""
+    found = set()
+    for column, note in notes.items():
+        own = re.sub(r"\W|_", "", column).lower()
+        for word in FIELD.findall(note):
+            alias = note == word  # the card table's notes are nothing but the field's older name
+            if re.sub("_", "", word).lower() != own and word not in ORDINARY and not alias:
+                found.add(column)
+        if LEFTOVER.search(note) or any(o != column and len(t) >= 20 and note.find(t[:40]) >= 20 for o, t in notes.items()):
+            found.add(column)
+    return found
+
+
+@pytest.mark.parametrize("name", NOTES)
+def test_no_note_runs_into_another_column(name):
+    assert set(NOTES[name]["columns"]) == set(TABLES[name]["columns"])
+    assert run_ons(NOTES[name]["columns"]) == set()
+
+
+def test_the_run_on_check_catches_the_old_flight_notes():
+    changes = [c for c in read("results/note_changes.json") if c["table"] == "flight_delays"]
+    old = {**NOTES["flight_delays"]["columns"], **{c["column"]: c["before"] for c in changes}}
+    assert len(run_ons(old)) == len(changes) == 32
+
+
+ADVICE = re.compile(r"discard|benchmark purposes|realistic predictive|should only be included|should not be used|leak", re.I)
+
+
+@pytest.mark.parametrize("name", NOTES)
+def test_no_note_gives_modelling_advice_or_a_made_up_placeholder(name):
+    for column, note in NOTES[name]["columns"].items():
+        assert not ADVICE.search(note), column
+        assert not re.search(r"no description|computed for this project|\ufffd|\(name:", note, re.I), column
+
+
+AUDIT = read("results/label_audit.json")
+CHECK = read("results/label_check.json")
+
+
+def test_audit_hits_are_all_decided_and_only_move_to_unclear():
+    moved = set()
+    for hit in AUDIT["hits"]:
+        assert hit["reason"] and hit["decision"] in {"stays honest", "moved to unclear"}
+        if hit["decision"] == "moved to unclear":
+            moved.add((hit["table"], hit["column"]))
+    assert len(moved) == AUDIT["columns_moved"]
+    for table, column in moved:
+        if table in CARDS:
+            assert column in CARDS[table]["unclear"]
+        else:
+            assert LABELS[table]["columns"][column]["label"] == "unclear"
+
+
+def test_hotel_columns_that_both_readers_missed_are_hidden():
+    for column in ("adults", "children", "meal", "country", "assigned_room_type", "required_car_parking_spaces"):
+        assert LABELS["hotel_bookings"]["columns"][column]["label"] == "unclear"
+        assert CHECK["hotel_bookings"]["answers"][column] == ["b", "b"]

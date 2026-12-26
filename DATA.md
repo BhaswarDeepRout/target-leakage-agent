@@ -26,20 +26,20 @@ Raw data and model weights are not stored or republished in this repository. Thi
 | [Student dropout](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success) | CC BY 4.0 | 4,424 | the student drops out | enrolment → semester 1 → semester 2 → final status | 27 | 10 |
 | [Open University courses](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) | CC BY 4.0 | 20,000 | the student passes the course | registration → before the course starts → first 30 days → rest of the course → result | 15 | 5 |
 | [Student performance (Portuguese class)](https://archive.ics.uci.edu/dataset/320/student+performance) | CC BY 4.0 | 649 | the student passes the year | before the school year → first period grade → second period grade → final grade | 18 | 15 |
-| [San Francisco building permits](https://data.sf.gov/d/i98e-djp9) | PDDL 1.0 | 20,000 | the permitted work is completed | filed → approved → issued → completed or latest record | 22 | 3 |
-| [Norfolk permits](https://data.norfolk.gov/d/bnrb-u445) | Public domain | 20,000 | the permit is finalised | application → issued → finalised or latest record | 11 | 8 |
-| [Seattle event permits](https://cos-data.seattle.gov/d/dm95-f8w5) | Public domain | 1,973 | the event permit is issued | application → decision | 11 | 0 |
-| [San Francisco fire inspections](https://data.sf.gov/d/wb4c-6hwj) | PDDL 1.0 | 20,000 | a second payment notice is sent | inspection → invoice → second notice → later notices and payment | 13 | 8 |
+| [San Francisco building permits](https://data.sf.gov/d/i98e-djp9) | PDDL 1.0 | 20,000 | the permitted work is completed | filed → approved → issued → completed or latest record | 20 | 5 |
+| [Norfolk permits](https://data.norfolk.gov/d/bnrb-u445) | Public domain | 20,000 | the permit is finalised | application → issued → finalised or latest record | 10 | 9 |
+| [Seattle event permits](https://cos-data.seattle.gov/d/dm95-f8w5) | Public domain | 1,973 | the event permit is issued | application → decision | 10 | 1 |
+| [San Francisco fire inspections](https://data.sf.gov/d/wb4c-6hwj) | PDDL 1.0 | 20,000 | a second payment notice is sent | inspection → invoice → second notice → later notices and payment | 11 | 10 |
 | [San Francisco medical calls](https://data.sf.gov/d/nuek-vuh3) | PDDL 1.0 | 20,000 | the patient is taken to hospital | call received → call details entered → unit dispatched → unit on the way → unit on scene → transport starts → call finished | 15 | 3 |
 | [New Orleans police calls, 2019](https://data.nola.gov/d/qf6q-pp4b) | CC0 1.0 | 20,000 | a police report follows | call created → officer dispatched → officer arrived → call closed | 15 | 1 |
-| [Austin 311 requests](https://data.austintexas.gov/d/xwdj-i9he) | Public domain | 20,000 | the request takes more than 14 days to close | request created → request closed | 11 | 0 |
+| [Austin 311 requests](https://data.austintexas.gov/d/xwdj-i9he) | Public domain | 20,000 | the request takes more than 14 days to close | request created → request closed | 9 | 2 |
 | [Austin code complaint cases](https://data.austintexas.gov/d/6wtj-zbtb) | US Government Works | 20,000 | the complaint becomes a violation case | complaint opened → investigated → complaint closed | 6 | 2 |
 | [Montgomery County housing violations](https://data.montgomerycountymd.gov/d/k9nj-z35d) | Public domain | 20,000 | the violation is not corrected within 30 days | complaint filed → inspector assigned → inspected → corrected → case closed | 14 | 2 |
 | [Cincinnati private lot clean-ups](https://data.cincinnati-oh.gov/d/pk9w-99n6) | Public domain | 14,268 | the owner pays something | complaint received → enforcement → clean-up assigned → cleaned → owner invoiced → payment | 11 | 5 |
 | [Seattle police complaints](https://cos-data.seattle.gov/d/hyay-5x7b) | Public domain | 17,190 | the complaint is upheld | incident → complaint received → investigation begins → finding | 11 | 2 |
-| [Connecticut insurance complaints](https://data.ct.gov/d/t64r-mt64) | Public domain | 20,000 | money is recovered for the customer | complaint opened → complaint closed | 9 | 0 |
+| [Connecticut insurance complaints](https://data.ct.gov/d/t64r-mt64) | Public domain | 20,000 | money is recovered for the customer | complaint opened → complaint closed | 7 | 2 |
 | [E-Rate school and library funding requests](https://datahub.usac.org/d/qdmp-ygft) | Public domain | 20,000 | the funding request is approved | application filed → funding decision → service and invoicing | 24 | 7 |
-| [Connecticut energy storage incentives](https://data.ct.gov/d/uy2c-bbdw) | Public domain | 883 | the project is completed | application → approval → approved to energize → completed | 18 | 16 |
+| [Connecticut energy storage incentives](https://data.ct.gov/d/uy2c-bbdw) | Public domain | 883 | the project is completed | application → approval → approved to energize → completed | 17 | 17 |
 
 ### Development: 5 tables
 
@@ -62,9 +62,9 @@ Raw data and model weights are not stored or republished in this repository. Thi
 | [Purchase orders (BPI Challenge 2019)](https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1) | CC BY 4.0 | 20,000 | a payment block has to be removed | order created → first invoice received → payment block removed → end of the log | 20 | 2 |
 | [Air freight (Cargo 2000)](https://archive.ics.uci.edu/dataset/382/cargo+2000+freight+tracking+and+tracing) | CC BY 4.0 | 3,943 | the freight takes longer than planned | planned → incoming leg → outgoing leg departs and arrives → delivered | 18 | 1 |
 | [World Bank project ratings](https://financesone.worldbank.org/ieg%20world%20bank%20project%20performance%20ratings/DS00053) | CC BY 4.0 | 12,597 | the project is rated satisfactory | approval → closing → evaluation | 13 | 5 |
-| [US drug recalls](https://open.fda.gov/apis/drug/enforcement/) | CC0 1.0 | 18,196 | the recall is in the most serious class | recall started → classified by FDA → recall ended | 12 | 1 |
+| [US drug recalls](https://open.fda.gov/apis/drug/enforcement/) | CC0 1.0 | 18,196 | the recall is in the most serious class | recall started → classified by FDA → recall ended | 10 | 3 |
 | [US medical device clearances](https://open.fda.gov/apis/device/510k/) | CC0 1.0 | 20,000 | the decision takes more than 90 days | received → decided | 9 | 6 |
-| [US mine accidents](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp) | US federal work, no licence named | 20,000 | at least one work day is lost | shift → accident → treatment and absence | 25 | 4 |
+| [US mine accidents](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp) | US federal work, no licence named | 20,000 | at least one work day is lost | shift → accident → treatment and absence | 24 | 5 |
 | [US storm events, 2023](https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/) | US federal work, no licence named | 20,000 | the storm damages property | event begins → event ends → damage survey | 16 | 7 |
 
 ### Locked test B (real leaks, nothing planted): 13 tables
@@ -73,7 +73,7 @@ Raw data and model weights are not stored or republished in this repository. Thi
 |---|---|---|---|---|---|---|---|
 | [Bank marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) | CC BY 4.0 | 20,000 | just before the last call to the client starts | the client agrees to a term deposit | 15 | `duration` | 4 |
 | [AI4I 2020 machine failure (synthetic)](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset) | CC BY 4.0 | 10,000 | when the sensor values are read, before it is known whether the machine failed | the machine fails | 8 | `TWF`, `HDF`, `PWF`, `OSF`, `RNF` | 0 |
-| [Hotel bookings](https://doi.org/10.1016/j.dib.2018.11.126) | CC BY 4.0 | 20,000 | the day before the planned arrival | the booking is cancelled | 25 | `reservation_status`, `reservation_status_date` | 4 |
+| [Hotel bookings](https://doi.org/10.1016/j.dib.2018.11.126) | CC BY 4.0 | 20,000 | the day before the planned arrival | the booking is cancelled | 19 | `reservation_status`, `reservation_status_date` | 10 |
 | [Cirrhosis survival](https://archive.ics.uci.edu/dataset/878/cirrhosis+patient+survival+prediction+dataset-1) | CC BY 4.0 | 418 | on the day the patient is registered in the study | the patient dies before the study ends | 13 | `N_Days` | 5 |
 | [Breast cancer recurrence](https://archive.ics.uci.edu/dataset/16/breast+cancer+wisconsin+prognostic) | CC BY 4.0 | 198 | just after the operation | the cancer comes back | 33 | `Time` | 0 |
 | [US flights, January 2023](https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FGK) | US federal work, no licence named | 20,000 | the evening before the flight | the flight arrives 15 or more minutes late | 15 | `DepTime`, `DepDelay`, `DepDel15`, `TaxiOut`, `WheelsOff`, `WheelsOn`, `TaxiIn`, `ArrTime`, `ArrDelay`, `ArrDelayMinutes`, `ArrivalDelayGroups`, `ActualElapsedTime`, `AirTime`, `CarrierDelay`, `WeatherDelay`, `NASDelay`, `SecurityDelay`, `LateAircraftDelay` | 0 |
@@ -107,6 +107,8 @@ The first reading and the blind second reading were both done by **AI models, no
 | All | 1062 | 87.6% | 90.3% | 99.1% | 0.82 |
 
 An answer is "before", "after" or "unclear" for one column at one prediction moment. Both readings are kept in `results/label_check.json`.
+
+After this check, the project owner found six hotel columns that both readers had wrongly called honest, and one label audit moved more columns to unclear. See [TEST_B_LABELS.md](TEST_B_LABELS.md).
 
 ## Models
 
