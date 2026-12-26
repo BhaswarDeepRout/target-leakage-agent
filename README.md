@@ -1,4 +1,9 @@
-# Target Leakage Agent
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhaswarDeepRout/BhaswarDeepRout/main/assets/readme-target-leakage-agent-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/BhaswarDeepRout/BhaswarDeepRout/main/assets/readme-target-leakage-agent-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhaswarDeepRout/BhaswarDeepRout/main/assets/readme-target-leakage-agent-dark.svg">
+  <img src="https://raw.githubusercontent.com/BhaswarDeepRout/BhaswarDeepRout/main/assets/readme-target-leakage-agent-light.svg" width="100%" alt="Target Leakage Agent: Can a small language model learn to find columns that leak the answer?">
+</picture>
 
 **Can a small language model learn to investigate a table, find the leaking columns, and leave honest strong columns alone?**
 
