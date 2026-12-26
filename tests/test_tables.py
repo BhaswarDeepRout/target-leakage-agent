@@ -176,3 +176,12 @@ def test_hotel_columns_that_both_readers_missed_are_hidden():
     for column in ("adults", "children", "meal", "country", "assigned_room_type", "required_car_parking_spaces"):
         assert LABELS["hotel_bookings"]["columns"][column]["label"] == "unclear"
         assert CHECK["hotel_bookings"]["answers"][column] == ["b", "b"]
+
+
+def test_parts_of_wide_real_tables_show_every_labelled_column_once():
+    parts = read("configs/test_b_parts.json")
+    assert set(parts) == set(LABELS)
+    for name, groups in parts.items():
+        shown = [c for group in groups for c in group]
+        assert sorted(shown) == sorted(c for c, v in LABELS[name]["columns"].items() if v["label"] != "unclear")
+        assert max(map(len, groups)) <= 20

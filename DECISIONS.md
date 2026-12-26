@@ -206,3 +206,53 @@ Written on 26 December 2026, **before any table was downloaded** and before any 
 | US storm events | property damage above zero |
 
 Rows with no final outcome yet, such as open cases, are left out. If an outcome proves unusable once the data is loaded, the change and its reason are added to the log.
+
+## Milestone 2 rules
+
+Written on 26 December 2026, **before any case was built**.
+
+### Second moments for the 11 tables that had one
+
+Each new moment lies inside the same process. Planted columns are filled in between the two moments. Where the data has the dates, a pair keeps only rows whose process was still running at the second moment. Where it has no date for the end of the process, the moment is defined as lying before that end, so it holds for every row. Original columns that could change between the two moments are left out of that pair.
+
+| Table | First moment | Second moment | Rows kept in a pair | Original columns left out of a pair |
+|---|---|---|---|---|
+| Seattle event permits | application received | the review meeting, before the city decides | all: the source has no decision date | none |
+| Austin 311 | request created | 3 days later, while the request is still open | closed more than 3 days after creation | last status, last update |
+| Austin code cases | complaint opened | an inspector is assigned, before the first visit | all: the source has no visit date | last inspector update |
+| Insurance complaints | complaint opened | 30 days later, while it is still open | closed more than 30 days after opening | none |
+| School funding | application filed | the reviewer's questions are answered, before the decision | all: the source has no filing date | none |
+| Garment teams | before the working day starts | midday, before the day's output is counted | all: the output is counted at the end of the day | overtime, idle time, idle workers |
+| Animal shelter | the animal arrives | 7 days later, while it is still in the shelter | stay longer than 7 days | none |
+| Online shoppers | first page opened | 2 minutes later, while the visitor is still on the site | total time on pages over 2 minutes | page counts and page times |
+| IT incidents (test A) | incident opened | 1 day later, while it is unresolved | resolved more than 1 day after opening | every column taken from the last log record, except the resolution and closing fields |
+| Drug recalls (test A) | recall starts | 14 days later, before FDA has classified it | classified more than 14 days after the start | none |
+| Device clearances (test A) | submission received | 30 days later, while it is under review | decided more than 30 days after receipt | none |
+
+The other 22 tables keep the moments on their timeline cards. A case at a later moment keeps only rows that reached that moment, where the data shows it.
+
+### Columns per case
+
+- No case shows more than **20 columns**.
+- **Real tables wider than 20:** the labelled columns are shuffled with seed 20261226 and dealt into the fewest parts of at most 20. Each labelled column appears once. The parts are fixed in `configs/test_b_parts.json`, made from column names alone. A table's score is the average of its parts, so each table counts once. A part with no leak has the right answer "none".
+- **Generated cases have 9 to 11 columns.** With 12 questions, one for the list leaves 11, so a perfect investigator can check every column once. Real tables can be wider than that, so there the agent must choose what to check. This difference between training and test B is a known limit.
+- `list_columns()` also says whether a column has a note, a log, both or neither. Without this, half the questions would be spent finding out. It is an addition to the tool table in this file.
+
+### How cases are built
+
+- About two thirds of cases come in pairs. Both halves share the same rows, columns, values, notes and logs. Only the goal text differs. About 30% of all cases have no leak.
+- Whether a column leaks depends only on its stage and the moment. Trail, note style, position, name and strength are drawn without looking at the label.
+- The goal, the notes and the event names in the log describe the same step in **different words**, written separately for every table, so matching words is not enough.
+- A log entry compares the fill date with named events. It never names the prediction moment.
+- About 1 in 10 columns that have both a note and a log has an out-of-date note. This happens to honest and leaking columns alike. The log is right.
+- Logs for original columns are simulated from the timeline card, because the sources publish none. Values of original columns are never changed.
+- Columns that are the outcome itself are used in at most 1 case in 8, because any scan finds them.
+- "Future total" columns never appear in train or development cases.
+- **Development:** 60 cases for each of 5 tables, 300 in all. **Train:** cases for tuning rivals 1 to 3, with their settings chosen on train tables only.
+
+### Checks and stop conditions
+
+- Shortcut limits, stop conditions and the limit of two harder versions are those in the plan. Nothing is made harder without asking.
+- Intervals resample whole development tables (10,000 draws). With 5 tables they are rough.
+- **Flip scores are reported separately** for planted and original columns. In development only the two crash tables have original columns that flip.
+- Test A and test B data are not opened in this milestone.
