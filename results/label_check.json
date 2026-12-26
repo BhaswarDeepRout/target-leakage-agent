@@ -1,0 +1,4480 @@
+{
+ "student_dropout": {
+  "split": "train",
+  "answers": {
+   "Marital Status": [
+    "bbb",
+    "bbb"
+   ],
+   "Application mode": [
+    "bbb",
+    "bbb"
+   ],
+   "Application order": [
+    "bbb",
+    "bbb"
+   ],
+   "Course": [
+    "bbb",
+    "bbb"
+   ],
+   "Daytime/evening attendance": [
+    "bbb",
+    "bbb"
+   ],
+   "Previous qualification": [
+    "bbb",
+    "bbb"
+   ],
+   "Previous qualification (grade)": [
+    "bbb",
+    "bbb"
+   ],
+   "Nacionality": [
+    "bbb",
+    "bbb"
+   ],
+   "Mother's qualification": [
+    "bbb",
+    "bbb"
+   ],
+   "Father's qualification": [
+    "bbb",
+    "bbb"
+   ],
+   "Mother's occupation": [
+    "bbb",
+    "bbb"
+   ],
+   "Father's occupation": [
+    "bbb",
+    "bbb"
+   ],
+   "Admission grade": [
+    "bbb",
+    "bbb"
+   ],
+   "Displaced": [
+    "bbb",
+    "bbb"
+   ],
+   "Educational special needs": [
+    "bbb",
+    "bbb"
+   ],
+   "Debtor": [
+    "uuu",
+    "uuu"
+   ],
+   "Tuition fees up to date": [
+    "uuu",
+    "uuu"
+   ],
+   "Gender": [
+    "bbb",
+    "bbb"
+   ],
+   "Scholarship holder": [
+    "uuu",
+    "uuu"
+   ],
+   "Age at enrollment": [
+    "bbb",
+    "bbb"
+   ],
+   "International": [
+    "bbb",
+    "bbb"
+   ],
+   "Curricular units 1st sem (credited)": [
+    "abb",
+    "ubb"
+   ],
+   "Curricular units 1st sem (enrolled)": [
+    "abb",
+    "ubb"
+   ],
+   "Curricular units 1st sem (evaluations)": [
+    "abb",
+    "abb"
+   ],
+   "Curricular units 1st sem (approved)": [
+    "abb",
+    "abb"
+   ],
+   "Curricular units 1st sem (grade)": [
+    "abb",
+    "abb"
+   ],
+   "Curricular units 1st sem (without evaluations)": [
+    "abb",
+    "abb"
+   ],
+   "Curricular units 2nd sem (credited)": [
+    "aab",
+    "uub"
+   ],
+   "Curricular units 2nd sem (enrolled)": [
+    "aab",
+    "uub"
+   ],
+   "Curricular units 2nd sem (evaluations)": [
+    "aab",
+    "aab"
+   ],
+   "Curricular units 2nd sem (approved)": [
+    "aab",
+    "aab"
+   ],
+   "Curricular units 2nd sem (grade)": [
+    "aab",
+    "aab"
+   ],
+   "Curricular units 2nd sem (without evaluations)": [
+    "aab",
+    "aab"
+   ],
+   "Unemployment rate": [
+    "uuu",
+    "uuu"
+   ],
+   "Inflation rate": [
+    "uuu",
+    "uuu"
+   ],
+   "GDP": [
+    "uuu",
+    "uuu"
+   ],
+   "Target": [
+    "aaa",
+    "aaa"
+   ]
+  }
+ },
+ "open_university": {
+  "split": "train",
+  "answers": {
+   "code_module": [
+    "bbb",
+    "bbb"
+   ],
+   "code_presentation": [
+    "bbb",
+    "bbb"
+   ],
+   "gender": [
+    "bbb",
+    "bbb"
+   ],
+   "region": [
+    "uuu",
+    "bbb"
+   ],
+   "highest_education": [
+    "bbb",
+    "bbb"
+   ],
+   "imd_band": [
+    "uuu",
+    "bbb"
+   ],
+   "age_band": [
+    "bbb",
+    "bbb"
+   ],
+   "num_of_prev_attempts": [
+    "bbb",
+    "bbb"
+   ],
+   "studied_credits": [
+    "bbb",
+    "ubb"
+   ],
+   "disability": [
+    "bbb",
+    "bbb"
+   ],
+   "final_result": [
+    "aaa",
+    "aaa"
+   ],
+   "date_registration": [
+    "bbb",
+    "bbb"
+   ],
+   "date_unregistration": [
+    "aaa",
+    "aaa"
+   ],
+   "first_assessment_day": [
+    "uuu",
+    "aaa"
+   ],
+   "first_assessment_score": [
+    "uuu",
+    "aaa"
+   ],
+   "assessments_submitted": [
+    "aaa",
+    "aaa"
+   ],
+   "mean_assessment_score": [
+    "aaa",
+    "aaa"
+   ],
+   "clicks_before_start": [
+    "abb",
+    "abb"
+   ],
+   "clicks_first_30_days": [
+    "aab",
+    "aab"
+   ],
+   "clicks_whole_course": [
+    "aaa",
+    "aaa"
+   ]
+  }
+ },
+ "student_performance": {
+  "split": "train",
+  "answers": {
+   "school": [
+    "bbb",
+    "bbb"
+   ],
+   "sex": [
+    "bbb",
+    "bbb"
+   ],
+   "age": [
+    "bbb",
+    "bbb"
+   ],
+   "address": [
+    "bbb",
+    "bbb"
+   ],
+   "famsize": [
+    "bbb",
+    "bbb"
+   ],
+   "Pstatus": [
+    "bbb",
+    "bbb"
+   ],
+   "Medu": [
+    "bbb",
+    "bbb"
+   ],
+   "Fedu": [
+    "bbb",
+    "bbb"
+   ],
+   "Mjob": [
+    "bbb",
+    "bbb"
+   ],
+   "Fjob": [
+    "bbb",
+    "bbb"
+   ],
+   "reason": [
+    "bbb",
+    "bbb"
+   ],
+   "guardian": [
+    "bbb",
+    "bbb"
+   ],
+   "traveltime": [
+    "bbb",
+    "bbb"
+   ],
+   "studytime": [
+    "uuu",
+    "uuu"
+   ],
+   "failures": [
+    "bbb",
+    "bbb"
+   ],
+   "schoolsup": [
+    "uuu",
+    "uuu"
+   ],
+   "famsup": [
+    "uuu",
+    "uuu"
+   ],
+   "paid": [
+    "uuu",
+    "uuu"
+   ],
+   "activities": [
+    "uuu",
+    "uuu"
+   ],
+   "nursery": [
+    "bbb",
+    "bbb"
+   ],
+   "higher": [
+    "uuu",
+    "uuu"
+   ],
+   "internet": [
+    "uuu",
+    "bbb"
+   ],
+   "romantic": [
+    "uuu",
+    "uuu"
+   ],
+   "famrel": [
+    "uuu",
+    "uuu"
+   ],
+   "freetime": [
+    "uuu",
+    "uuu"
+   ],
+   "goout": [
+    "uuu",
+    "uuu"
+   ],
+   "Dalc": [
+    "uuu",
+    "uuu"
+   ],
+   "Walc": [
+    "uuu",
+    "uuu"
+   ],
+   "health": [
+    "uuu",
+    "uuu"
+   ],
+   "absences": [
+    "uuu",
+    "aaa"
+   ],
+   "G1": [
+    "abb",
+    "abb"
+   ],
+   "G2": [
+    "aab",
+    "aab"
+   ],
+   "G3": [
+    "aaa",
+    "aaa"
+   ]
+  }
+ },
+ "sf_permits": {
+  "split": "train",
+  "answers": {
+   "permit_type_definition": [
+    "bbb",
+    "bbb"
+   ],
+   "primary_priority": [
+    "uuu",
+    "uuu"
+   ],
+   "status": [
+    "aaa",
+    "aaa"
+   ],
+   "status_date": [
+    "aaa",
+    "aaa"
+   ],
+   "filed_date": [
+    "bbb",
+    "bbb"
+   ],
+   "approved_date": [
+    "abb",
+    "abb"
+   ],
+   "issued_date": [
+    "aab",
+    "aab"
+   ],
+   "first_construction_document_date": [
+    "uuu",
+    "aaa"
+   ],
+   "completed_date": [
+    "aaa",
+    "aaa"
+   ],
+   "last_permit_activity_date": [
+    "aaa",
+    "aaa"
+   ],
+   "number_of_existing_stories": [
+    "bbb",
+    "bbb"
+   ],
+   "number_of_proposed_stories": [
+    "bbb",
+    "bbb"
+   ],
+   "voluntary_soft_story_retrofit": [
+    "bbb",
+    "bbb"
+   ],
+   "fire_only_permit": [
+    "bbb",
+    "ubb"
+   ],
+   "estimated_cost": [
+    "bbb",
+    "bbb"
+   ],
+   "revised_cost": [
+    "abb",
+    "abb"
+   ],
+   "existing_use": [
+    "bbb",
+    "bbb"
+   ],
+   "existing_units": [
+    "bbb",
+    "bbb"
+   ],
+   "proposed_use": [
+    "bbb",
+    "bbb"
+   ],
+   "proposed_units": [
+    "bbb",
+    "bbb"
+   ],
+   "plansets": [
+    "bbb",
+    "bbb"
+   ],
+   "existing_construction_type": [
+    "bbb",
+    "bbb"
+   ],
+   "proposed_construction_type": [
+    "bbb",
+    "bbb"
+   ],
+   "site_permit": [
+    "bbb",
+    "bbb"
+   ],
+   "supervisor_district": [
+    "bbb",
+    "bbb"
+   ]
+  }
+ },
+ "norfolk_permits": {
+  "split": "train",
+  "answers": {
+   "permit_application_date": [
+    "bbb",
+    "bbb"
+   ],
+   "permit_issue_date": [
+    "abb",
+    "abb"
+   ],
+   "permit_type": [
+    "bbb",
+    "bbb"
+   ],
+   "permit_status": [
+    "aaa",
+    "aaa"
+   ],
+   "permit_use_class": [
+    "bbb",
+    "ubb"
+   ],
+   "permit_work_type": [
+    "bbb",
+    "bbb"
+   ],
+   "permit_structure": [
+    "bbb",
+    "bbb"
+   ],
+   "permit_building_square_footage": [
+    "uuu",
+    "ubb"
+   ],
+   "permit_total_fee": [
+    "abb",
+    "auu"
+   ],
+   "permit_total_payments": [
+    "uuu",
+    "auu"
+   ],
+   "permit_total_balance": [
+    "uuu",
+    "auu"
+   ],
+   "permit_project_cost": [
+    "bbb",
+    "bbb"
+   ],
+   "permit_occupancy_required": [
+    "uuu",
+    "ubb"
+   ],
+   "permit_application_connection": [
+    "bbb",
+    "bbb"
+   ],
+   "permit_parcel_flood_zone": [
+    "bbb",
+    "bbb"
+   ],
+   "inspection_type": [
+    "aab",
+    "aau"
+   ],
+   "inspection_status": [
+    "aab",
+    "aau"
+   ],
+   "permit_finaled_date": [
+    "aaa",
+    "aaa"
+   ],
+   "ward": [
+    "bbb",
+    "bbb"
+   ]
+  }
+ },
+ "seattle_events": {
+  "split": "train",
+  "answers": {
+   "application_date": [
+    "b",
+    "b"
+   ],
+   "permit_status": [
+    "a",
+    "a"
+   ],
+   "permit_type": [
+    "b",
+    "b"
+   ],
+   "event_category": [
+    "b",
+    "b"
+   ],
+   "event_sub_category": [
+    "b",
+    "b"
+   ],
+   "event_start_date": [
+    "b",
+    "b"
+   ],
+   "event_end_date": [
+    "b",
+    "b"
+   ],
+   "event_location_neighborhood": [
+    "b",
+    "b"
+   ],
+   "council_district": [
+    "b",
+    "b"
+   ],
+   "precinct": [
+    "b",
+    "b"
+   ],
+   "attendance": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "sf_inspections": {
+  "split": "train",
+  "answers": {
+   "inspection_type_description": [
+    "bb",
+    "bb"
+   ],
+   "battalion": [
+    "bb",
+    "bb"
+   ],
+   "station": [
+    "bb",
+    "bb"
+   ],
+   "billable_inspection": [
+    "bb",
+    "ub"
+   ],
+   "inspection_start_date": [
+    "bb",
+    "bb"
+   ],
+   "inspection_end_date": [
+    "bb",
+    "bb"
+   ],
+   "inspection_status": [
+    "uu",
+    "uu"
+   ],
+   "return_date": [
+    "uu",
+    "uu"
+   ],
+   "corrective_action_date": [
+    "uu",
+    "uu"
+   ],
+   "referral_agency": [
+    "uu",
+    "uu"
+   ],
+   "invoice_date": [
+    "ab",
+    "ab"
+   ],
+   "second_notice_date": [
+    "aa",
+    "aa"
+   ],
+   "final_notice_date": [
+    "aa",
+    "aa"
+   ],
+   "invoice_amount": [
+    "ab",
+    "ab"
+   ],
+   "fee": [
+    "ab",
+    "ub"
+   ],
+   "penalty_amount": [
+    "aa",
+    "au"
+   ],
+   "posting_fee": [
+    "ab",
+    "uu"
+   ],
+   "interest_amount": [
+    "aa",
+    "aa"
+   ],
+   "paid_amount": [
+    "aa",
+    "aa"
+   ],
+   "paid_date": [
+    "aa",
+    "aa"
+   ],
+   "supervisor_district": [
+    "bb",
+    "bb"
+   ]
+  }
+ },
+ "sf_medical_calls": {
+  "split": "train",
+  "answers": {
+   "received_dttm": [
+    "bbb",
+    "bbb"
+   ],
+   "entry_dttm": [
+    "bbb",
+    "abb"
+   ],
+   "dispatch_dttm": [
+    "abb",
+    "abb"
+   ],
+   "response_dttm": [
+    "abb",
+    "aab"
+   ],
+   "on_scene_dttm": [
+    "aab",
+    "aab"
+   ],
+   "transport_dttm": [
+    "aaa",
+    "aaa"
+   ],
+   "hospital_dttm": [
+    "aaa",
+    "aaa"
+   ],
+   "available_dttm": [
+    "aaa",
+    "aaa"
+   ],
+   "call_final_disposition": [
+    "aaa",
+    "aaa"
+   ],
+   "battalion": [
+    "bbb",
+    "bbb"
+   ],
+   "station_area": [
+    "bbb",
+    "bbb"
+   ],
+   "original_priority": [
+    "bbb",
+    "bbb"
+   ],
+   "priority": [
+    "uuu",
+    "auu"
+   ],
+   "final_priority": [
+    "uuu",
+    "aaa"
+   ],
+   "als_unit": [
+    "abb",
+    "abb"
+   ],
+   "call_type_group": [
+    "uuu",
+    "uuu"
+   ],
+   "unit_type": [
+    "abb",
+    "abb"
+   ],
+   "supervisor_district": [
+    "bbb",
+    "bbb"
+   ]
+  }
+ },
+ "nola_calls": {
+  "split": "train",
+  "answers": {
+   "type_": [
+    "aaa",
+    "aaa"
+   ],
+   "typetext": [
+    "aaa",
+    "aaa"
+   ],
+   "priority": [
+    "uuu",
+    "aaa"
+   ],
+   "initialtype": [
+    "bbb",
+    "bbb"
+   ],
+   "initialtypetext": [
+    "bbb",
+    "bbb"
+   ],
+   "initialpriority": [
+    "bbb",
+    "bbb"
+   ],
+   "timecreate": [
+    "bbb",
+    "bbb"
+   ],
+   "timedispatch": [
+    "abb",
+    "abb"
+   ],
+   "timearrive": [
+    "aab",
+    "aab"
+   ],
+   "timeclosed": [
+    "aaa",
+    "aaa"
+   ],
+   "disposition": [
+    "aaa",
+    "aaa"
+   ],
+   "dispositiontext": [
+    "aaa",
+    "aaa"
+   ],
+   "selfinitiated": [
+    "bbb",
+    "bbb"
+   ],
+   "beat": [
+    "bbb",
+    "bbb"
+   ],
+   "zip": [
+    "bbb",
+    "bbb"
+   ],
+   "policedistrict": [
+    "bbb",
+    "bbb"
+   ]
+  }
+ },
+ "austin_311": {
+  "split": "train",
+  "answers": {
+   "sr_type_desc": [
+    "b",
+    "b"
+   ],
+   "sr_department_desc": [
+    "b",
+    "b"
+   ],
+   "sr_method_received_desc": [
+    "b",
+    "b"
+   ],
+   "sr_status_desc": [
+    "a",
+    "a"
+   ],
+   "sr_status_date": [
+    "a",
+    "a"
+   ],
+   "sr_created_date": [
+    "b",
+    "b"
+   ],
+   "sr_updated_date": [
+    "a",
+    "a"
+   ],
+   "sr_closed_date": [
+    "a",
+    "a"
+   ],
+   "sr_location_zip_code": [
+    "b",
+    "b"
+   ],
+   "sr_location_county": [
+    "b",
+    "b"
+   ],
+   "sr_location_council_district": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "austin_code": {
+  "split": "train",
+  "answers": {
+   "priority": [
+    "b",
+    "b"
+   ],
+   "zip_code": [
+    "b",
+    "b"
+   ],
+   "opened_date": [
+    "b",
+    "b"
+   ],
+   "closed_date": [
+    "a",
+    "a"
+   ],
+   "date_updated": [
+    "a",
+    "a"
+   ],
+   "violationcasenumber": [
+    "a",
+    "a"
+   ],
+   "repeatoffenderrelated": [
+    "u",
+    "u"
+   ],
+   "shorttermrentalrelated": [
+    "u",
+    "u"
+   ]
+  }
+ },
+ "montgomery_housing": {
+  "split": "train",
+  "answers": {
+   "date_filed": [
+    "bbb",
+    "bbb"
+   ],
+   "date_assigned": [
+    "abb",
+    "abb"
+   ],
+   "date_closed": [
+    "aaa",
+    "aaa"
+   ],
+   "disposition": [
+    "aaa",
+    "aaa"
+   ],
+   "city": [
+    "bbb",
+    "bbb"
+   ],
+   "zip_code": [
+    "bbb",
+    "bbb"
+   ],
+   "service_request_created_date": [
+    "bbb",
+    "bbb"
+   ],
+   "service_request_closed_time": [
+    "uuu",
+    "auu"
+   ],
+   "service_request_status": [
+    "uuu",
+    "auu"
+   ],
+   "inspection_date": [
+    "aab",
+    "aab"
+   ],
+   "corrected": [
+    "aaa",
+    "aaa"
+   ],
+   "location_description": [
+    "aab",
+    "aab"
+   ],
+   "action": [
+    "aab",
+    "aab"
+   ],
+   "code_reference": [
+    "aab",
+    "aab"
+   ],
+   "condition": [
+    "aab",
+    "aab"
+   ],
+   "item": [
+    "aab",
+    "aab"
+   ]
+  }
+ },
+ "cincinnati_lots": {
+  "split": "train",
+  "answers": {
+   "sr_status": [
+    "uuu",
+    "auu"
+   ],
+   "sr_recd_date": [
+    "bbb",
+    "bbb"
+   ],
+   "enf_status": [
+    "uuu",
+    "auu"
+   ],
+   "enf_recd_date": [
+    "abb",
+    "ubb"
+   ],
+   "enf_insp_area": [
+    "abb",
+    "bbb"
+   ],
+   "clean_status": [
+    "aaa",
+    "aau"
+   ],
+   "clean_recd_date": [
+    "abb",
+    "abb"
+   ],
+   "clean_assigned_date": [
+    "abb",
+    "abb"
+   ],
+   "clean_cleaned_date": [
+    "aab",
+    "aab"
+   ],
+   "clean_contrctr_costrecd_date": [
+    "aab",
+    "aab"
+   ],
+   "clean_owner_invoiced_date": [
+    "aab",
+    "aab"
+   ],
+   "clean_cleaning_costs": [
+    "aab",
+    "aab"
+   ],
+   "clean_total_payment": [
+    "aaa",
+    "aaa"
+   ],
+   "clean_balance": [
+    "aaa",
+    "aaa"
+   ],
+   "police_district": [
+    "bbb",
+    "bbb"
+   ],
+   "neighborhood": [
+    "bbb",
+    "bbb"
+   ]
+  }
+ },
+ "seattle_police_complaints": {
+  "split": "train",
+  "answers": {
+   "occurred_date": [
+    "bb",
+    "bb"
+   ],
+   "received_date": [
+    "bb",
+    "bb"
+   ],
+   "incident_precinct": [
+    "bb",
+    "bb"
+   ],
+   "source": [
+    "bb",
+    "bb"
+   ],
+   "incident_type": [
+    "uu",
+    "au"
+   ],
+   "allegation": [
+    "bb",
+    "uu"
+   ],
+   "disposition": [
+    "aa",
+    "aa"
+   ],
+   "discipline": [
+    "aa",
+    "aa"
+   ],
+   "complainant_age_complaint": [
+    "bb",
+    "bb"
+   ],
+   "case_status": [
+    "aa",
+    "aa"
+   ],
+   "finding": [
+    "aa",
+    "aa"
+   ],
+   "investigation_begin_date": [
+    "ab",
+    "ab"
+   ],
+   "investigation_end_date": [
+    "aa",
+    "aa"
+   ]
+  }
+ },
+ "insurance_complaints": {
+  "split": "train",
+  "answers": {
+   "opened": [
+    "b",
+    "b"
+   ],
+   "closed": [
+    "a",
+    "a"
+   ],
+   "coverage": [
+    "b",
+    "b"
+   ],
+   "subcoverage": [
+    "b",
+    "b"
+   ],
+   "reason": [
+    "b",
+    "b"
+   ],
+   "subreason": [
+    "b",
+    "b"
+   ],
+   "disposition": [
+    "a",
+    "a"
+   ],
+   "conclusion": [
+    "a",
+    "a"
+   ],
+   "recovery": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "school_funding": {
+  "split": "train",
+  "answers": {
+   "funding_year": [
+    "b",
+    "b"
+   ],
+   "state": [
+    "b",
+    "b"
+   ],
+   "form_471_frn_status_name": [
+    "a",
+    "a"
+   ],
+   "form_471_service_type_name": [
+    "b",
+    "b"
+   ],
+   "contract_type_name": [
+    "b",
+    "b"
+   ],
+   "bid_count": [
+    "b",
+    "b"
+   ],
+   "is_based_on_state_master_contract": [
+    "b",
+    "b"
+   ],
+   "is_multiple_award": [
+    "b",
+    "b"
+   ],
+   "was_fcc_form_470_posted": [
+    "b",
+    "b"
+   ],
+   "award_date": [
+    "b",
+    "b"
+   ],
+   "has_voluntary_extension": [
+    "b",
+    "b"
+   ],
+   "remaining_extension_count": [
+    "b",
+    "u"
+   ],
+   "pricing_confidentiality": [
+    "b",
+    "b"
+   ],
+   "contract_expiration_date": [
+    "u",
+    "u"
+   ],
+   "total_monthly_recurring_cost": [
+    "u",
+    "u"
+   ],
+   "total_one_time_costs": [
+    "u",
+    "u"
+   ],
+   "total_pre_discount_costs": [
+    "u",
+    "u"
+   ],
+   "dis_pct": [
+    "u",
+    "u"
+   ],
+   "funding_commitment_request": [
+    "u",
+    "u"
+   ],
+   "organization_entity_type_name": [
+    "b",
+    "b"
+   ],
+   "service_start_date": [
+    "u",
+    "a"
+   ],
+   "actual_start_date": [
+    "a",
+    "a"
+   ],
+   "f486_case_status": [
+    "a",
+    "a"
+   ],
+   "invoicing_ready": [
+    "a",
+    "a"
+   ],
+   "last_date_to_invoice": [
+    "a",
+    "a"
+   ],
+   "wave_sequence_number": [
+    "a",
+    "a"
+   ],
+   "fcdl_letter_date": [
+    "a",
+    "a"
+   ],
+   "appeal_wave_number": [
+    "a",
+    "a"
+   ],
+   "revised_fcdl_date": [
+    "a",
+    "a"
+   ],
+   "invoicing_mode": [
+    "a",
+    "a"
+   ],
+   "total_authorized_disbursement": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "storage_incentives": {
+  "split": "train",
+  "answers": {
+   "stage": [
+    "aaa",
+    "aaa"
+   ],
+   "project_status": [
+    "aaa",
+    "aaa"
+   ],
+   "county": [
+    "bbb",
+    "bbb"
+   ],
+   "usda_rurality": [
+    "bbb",
+    "bbb"
+   ],
+   "eligible_system_owner": [
+    "uuu",
+    "bbb"
+   ],
+   "edc": [
+    "bbb",
+    "bbb"
+   ],
+   "sector": [
+    "bbb",
+    "bbb"
+   ],
+   "customer_type": [
+    "bbb",
+    "bbb"
+   ],
+   "priority_customer_indicator": [
+    "uuu",
+    "ubb"
+   ],
+   "grid_edge": [
+    "bbb",
+    "bbb"
+   ],
+   "small_business": [
+    "bbb",
+    "bbb"
+   ],
+   "low_income": [
+    "bbb",
+    "bbb"
+   ],
+   "on_site_fossil_fuel": [
+    "uuu",
+    "uub"
+   ],
+   "pre_existing_storage_system": [
+    "bbb",
+    "bbb"
+   ],
+   "total_system_power_kw": [
+    "uuu",
+    "uub"
+   ],
+   "total_system_energy_capacity": [
+    "uuu",
+    "uub"
+   ],
+   "annual_peak_demand_kw": [
+    "bbb",
+    "bbb"
+   ],
+   "installed_location": [
+    "uuu",
+    "uub"
+   ],
+   "system_pairing_original": [
+    "uuu",
+    "uub"
+   ],
+   "system_pairing": [
+    "uuu",
+    "uub"
+   ],
+   "paired_pv_system_size": [
+    "uuu",
+    "uub"
+   ],
+   "up_front_incentive": [
+    "aaa",
+    "aau"
+   ],
+   "total_battery_cost": [
+    "uuu",
+    "uub"
+   ],
+   "total_contract_price": [
+    "uuu",
+    "uub"
+   ],
+   "gross_cost": [
+    "uuu",
+    "uub"
+   ],
+   "incentive_step": [
+    "abb",
+    "abb"
+   ],
+   "created_date": [
+    "bbb",
+    "bbb"
+   ],
+   "application_date": [
+    "bbb",
+    "bbb"
+   ],
+   "approval_date": [
+    "abb",
+    "abb"
+   ],
+   "energize_date": [
+    "aab",
+    "aab"
+   ],
+   "completed_date": [
+    "aaa",
+    "aaa"
+   ],
+   "total_capital_deployed": [
+    "uuu",
+    "aau"
+   ],
+   "totaltaxrevenuegenerated": [
+    "uuu",
+    "aaa"
+   ],
+   "total_jobs": [
+    "uuu",
+    "aaa"
+   ]
+  }
+ },
+ "garment_teams": {
+  "split": "dev",
+  "answers": {
+   "date": [
+    "b",
+    "b"
+   ],
+   "quarter": [
+    "b",
+    "b"
+   ],
+   "department": [
+    "b",
+    "b"
+   ],
+   "day": [
+    "b",
+    "b"
+   ],
+   "team": [
+    "b",
+    "b"
+   ],
+   "targeted_productivity": [
+    "b",
+    "b"
+   ],
+   "smv": [
+    "b",
+    "b"
+   ],
+   "wip": [
+    "u",
+    "u"
+   ],
+   "over_time": [
+    "a",
+    "a"
+   ],
+   "incentive": [
+    "u",
+    "u"
+   ],
+   "idle_time": [
+    "a",
+    "a"
+   ],
+   "idle_men": [
+    "a",
+    "a"
+   ],
+   "no_of_style_change": [
+    "u",
+    "u"
+   ],
+   "no_of_workers": [
+    "b",
+    "b"
+   ],
+   "actual_productivity": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "animal_shelter": {
+  "split": "dev",
+  "answers": {
+   "intake_type": [
+    "b",
+    "b"
+   ],
+   "intake_condition": [
+    "b",
+    "b"
+   ],
+   "animal_type": [
+    "b",
+    "b"
+   ],
+   "sex_upon_intake": [
+    "b",
+    "b"
+   ],
+   "age_upon_intake": [
+    "b",
+    "b"
+   ],
+   "breed": [
+    "b",
+    "b"
+   ],
+   "color": [
+    "b",
+    "b"
+   ],
+   "intake_at": [
+    "b",
+    "b"
+   ],
+   "outcome_type": [
+    "a",
+    "a"
+   ],
+   "outcome_subtype": [
+    "a",
+    "a"
+   ],
+   "sex_upon_outcome": [
+    "a",
+    "a"
+   ],
+   "age_upon_outcome": [
+    "a",
+    "a"
+   ],
+   "outcome_at": [
+    "a",
+    "a"
+   ],
+   "days_in_shelter": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "online_shoppers": {
+  "split": "dev",
+  "answers": {
+   "Administrative": [
+    "a",
+    "a"
+   ],
+   "Administrative_Duration": [
+    "a",
+    "a"
+   ],
+   "Informational": [
+    "a",
+    "a"
+   ],
+   "Informational_Duration": [
+    "a",
+    "a"
+   ],
+   "ProductRelated": [
+    "a",
+    "a"
+   ],
+   "ProductRelated_Duration": [
+    "a",
+    "a"
+   ],
+   "BounceRates": [
+    "u",
+    "u"
+   ],
+   "ExitRates": [
+    "u",
+    "u"
+   ],
+   "PageValues": [
+    "u",
+    "u"
+   ],
+   "SpecialDay": [
+    "b",
+    "b"
+   ],
+   "Month": [
+    "b",
+    "b"
+   ],
+   "OperatingSystems": [
+    "b",
+    "b"
+   ],
+   "Browser": [
+    "b",
+    "b"
+   ],
+   "Region": [
+    "b",
+    "b"
+   ],
+   "TrafficType": [
+    "b",
+    "b"
+   ],
+   "VisitorType": [
+    "b",
+    "b"
+   ],
+   "Weekend": [
+    "b",
+    "b"
+   ],
+   "Revenue": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "uk_collisions": {
+  "split": "dev",
+  "answers": {
+   "police_force": [
+    "bbb",
+    "bbb"
+   ],
+   "collision_severity": [
+    "aaa",
+    "aaa"
+   ],
+   "number_of_vehicles": [
+    "abb",
+    "abb"
+   ],
+   "number_of_casualties": [
+    "aaa",
+    "aub"
+   ],
+   "date": [
+    "bbb",
+    "bbb"
+   ],
+   "day_of_week": [
+    "bbb",
+    "bbb"
+   ],
+   "time": [
+    "bbb",
+    "bbb"
+   ],
+   "local_authority_ons_district": [
+    "bbb",
+    "bbb"
+   ],
+   "local_authority_highway": [
+    "bbb",
+    "bbb"
+   ],
+   "local_authority_highway_current": [
+    "bbb",
+    "bbb"
+   ],
+   "first_road_class": [
+    "bbb",
+    "bbb"
+   ],
+   "first_road_number": [
+    "bbb",
+    "bbb"
+   ],
+   "road_type": [
+    "bbb",
+    "bbb"
+   ],
+   "speed_limit": [
+    "bbb",
+    "bbb"
+   ],
+   "junction_detail_historic": [
+    "bbb",
+    "bbb"
+   ],
+   "junction_detail": [
+    "bbb",
+    "bbb"
+   ],
+   "junction_control": [
+    "bbb",
+    "bbb"
+   ],
+   "second_road_class": [
+    "bbb",
+    "bbb"
+   ],
+   "second_road_number": [
+    "bbb",
+    "bbb"
+   ],
+   "pedestrian_crossing_human_control_historic": [
+    "bbb",
+    "bbb"
+   ],
+   "pedestrian_crossing_physical_facilities_historic": [
+    "bbb",
+    "bbb"
+   ],
+   "pedestrian_crossing": [
+    "bbb",
+    "bbb"
+   ],
+   "light_conditions": [
+    "bbb",
+    "bbb"
+   ],
+   "weather_conditions": [
+    "bbb",
+    "bbb"
+   ],
+   "road_surface_conditions": [
+    "bbb",
+    "bbb"
+   ],
+   "special_conditions_at_site": [
+    "bbb",
+    "bbb"
+   ],
+   "carriageway_hazards_historic": [
+    "bbb",
+    "bbb"
+   ],
+   "carriageway_hazards": [
+    "bbb",
+    "bbb"
+   ],
+   "urban_or_rural_area": [
+    "bbb",
+    "bbb"
+   ],
+   "did_police_officer_attend_scene_of_accident": [
+    "aab",
+    "aab"
+   ],
+   "trunk_road_flag": [
+    "bbb",
+    "bbb"
+   ],
+   "enhanced_severity_collision": [
+    "aaa",
+    "aaa"
+   ],
+   "collision_injury_based": [
+    "uuu",
+    "uuu"
+   ],
+   "collision_adjusted_severity_serious": [
+    "aaa",
+    "aaa"
+   ],
+   "collision_adjusted_severity_slight": [
+    "aaa",
+    "aaa"
+   ]
+  }
+ },
+ "rail_crossings": {
+  "split": "dev",
+  "answers": {
+   "date": [
+    "bb",
+    "bb"
+   ],
+   "time": [
+    "bb",
+    "bb"
+   ],
+   "statename": [
+    "bb",
+    "bb"
+   ],
+   "publicprivate": [
+    "bb",
+    "bb"
+   ],
+   "highwayuser": [
+    "bb",
+    "bb"
+   ],
+   "estimatedvehiclespeed": [
+    "ab",
+    "ab"
+   ],
+   "vehicledirection": [
+    "ab",
+    "bb"
+   ],
+   "highwayuserposition": [
+    "ab",
+    "bb"
+   ],
+   "equipmentinvolved": [
+    "ab",
+    "bb"
+   ],
+   "equipmentstruck": [
+    "ab",
+    "ab"
+   ],
+   "hazmatinvolvement": [
+    "bb",
+    "bb"
+   ],
+   "hazmatreleasedby": [
+    "aa",
+    "aa"
+   ],
+   "temperature": [
+    "bb",
+    "bb"
+   ],
+   "visibility": [
+    "bb",
+    "bb"
+   ],
+   "weathercondition": [
+    "bb",
+    "bb"
+   ],
+   "equipmenttype": [
+    "bb",
+    "bb"
+   ],
+   "tracktype": [
+    "bb",
+    "bb"
+   ],
+   "trackclass": [
+    "bb",
+    "bb"
+   ],
+   "numberoflocomotiveunits": [
+    "bb",
+    "bb"
+   ],
+   "numberofcars": [
+    "bb",
+    "bb"
+   ],
+   "trainspeed": [
+    "ab",
+    "ub"
+   ],
+   "crossingwarningexpanded1": [
+    "bb",
+    "bb"
+   ],
+   "crossingwarning": [
+    "ab",
+    "bb"
+   ],
+   "roadwaycondition": [
+    "bb",
+    "bb"
+   ],
+   "crossingilluminated": [
+    "bb",
+    "bb"
+   ],
+   "userage": [
+    "bb",
+    "bb"
+   ],
+   "highwayuseraction": [
+    "ab",
+    "ub"
+   ],
+   "viewobstruction": [
+    "bb",
+    "bb"
+   ],
+   "drivercondition": [
+    "aa",
+    "aa"
+   ],
+   "driverinvehicle": [
+    "ab",
+    "bb"
+   ],
+   "crossinguserskilled": [
+    "aa",
+    "aa"
+   ],
+   "crossingusersinjured": [
+    "aa",
+    "aa"
+   ],
+   "vehicledamagecost": [
+    "aa",
+    "aa"
+   ],
+   "numbervehicleoccupants": [
+    "uu",
+    "bb"
+   ],
+   "employeesinjured": [
+    "aa",
+    "aa"
+   ],
+   "numberpeopleontrain": [
+    "uu",
+    "bb"
+   ],
+   "form54filed": [
+    "aa",
+    "aa"
+   ],
+   "passengersinjured": [
+    "aa",
+    "aa"
+   ],
+   "videotaken": [
+    "uu",
+    "au"
+   ],
+   "videoused": [
+    "uu",
+    "aa"
+   ],
+   "totalkilledform57": [
+    "aa",
+    "aa"
+   ],
+   "totalinjuredform57": [
+    "aa",
+    "aa"
+   ]
+  }
+ },
+ "diabetes_stays": {
+  "split": "test_a",
+  "answers": {
+   "age": [
+    "bb",
+    "bb"
+   ],
+   "admission_type_id": [
+    "bb",
+    "bb"
+   ],
+   "discharge_disposition_id": [
+    "ab",
+    "ab"
+   ],
+   "admission_source_id": [
+    "bb",
+    "bb"
+   ],
+   "time_in_hospital": [
+    "ab",
+    "ab"
+   ],
+   "payer_code": [
+    "uu",
+    "ub"
+   ],
+   "medical_specialty": [
+    "bb",
+    "bb"
+   ],
+   "num_lab_procedures": [
+    "ab",
+    "ab"
+   ],
+   "num_procedures": [
+    "ab",
+    "ab"
+   ],
+   "num_medications": [
+    "ab",
+    "ab"
+   ],
+   "number_outpatient": [
+    "bb",
+    "bb"
+   ],
+   "number_emergency": [
+    "bb",
+    "bb"
+   ],
+   "number_inpatient": [
+    "bb",
+    "bb"
+   ],
+   "diag_1": [
+    "uu",
+    "au"
+   ],
+   "diag_2": [
+    "uu",
+    "au"
+   ],
+   "diag_3": [
+    "uu",
+    "au"
+   ],
+   "number_diagnoses": [
+    "uu",
+    "au"
+   ],
+   "max_glu_serum": [
+    "ab",
+    "ab"
+   ],
+   "A1Cresult": [
+    "ab",
+    "ab"
+   ],
+   "metformin": [
+    "ab",
+    "ab"
+   ],
+   "glipizide": [
+    "ab",
+    "ab"
+   ],
+   "glyburide": [
+    "ab",
+    "ab"
+   ],
+   "insulin": [
+    "ab",
+    "ab"
+   ],
+   "change": [
+    "ab",
+    "ab"
+   ],
+   "diabetesMed": [
+    "ab",
+    "ab"
+   ],
+   "readmitted": [
+    "aa",
+    "aa"
+   ]
+  }
+ },
+ "it_incidents": {
+  "split": "test_a",
+  "answers": {
+   "opened_at": [
+    "b",
+    "b"
+   ],
+   "contact_type": [
+    "b",
+    "b"
+   ],
+   "location": [
+    "b",
+    "b"
+   ],
+   "category": [
+    "b",
+    "b"
+   ],
+   "subcategory": [
+    "b",
+    "b"
+   ],
+   "u_symptom": [
+    "b",
+    "b"
+   ],
+   "impact": [
+    "b",
+    "b"
+   ],
+   "urgency": [
+    "b",
+    "b"
+   ],
+   "priority": [
+    "b",
+    "b"
+   ],
+   "assignment_group": [
+    "b",
+    "b"
+   ],
+   "final_reassignment_count": [
+    "a",
+    "a"
+   ],
+   "final_reopen_count": [
+    "a",
+    "a"
+   ],
+   "final_sys_mod_count": [
+    "a",
+    "a"
+   ],
+   "knowledge": [
+    "a",
+    "a"
+   ],
+   "u_priority_confirmation": [
+    "a",
+    "a"
+   ],
+   "notify": [
+    "a",
+    "a"
+   ],
+   "problem_id": [
+    "a",
+    "a"
+   ],
+   "rfc": [
+    "a",
+    "a"
+   ],
+   "vendor": [
+    "a",
+    "a"
+   ],
+   "caused_by": [
+    "a",
+    "a"
+   ],
+   "made_sla": [
+    "a",
+    "a"
+   ],
+   "closed_code": [
+    "a",
+    "a"
+   ],
+   "resolved_at": [
+    "a",
+    "a"
+   ],
+   "closed_at": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "heart_attack": {
+  "split": "test_a",
+  "answers": {
+   "AGE": [
+    "bbb",
+    "bbb"
+   ],
+   "SEX": [
+    "bbb",
+    "bbb"
+   ],
+   "INF_ANAM": [
+    "bbb",
+    "bbb"
+   ],
+   "STENOK_AN": [
+    "bbb",
+    "bbb"
+   ],
+   "FK_STENOK": [
+    "bbb",
+    "bbb"
+   ],
+   "IBS_POST": [
+    "bbb",
+    "bbb"
+   ],
+   "GB": [
+    "bbb",
+    "bbb"
+   ],
+   "DLIT_AG": [
+    "bbb",
+    "bbb"
+   ],
+   "ZSN_A": [
+    "bbb",
+    "bbb"
+   ],
+   "endocr_01": [
+    "bbb",
+    "bbb"
+   ],
+   "endocr_02": [
+    "bbb",
+    "bbb"
+   ],
+   "zab_leg_01": [
+    "bbb",
+    "bbb"
+   ],
+   "zab_leg_02": [
+    "bbb",
+    "bbb"
+   ],
+   "S_AD_KBRIG": [
+    "bbb",
+    "bbb"
+   ],
+   "D_AD_KBRIG": [
+    "bbb",
+    "bbb"
+   ],
+   "S_AD_ORIT": [
+    "abb",
+    "abb"
+   ],
+   "D_AD_ORIT": [
+    "abb",
+    "abb"
+   ],
+   "O_L_POST": [
+    "abb",
+    "abb"
+   ],
+   "K_SH_POST": [
+    "abb",
+    "abb"
+   ],
+   "MP_TP_POST": [
+    "abb",
+    "abb"
+   ],
+   "GT_POST": [
+    "abb",
+    "abb"
+   ],
+   "FIB_G_POST": [
+    "abb",
+    "abb"
+   ],
+   "ant_im": [
+    "uuu",
+    "ubb"
+   ],
+   "inf_im": [
+    "uuu",
+    "ubb"
+   ],
+   "K_BLOOD": [
+    "uuu",
+    "abb"
+   ],
+   "NA_BLOOD": [
+    "uuu",
+    "abb"
+   ],
+   "ALT_BLOOD": [
+    "uuu",
+    "abb"
+   ],
+   "AST_BLOOD": [
+    "uuu",
+    "abb"
+   ],
+   "L_BLOOD": [
+    "uuu",
+    "abb"
+   ],
+   "ROE": [
+    "uuu",
+    "abb"
+   ],
+   "TIME_B_S": [
+    "abb",
+    "bbb"
+   ],
+   "R_AB_1_n": [
+    "abb",
+    "abb"
+   ],
+   "R_AB_2_n": [
+    "aab",
+    "aab"
+   ],
+   "R_AB_3_n": [
+    "aab",
+    "aab"
+   ],
+   "NA_KB": [
+    "bbb",
+    "bbb"
+   ],
+   "NOT_NA_KB": [
+    "bbb",
+    "bbb"
+   ],
+   "LID_KB": [
+    "bbb",
+    "bbb"
+   ],
+   "NITR_S": [
+    "uuu",
+    "abb"
+   ],
+   "NA_R_1_n": [
+    "abb",
+    "abb"
+   ],
+   "NA_R_2_n": [
+    "aab",
+    "aab"
+   ],
+   "NA_R_3_n": [
+    "aab",
+    "aab"
+   ],
+   "NOT_NA_1_n": [
+    "abb",
+    "abb"
+   ],
+   "NOT_NA_2_n": [
+    "aab",
+    "aab"
+   ],
+   "NOT_NA_3_n": [
+    "aab",
+    "aab"
+   ],
+   "FIBR_PREDS": [
+    "aaa",
+    "aaa"
+   ],
+   "OTEK_LANC": [
+    "aaa",
+    "aaa"
+   ],
+   "RAZRIV": [
+    "aaa",
+    "aaa"
+   ],
+   "ZSN": [
+    "aaa",
+    "aaa"
+   ],
+   "REC_IM": [
+    "aaa",
+    "aaa"
+   ],
+   "P_IM_STEN": [
+    "aaa",
+    "aaa"
+   ],
+   "LET_IS": [
+    "aaa",
+    "aaa"
+   ]
+  }
+ },
+ "heart_disease": {
+  "split": "test_a",
+  "answers": {
+   "age": [
+    "bbb",
+    "bbb"
+   ],
+   "sex": [
+    "bbb",
+    "bbb"
+   ],
+   "cp": [
+    "bbb",
+    "bbb"
+   ],
+   "trestbps": [
+    "bbb",
+    "bbb"
+   ],
+   "chol": [
+    "bbb",
+    "bbb"
+   ],
+   "fbs": [
+    "bbb",
+    "bbb"
+   ],
+   "restecg": [
+    "bbb",
+    "bbb"
+   ],
+   "thalach": [
+    "abb",
+    "abb"
+   ],
+   "exang": [
+    "abb",
+    "abb"
+   ],
+   "oldpeak": [
+    "abb",
+    "abb"
+   ],
+   "slope": [
+    "abb",
+    "abb"
+   ],
+   "ca": [
+    "aab",
+    "aab"
+   ],
+   "thal": [
+    "aab",
+    "aab"
+   ],
+   "num": [
+    "aaa",
+    "aaa"
+   ]
+  }
+ },
+ "purchase_orders": {
+  "split": "test_a",
+  "answers": {
+   "Item Type": [
+    "bb",
+    "bb"
+   ],
+   "GR-Based Inv. Verif.": [
+    "bb",
+    "bb"
+   ],
+   "Goods Receipt": [
+    "bb",
+    "bb"
+   ],
+   "Company": [
+    "bb",
+    "bb"
+   ],
+   "Spend classification text": [
+    "bb",
+    "bb"
+   ],
+   "Spend area text": [
+    "bb",
+    "bb"
+   ],
+   "Sub spend area text": [
+    "bb",
+    "bb"
+   ],
+   "Document Type": [
+    "bb",
+    "bb"
+   ],
+   "Item Category": [
+    "bb",
+    "bb"
+   ],
+   "order_created_at": [
+    "bb",
+    "bb"
+   ],
+   "order_value": [
+    "bb",
+    "bb"
+   ],
+   "vendor_invoice_dated": [
+    "uu",
+    "ab"
+   ],
+   "first_goods_receipt_at": [
+    "uu",
+    "aa"
+   ],
+   "goods_receipt_count": [
+    "aa",
+    "aa"
+   ],
+   "first_invoice_receipt_at": [
+    "ab",
+    "ab"
+   ],
+   "invoice_receipt_count": [
+    "aa",
+    "aa"
+   ],
+   "price_change_count": [
+    "aa",
+    "aa"
+   ],
+   "quantity_change_count": [
+    "aa",
+    "aa"
+   ],
+   "invoice_cleared_at": [
+    "aa",
+    "aa"
+   ],
+   "payment_block_removed_at": [
+    "aa",
+    "aa"
+   ],
+   "last_event_at": [
+    "aa",
+    "aa"
+   ],
+   "event_count": [
+    "aa",
+    "aa"
+   ]
+  }
+ },
+ "air_freight": {
+  "split": "test_a",
+  "answers": {
+   "legs": [
+    "uuu",
+    "bbb"
+   ],
+   "i1_rcs_p": [
+    "bbb",
+    "bbb"
+   ],
+   "i1_rcs_e": [
+    "abb",
+    "abb"
+   ],
+   "i1_dep_1_p": [
+    "bbb",
+    "bbb"
+   ],
+   "i1_dep_1_e": [
+    "abb",
+    "abb"
+   ],
+   "i1_rcf_1_p": [
+    "bbb",
+    "bbb"
+   ],
+   "i1_rcf_1_e": [
+    "abb",
+    "abb"
+   ],
+   "i1_dlv_p": [
+    "bbb",
+    "bbb"
+   ],
+   "i1_dlv_e": [
+    "abb",
+    "abb"
+   ],
+   "i1_hops": [
+    "bbb",
+    "bbb"
+   ],
+   "o_rcs_p": [
+    "bbb",
+    "bbb"
+   ],
+   "o_rcs_e": [
+    "aab",
+    "aab"
+   ],
+   "o_dep_1_p": [
+    "bbb",
+    "bbb"
+   ],
+   "o_dep_1_e": [
+    "aab",
+    "aab"
+   ],
+   "o_rcf_1_p": [
+    "bbb",
+    "bbb"
+   ],
+   "o_rcf_1_e": [
+    "aab",
+    "aab"
+   ],
+   "o_dlv_p": [
+    "bbb",
+    "bbb"
+   ],
+   "o_dlv_e": [
+    "aaa",
+    "aaa"
+   ],
+   "o_hops": [
+    "bbb",
+    "bbb"
+   ]
+  }
+ },
+ "world_bank": {
+  "split": "test_a",
+  "answers": {
+   "agreement_type": [
+    "bb",
+    "bb"
+   ],
+   "approval_fy": [
+    "bb",
+    "bb"
+   ],
+   "bank_performance": [
+    "aa",
+    "aa"
+   ],
+   "country": [
+    "bb",
+    "bb"
+   ],
+   "country_fcs_lending_group": [
+    "uu",
+    "uu"
+   ],
+   "country_fcs_status": [
+    "uu",
+    "uu"
+   ],
+   "country_lending_group": [
+    "uu",
+    "uu"
+   ],
+   "evaluation_fy": [
+    "aa",
+    "aa"
+   ],
+   "evaluation_type": [
+    "aa",
+    "aa"
+   ],
+   "final_closing_fy": [
+    "ab",
+    "ab"
+   ],
+   "global_practice": [
+    "uu",
+    "uu"
+   ],
+   "lending_instrument_type": [
+    "bb",
+    "bb"
+   ],
+   "me_quality": [
+    "aa",
+    "aa"
+   ],
+   "outcome_rating": [
+    "aa",
+    "aa"
+   ],
+   "practice_group": [
+    "uu",
+    "uu"
+   ],
+   "quality_at_entry": [
+    "aa",
+    "aa"
+   ],
+   "quality_of_supervision": [
+    "aa",
+    "aa"
+   ],
+   "wb_region": [
+    "bb",
+    "bb"
+   ]
+  }
+ },
+ "drug_recalls": {
+  "split": "test_a",
+  "answers": {
+   "state": [
+    "b",
+    "b"
+   ],
+   "country": [
+    "b",
+    "b"
+   ],
+   "product_quantity": [
+    "b",
+    "u"
+   ],
+   "reason_for_recall": [
+    "b",
+    "b"
+   ],
+   "distribution_pattern": [
+    "b",
+    "b"
+   ],
+   "voluntary_mandated": [
+    "b",
+    "b"
+   ],
+   "initial_firm_notification": [
+    "b",
+    "b"
+   ],
+   "recall_initiation_date": [
+    "b",
+    "b"
+   ],
+   "center_classification_date": [
+    "a",
+    "a"
+   ],
+   "report_date": [
+    "a",
+    "a"
+   ],
+   "termination_date": [
+    "a",
+    "a"
+   ],
+   "status": [
+    "a",
+    "a"
+   ],
+   "classification": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "device_clearances": {
+  "split": "test_a",
+  "answers": {
+   "state": [
+    "b",
+    "b"
+   ],
+   "country_code": [
+    "b",
+    "b"
+   ],
+   "device_name": [
+    "b",
+    "b"
+   ],
+   "product_code": [
+    "u",
+    "u"
+   ],
+   "advisory_committee": [
+    "u",
+    "u"
+   ],
+   "advisory_committee_description": [
+    "u",
+    "u"
+   ],
+   "review_advisory_committee": [
+    "u",
+    "u"
+   ],
+   "clearance_type": [
+    "b",
+    "b"
+   ],
+   "third_party_flag": [
+    "u",
+    "b"
+   ],
+   "expedited_review_flag": [
+    "u",
+    "u"
+   ],
+   "statement_or_summary": [
+    "b",
+    "b"
+   ],
+   "date_received": [
+    "b",
+    "b"
+   ],
+   "decision_date": [
+    "a",
+    "a"
+   ],
+   "decision_code": [
+    "a",
+    "a"
+   ],
+   "decision_description": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "mine_accidents": {
+  "split": "test_a",
+  "answers": {
+   "CAL_YR": [
+    "bb",
+    "ab"
+   ],
+   "ACCIDENT_DT": [
+    "ab",
+    "ab"
+   ],
+   "ACCIDENT_TIME": [
+    "ab",
+    "ab"
+   ],
+   "SHIFT_BEGIN_TIME": [
+    "bb",
+    "bb"
+   ],
+   "SUBUNIT": [
+    "bb",
+    "ab"
+   ],
+   "DEGREE_INJURY": [
+    "aa",
+    "aa"
+   ],
+   "FIPS_STATE_CD": [
+    "bb",
+    "bb"
+   ],
+   "UG_LOCATION": [
+    "ab",
+    "ab"
+   ],
+   "UG_MINING_METHOD": [
+    "bb",
+    "ab"
+   ],
+   "MINING_EQUIP": [
+    "ab",
+    "ab"
+   ],
+   "CLASSIFICATION": [
+    "ab",
+    "ab"
+   ],
+   "ACCIDENT_TYPE": [
+    "ab",
+    "ab"
+   ],
+   "NO_INJURIES": [
+    "ab",
+    "aa"
+   ],
+   "TOT_EXPER": [
+    "bb",
+    "bb"
+   ],
+   "MINE_EXPER": [
+    "bb",
+    "bb"
+   ],
+   "JOB_EXPER": [
+    "bb",
+    "bb"
+   ],
+   "OCCUPATION": [
+    "bb",
+    "bb"
+   ],
+   "ACTIVITY": [
+    "ab",
+    "ab"
+   ],
+   "INJURY_SOURCE": [
+    "ab",
+    "ab"
+   ],
+   "NATURE_INJURY": [
+    "ab",
+    "au"
+   ],
+   "INJ_BODY_PART": [
+    "ab",
+    "ab"
+   ],
+   "SCHEDULE_CHARGE": [
+    "aa",
+    "aa"
+   ],
+   "DAYS_RESTRICT": [
+    "aa",
+    "aa"
+   ],
+   "DAYS_LOST": [
+    "aa",
+    "aa"
+   ],
+   "TRANS_TERM": [
+    "aa",
+    "aa"
+   ],
+   "RETURN_TO_WORK_DT": [
+    "aa",
+    "aa"
+   ],
+   "IMMED_NOTIFY": [
+    "ab",
+    "au"
+   ],
+   "INVEST_BEGIN_DT": [
+    "aa",
+    "aa"
+   ],
+   "COAL_METAL_IND": [
+    "bb",
+    "bb"
+   ]
+  }
+ },
+ "storm_events": {
+  "split": "test_a",
+  "answers": {
+   "STATE": [
+    "bb",
+    "bb"
+   ],
+   "MONTH_NAME": [
+    "bb",
+    "bb"
+   ],
+   "EVENT_TYPE": [
+    "uu",
+    "ub"
+   ],
+   "CZ_TYPE": [
+    "bb",
+    "bb"
+   ],
+   "WFO": [
+    "bb",
+    "bb"
+   ],
+   "BEGIN_DATE_TIME": [
+    "bb",
+    "bb"
+   ],
+   "CZ_TIMEZONE": [
+    "bb",
+    "bb"
+   ],
+   "END_DATE_TIME": [
+    "ab",
+    "ab"
+   ],
+   "INJURIES_DIRECT": [
+    "aa",
+    "aa"
+   ],
+   "INJURIES_INDIRECT": [
+    "aa",
+    "aa"
+   ],
+   "DEATHS_DIRECT": [
+    "aa",
+    "aa"
+   ],
+   "DEATHS_INDIRECT": [
+    "aa",
+    "aa"
+   ],
+   "DAMAGE_PROPERTY": [
+    "aa",
+    "aa"
+   ],
+   "DAMAGE_CROPS": [
+    "aa",
+    "aa"
+   ],
+   "SOURCE": [
+    "uu",
+    "au"
+   ],
+   "MAGNITUDE": [
+    "ab",
+    "ab"
+   ],
+   "MAGNITUDE_TYPE": [
+    "ab",
+    "ab"
+   ],
+   "FLOOD_CAUSE": [
+    "uu",
+    "uu"
+   ],
+   "CATEGORY": [
+    "uu",
+    "uu"
+   ],
+   "TOR_F_SCALE": [
+    "aa",
+    "aa"
+   ],
+   "TOR_LENGTH": [
+    "uu",
+    "au"
+   ],
+   "TOR_WIDTH": [
+    "uu",
+    "au"
+   ],
+   "TOR_OTHER_WFO": [
+    "uu",
+    "ab"
+   ]
+  }
+ },
+ "bank_marketing": {
+  "split": "test_b",
+  "answers": {
+   "age": [
+    "b",
+    "b"
+   ],
+   "job": [
+    "b",
+    "b"
+   ],
+   "marital": [
+    "b",
+    "b"
+   ],
+   "education": [
+    "b",
+    "b"
+   ],
+   "default": [
+    "b",
+    "b"
+   ],
+   "housing": [
+    "b",
+    "b"
+   ],
+   "loan": [
+    "b",
+    "b"
+   ],
+   "contact": [
+    "b",
+    "b"
+   ],
+   "month": [
+    "b",
+    "b"
+   ],
+   "day_of_week": [
+    "b",
+    "b"
+   ],
+   "duration": [
+    "a",
+    "a"
+   ],
+   "campaign": [
+    "b",
+    "b"
+   ],
+   "pdays": [
+    "b",
+    "b"
+   ],
+   "previous": [
+    "b",
+    "b"
+   ],
+   "poutcome": [
+    "b",
+    "b"
+   ],
+   "emp.var.rate": [
+    "b",
+    "u"
+   ],
+   "cons.price.idx": [
+    "b",
+    "u"
+   ],
+   "cons.conf.idx": [
+    "b",
+    "u"
+   ],
+   "euribor3m": [
+    "b",
+    "b"
+   ],
+   "nr.employed": [
+    "b",
+    "u"
+   ]
+  }
+ },
+ "machine_failure": {
+  "split": "test_b",
+  "answers": {
+   "UID": [
+    "b",
+    "b"
+   ],
+   "Product ID": [
+    "b",
+    "b"
+   ],
+   "Type": [
+    "b",
+    "b"
+   ],
+   "Air temperature": [
+    "b",
+    "b"
+   ],
+   "Process temperature": [
+    "b",
+    "b"
+   ],
+   "Rotational speed": [
+    "b",
+    "b"
+   ],
+   "Torque": [
+    "b",
+    "b"
+   ],
+   "Tool wear": [
+    "b",
+    "b"
+   ],
+   "TWF": [
+    "a",
+    "a"
+   ],
+   "HDF": [
+    "a",
+    "a"
+   ],
+   "PWF": [
+    "a",
+    "a"
+   ],
+   "OSF": [
+    "a",
+    "a"
+   ],
+   "RNF": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "hotel_bookings": {
+  "split": "test_b",
+  "answers": {
+   "hotel": [
+    "b",
+    "b"
+   ],
+   "lead_time": [
+    "b",
+    "b"
+   ],
+   "arrival_date_year": [
+    "b",
+    "b"
+   ],
+   "arrival_date_month": [
+    "b",
+    "b"
+   ],
+   "arrival_date_week_number": [
+    "b",
+    "b"
+   ],
+   "arrival_date_day_of_month": [
+    "b",
+    "b"
+   ],
+   "stays_in_weekend_nights": [
+    "u",
+    "b"
+   ],
+   "stays_in_week_nights": [
+    "u",
+    "b"
+   ],
+   "adults": [
+    "b",
+    "b"
+   ],
+   "children": [
+    "b",
+    "b"
+   ],
+   "babies": [
+    "b",
+    "b"
+   ],
+   "meal": [
+    "b",
+    "b"
+   ],
+   "country": [
+    "b",
+    "b"
+   ],
+   "market_segment": [
+    "b",
+    "b"
+   ],
+   "distribution_channel": [
+    "b",
+    "b"
+   ],
+   "is_repeated_guest": [
+    "b",
+    "b"
+   ],
+   "previous_cancellations": [
+    "b",
+    "b"
+   ],
+   "previous_bookings_not_canceled": [
+    "b",
+    "b"
+   ],
+   "reserved_room_type": [
+    "b",
+    "b"
+   ],
+   "assigned_room_type": [
+    "b",
+    "b"
+   ],
+   "booking_changes": [
+    "u",
+    "a"
+   ],
+   "deposit_type": [
+    "b",
+    "b"
+   ],
+   "agent": [
+    "b",
+    "b"
+   ],
+   "company": [
+    "b",
+    "b"
+   ],
+   "days_in_waiting_list": [
+    "b",
+    "b"
+   ],
+   "customer_type": [
+    "b",
+    "b"
+   ],
+   "adr": [
+    "u",
+    "u"
+   ],
+   "required_car_parking_spaces": [
+    "b",
+    "b"
+   ],
+   "total_of_special_requests": [
+    "b",
+    "b"
+   ],
+   "reservation_status": [
+    "a",
+    "a"
+   ],
+   "reservation_status_date": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "cirrhosis": {
+  "split": "test_b",
+  "answers": {
+   "ID": [
+    "b",
+    "b"
+   ],
+   "N_Days": [
+    "a",
+    "a"
+   ],
+   "Drug": [
+    "b",
+    "b"
+   ],
+   "Age": [
+    "b",
+    "b"
+   ],
+   "Sex": [
+    "b",
+    "b"
+   ],
+   "Ascites": [
+    "u",
+    "b"
+   ],
+   "Hepatomegaly": [
+    "u",
+    "b"
+   ],
+   "Spiders": [
+    "u",
+    "b"
+   ],
+   "Edema": [
+    "u",
+    "b"
+   ],
+   "Bilirubin": [
+    "b",
+    "b"
+   ],
+   "Cholesterol": [
+    "b",
+    "b"
+   ],
+   "Albumin": [
+    "b",
+    "b"
+   ],
+   "Copper": [
+    "b",
+    "b"
+   ],
+   "Alk_Phos": [
+    "b",
+    "b"
+   ],
+   "SGOT": [
+    "b",
+    "b"
+   ],
+   "Tryglicerides": [
+    "b",
+    "b"
+   ],
+   "Platelets": [
+    "b",
+    "b"
+   ],
+   "Prothrombin": [
+    "b",
+    "b"
+   ],
+   "Stage": [
+    "u",
+    "b"
+   ]
+  }
+ },
+ "breast_cancer_recurrence": {
+  "split": "test_b",
+  "answers": {
+   "ID": [
+    "b",
+    "b"
+   ],
+   "Time": [
+    "a",
+    "a"
+   ],
+   "radius1": [
+    "b",
+    "b"
+   ],
+   "texture1": [
+    "b",
+    "b"
+   ],
+   "perimeter1": [
+    "b",
+    "b"
+   ],
+   "area1": [
+    "b",
+    "b"
+   ],
+   "smoothness1": [
+    "b",
+    "b"
+   ],
+   "compactness1": [
+    "b",
+    "b"
+   ],
+   "concavity1": [
+    "b",
+    "b"
+   ],
+   "concave_points1": [
+    "b",
+    "b"
+   ],
+   "symmetry1": [
+    "b",
+    "b"
+   ],
+   "fractal_dimension1": [
+    "b",
+    "b"
+   ],
+   "radius2": [
+    "b",
+    "b"
+   ],
+   "texture2": [
+    "b",
+    "b"
+   ],
+   "perimeter2": [
+    "b",
+    "b"
+   ],
+   "area2": [
+    "b",
+    "b"
+   ],
+   "smoothness2": [
+    "b",
+    "b"
+   ],
+   "compactness2": [
+    "b",
+    "b"
+   ],
+   "concavity2": [
+    "b",
+    "b"
+   ],
+   "concave_points2": [
+    "b",
+    "b"
+   ],
+   "symmetry2": [
+    "b",
+    "b"
+   ],
+   "fractal_dimension2": [
+    "b",
+    "b"
+   ],
+   "radius3": [
+    "b",
+    "b"
+   ],
+   "texture3": [
+    "b",
+    "b"
+   ],
+   "perimeter3": [
+    "b",
+    "b"
+   ],
+   "area3": [
+    "b",
+    "b"
+   ],
+   "smoothness3": [
+    "b",
+    "b"
+   ],
+   "compactness3": [
+    "b",
+    "b"
+   ],
+   "concavity3": [
+    "b",
+    "b"
+   ],
+   "concave_points3": [
+    "b",
+    "b"
+   ],
+   "symmetry3": [
+    "b",
+    "b"
+   ],
+   "fractal_dimension3": [
+    "b",
+    "b"
+   ],
+   "tumor_size": [
+    "b",
+    "b"
+   ],
+   "lymph_node_status": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "flight_delays": {
+  "split": "test_b",
+  "answers": {
+   "Month": [
+    "b",
+    "b"
+   ],
+   "DayofMonth": [
+    "b",
+    "b"
+   ],
+   "DayOfWeek": [
+    "b",
+    "b"
+   ],
+   "Reporting_Airline": [
+    "b",
+    "b"
+   ],
+   "Origin": [
+    "b",
+    "b"
+   ],
+   "OriginState": [
+    "b",
+    "b"
+   ],
+   "Dest": [
+    "b",
+    "b"
+   ],
+   "DestState": [
+    "b",
+    "b"
+   ],
+   "CRSDepTime": [
+    "b",
+    "b"
+   ],
+   "DepTime": [
+    "a",
+    "a"
+   ],
+   "DepDelay": [
+    "a",
+    "a"
+   ],
+   "DepDel15": [
+    "a",
+    "a"
+   ],
+   "DepTimeBlk": [
+    "b",
+    "b"
+   ],
+   "TaxiOut": [
+    "a",
+    "a"
+   ],
+   "WheelsOff": [
+    "a",
+    "a"
+   ],
+   "WheelsOn": [
+    "a",
+    "a"
+   ],
+   "TaxiIn": [
+    "a",
+    "a"
+   ],
+   "CRSArrTime": [
+    "b",
+    "b"
+   ],
+   "ArrTime": [
+    "a",
+    "a"
+   ],
+   "ArrDelay": [
+    "a",
+    "a"
+   ],
+   "ArrDelayMinutes": [
+    "a",
+    "a"
+   ],
+   "ArrivalDelayGroups": [
+    "a",
+    "a"
+   ],
+   "ArrTimeBlk": [
+    "b",
+    "b"
+   ],
+   "CRSElapsedTime": [
+    "b",
+    "b"
+   ],
+   "ActualElapsedTime": [
+    "a",
+    "a"
+   ],
+   "AirTime": [
+    "a",
+    "a"
+   ],
+   "Distance": [
+    "b",
+    "b"
+   ],
+   "DistanceGroup": [
+    "b",
+    "b"
+   ],
+   "CarrierDelay": [
+    "a",
+    "a"
+   ],
+   "WeatherDelay": [
+    "a",
+    "a"
+   ],
+   "NASDelay": [
+    "a",
+    "a"
+   ],
+   "SecurityDelay": [
+    "a",
+    "a"
+   ],
+   "LateAircraftDelay": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "clinical_trials": {
+  "split": "test_b",
+  "answers": {
+   "why_stopped": [
+    "a",
+    "a"
+   ],
+   "has_results": [
+    "a",
+    "a"
+   ],
+   "first_submitted": [
+    "b",
+    "b"
+   ],
+   "first_posted": [
+    "b",
+    "b"
+   ],
+   "start_date": [
+    "u",
+    "a"
+   ],
+   "primary_completion_date": [
+    "a",
+    "a"
+   ],
+   "completion_date": [
+    "a",
+    "a"
+   ],
+   "completion_date_type": [
+    "a",
+    "a"
+   ],
+   "enrollment_count": [
+    "a",
+    "a"
+   ],
+   "enrollment_type": [
+    "a",
+    "a"
+   ],
+   "phases": [
+    "u",
+    "b"
+   ],
+   "sponsor_class": [
+    "u",
+    "b"
+   ],
+   "allocation": [
+    "b",
+    "b"
+   ],
+   "primary_purpose": [
+    "b",
+    "b"
+   ],
+   "masking": [
+    "b",
+    "b"
+   ],
+   "intervention_types": [
+    "b",
+    "b"
+   ],
+   "sex": [
+    "b",
+    "u"
+   ],
+   "minimum_age": [
+    "b",
+    "u"
+   ],
+   "maximum_age": [
+    "b",
+    "u"
+   ],
+   "healthy_volunteers": [
+    "b",
+    "u"
+   ],
+   "has_data_monitoring_committee": [
+    "u",
+    "u"
+   ],
+   "last_update_posted": [
+    "a",
+    "a"
+   ],
+   "results_first_posted": [
+    "a",
+    "a"
+   ],
+   "status_verified": [
+    "a",
+    "a"
+   ]
+  }
+ },
+ "sba_loans": {
+  "split": "test_b",
+  "answers": {
+   "Program": [
+    "b",
+    "b"
+   ],
+   "BorrState": [
+    "b",
+    "b"
+   ],
+   "GrossApproval": [
+    "b",
+    "b"
+   ],
+   "SBAGuaranteedApproval": [
+    "b",
+    "b"
+   ],
+   "ApprovalDate": [
+    "b",
+    "b"
+   ],
+   "ApprovalFY": [
+    "b",
+    "b"
+   ],
+   "FirstDisbursementDate": [
+    "a",
+    "a"
+   ],
+   "ProcessingMethod": [
+    "b",
+    "b"
+   ],
+   "InitialInterestRate": [
+    "b",
+    "b"
+   ],
+   "FixedorVariableInterestInd": [
+    "b",
+    "b"
+   ],
+   "TermInMonths": [
+    "u",
+    "u"
+   ],
+   "NaicsCode": [
+    "b",
+    "b"
+   ],
+   "NaicsDescription": [
+    "b",
+    "b"
+   ],
+   "FranchiseCode": [
+    "b",
+    "b"
+   ],
+   "ProjectState": [
+    "b",
+    "b"
+   ],
+   "SBADistrictOffice": [
+    "u",
+    "b"
+   ],
+   "CongressionalDistrict": [
+    "u",
+    "b"
+   ],
+   "BusinessType": [
+    "b",
+    "b"
+   ],
+   "BusinessAge": [
+    "b",
+    "b"
+   ],
+   "PaidInFullDate": [
+    "a",
+    "a"
+   ],
+   "ChargeOffDate": [
+    "a",
+    "a"
+   ],
+   "GrossChargeOffAmount": [
+    "a",
+    "a"
+   ],
+   "RevolverStatus": [
+    "u",
+    "b"
+   ],
+   "JobsSupported": [
+    "b",
+    "b"
+   ],
+   "CollateralInd": [
+    "u",
+    "b"
+   ],
+   "SoldSecMrktInd": [
+    "a",
+    "a"
+   ],
+   "AsOfDate": [
+    "u",
+    "a"
+   ]
+  }
+ },
+ "kepler_candidates": {
+  "split": "test_b",
+  "answers": {
+   "kepler_name": [
+    "a",
+    "a"
+   ],
+   "koi_vet_stat": [
+    "a",
+    "a"
+   ],
+   "koi_vet_date": [
+    "a",
+    "a"
+   ],
+   "koi_pdisposition": [
+    "a",
+    "a"
+   ],
+   "koi_score": [
+    "a",
+    "a"
+   ],
+   "koi_fpflag_nt": [
+    "a",
+    "a"
+   ],
+   "koi_fpflag_ss": [
+    "a",
+    "a"
+   ],
+   "koi_fpflag_co": [
+    "a",
+    "a"
+   ],
+   "koi_fpflag_ec": [
+    "a",
+    "a"
+   ],
+   "koi_disp_prov": [
+    "a",
+    "a"
+   ],
+   "koi_comment": [
+    "a",
+    "a"
+   ],
+   "koi_period": [
+    "b",
+    "u"
+   ],
+   "koi_time0bk": [
+    "b",
+    "u"
+   ],
+   "koi_impact": [
+    "b",
+    "u"
+   ],
+   "koi_duration": [
+    "b",
+    "u"
+   ],
+   "koi_depth": [
+    "b",
+    "u"
+   ],
+   "koi_prad": [
+    "u",
+    "u"
+   ],
+   "koi_teq": [
+    "u",
+    "u"
+   ],
+   "koi_insol": [
+    "u",
+    "u"
+   ],
+   "koi_model_snr": [
+    "b",
+    "u"
+   ],
+   "koi_tce_plnt_num": [
+    "u",
+    "u"
+   ],
+   "koi_tce_delivname": [
+    "u",
+    "u"
+   ],
+   "koi_count": [
+    "u",
+    "a"
+   ],
+   "koi_num_transits": [
+    "b",
+    "u"
+   ],
+   "koi_steff": [
+    "u",
+    "u"
+   ],
+   "koi_slogg": [
+    "u",
+    "u"
+   ],
+   "koi_srad": [
+    "u",
+    "u"
+   ],
+   "koi_kepmag": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "iranian_churn": {
+  "split": "test_b",
+  "answers": {
+   "Call  Failure": [
+    "b",
+    "b"
+   ],
+   "Complains": [
+    "b",
+    "b"
+   ],
+   "Subscription  Length": [
+    "b",
+    "b"
+   ],
+   "Charge  Amount": [
+    "b",
+    "b"
+   ],
+   "Seconds of Use": [
+    "b",
+    "b"
+   ],
+   "Frequency of use": [
+    "b",
+    "b"
+   ],
+   "Frequency of SMS": [
+    "b",
+    "b"
+   ],
+   "Distinct Called Numbers": [
+    "b",
+    "b"
+   ],
+   "Age Group": [
+    "b",
+    "b"
+   ],
+   "Tariff Plan": [
+    "b",
+    "b"
+   ],
+   "Status": [
+    "b",
+    "b"
+   ],
+   "Age": [
+    "b",
+    "b"
+   ],
+   "Customer Value": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "card_default": {
+  "split": "test_b",
+  "answers": {
+   "ID": [
+    "b",
+    "b"
+   ],
+   "X1": [
+    "b",
+    "b"
+   ],
+   "X2": [
+    "b",
+    "b"
+   ],
+   "X3": [
+    "b",
+    "b"
+   ],
+   "X4": [
+    "b",
+    "b"
+   ],
+   "X5": [
+    "b",
+    "b"
+   ],
+   "X6": [
+    "b",
+    "b"
+   ],
+   "X7": [
+    "b",
+    "b"
+   ],
+   "X8": [
+    "b",
+    "b"
+   ],
+   "X9": [
+    "b",
+    "b"
+   ],
+   "X10": [
+    "b",
+    "b"
+   ],
+   "X11": [
+    "b",
+    "b"
+   ],
+   "X12": [
+    "b",
+    "b"
+   ],
+   "X13": [
+    "b",
+    "b"
+   ],
+   "X14": [
+    "b",
+    "b"
+   ],
+   "X15": [
+    "b",
+    "b"
+   ],
+   "X16": [
+    "b",
+    "b"
+   ],
+   "X17": [
+    "b",
+    "b"
+   ],
+   "X18": [
+    "b",
+    "b"
+   ],
+   "X19": [
+    "b",
+    "b"
+   ],
+   "X20": [
+    "b",
+    "b"
+   ],
+   "X21": [
+    "b",
+    "b"
+   ],
+   "X22": [
+    "b",
+    "b"
+   ],
+   "X23": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "polish_bankruptcy": {
+  "split": "test_b",
+  "answers": {
+   "Attr1": [
+    "b",
+    "b"
+   ],
+   "Attr2": [
+    "b",
+    "b"
+   ],
+   "Attr3": [
+    "b",
+    "b"
+   ],
+   "Attr4": [
+    "b",
+    "b"
+   ],
+   "Attr5": [
+    "b",
+    "b"
+   ],
+   "Attr6": [
+    "b",
+    "b"
+   ],
+   "Attr7": [
+    "b",
+    "b"
+   ],
+   "Attr8": [
+    "b",
+    "b"
+   ],
+   "Attr9": [
+    "b",
+    "b"
+   ],
+   "Attr10": [
+    "b",
+    "b"
+   ],
+   "Attr11": [
+    "b",
+    "b"
+   ],
+   "Attr12": [
+    "b",
+    "b"
+   ],
+   "Attr13": [
+    "b",
+    "b"
+   ],
+   "Attr14": [
+    "b",
+    "b"
+   ],
+   "Attr15": [
+    "b",
+    "b"
+   ],
+   "Attr16": [
+    "b",
+    "b"
+   ],
+   "Attr17": [
+    "b",
+    "b"
+   ],
+   "Attr18": [
+    "b",
+    "b"
+   ],
+   "Attr19": [
+    "b",
+    "b"
+   ],
+   "Attr20": [
+    "b",
+    "b"
+   ],
+   "Attr21": [
+    "b",
+    "b"
+   ],
+   "Attr22": [
+    "b",
+    "b"
+   ],
+   "Attr23": [
+    "b",
+    "b"
+   ],
+   "Attr24": [
+    "b",
+    "b"
+   ],
+   "Attr25": [
+    "b",
+    "b"
+   ],
+   "Attr26": [
+    "b",
+    "b"
+   ],
+   "Attr27": [
+    "b",
+    "b"
+   ],
+   "Attr28": [
+    "b",
+    "b"
+   ],
+   "Attr29": [
+    "b",
+    "b"
+   ],
+   "Attr30": [
+    "b",
+    "b"
+   ],
+   "Attr31": [
+    "b",
+    "b"
+   ],
+   "Attr32": [
+    "b",
+    "b"
+   ],
+   "Attr33": [
+    "b",
+    "b"
+   ],
+   "Attr34": [
+    "b",
+    "b"
+   ],
+   "Attr35": [
+    "b",
+    "b"
+   ],
+   "Attr36": [
+    "b",
+    "b"
+   ],
+   "Attr37": [
+    "b",
+    "b"
+   ],
+   "Attr38": [
+    "b",
+    "b"
+   ],
+   "Attr39": [
+    "b",
+    "b"
+   ],
+   "Attr40": [
+    "b",
+    "b"
+   ],
+   "Attr41": [
+    "b",
+    "b"
+   ],
+   "Attr42": [
+    "b",
+    "b"
+   ],
+   "Attr43": [
+    "b",
+    "b"
+   ],
+   "Attr44": [
+    "b",
+    "b"
+   ],
+   "Attr45": [
+    "b",
+    "b"
+   ],
+   "Attr46": [
+    "b",
+    "b"
+   ],
+   "Attr47": [
+    "b",
+    "b"
+   ],
+   "Attr48": [
+    "b",
+    "b"
+   ],
+   "Attr49": [
+    "b",
+    "b"
+   ],
+   "Attr50": [
+    "b",
+    "b"
+   ],
+   "Attr51": [
+    "b",
+    "b"
+   ],
+   "Attr52": [
+    "b",
+    "b"
+   ],
+   "Attr53": [
+    "b",
+    "b"
+   ],
+   "Attr54": [
+    "b",
+    "b"
+   ],
+   "Attr55": [
+    "b",
+    "b"
+   ],
+   "Attr56": [
+    "b",
+    "b"
+   ],
+   "Attr57": [
+    "b",
+    "b"
+   ],
+   "Attr58": [
+    "b",
+    "b"
+   ],
+   "Attr59": [
+    "b",
+    "b"
+   ],
+   "Attr60": [
+    "b",
+    "b"
+   ],
+   "Attr61": [
+    "b",
+    "b"
+   ],
+   "Attr62": [
+    "b",
+    "b"
+   ],
+   "Attr63": [
+    "b",
+    "b"
+   ],
+   "Attr64": [
+    "b",
+    "b"
+   ]
+  }
+ },
+ "thoracic_surgery": {
+  "split": "test_b",
+  "answers": {
+   "DGN": [
+    "u",
+    "u"
+   ],
+   "PRE4": [
+    "b",
+    "b"
+   ],
+   "PRE5": [
+    "b",
+    "b"
+   ],
+   "PRE6": [
+    "b",
+    "b"
+   ],
+   "PRE7": [
+    "b",
+    "b"
+   ],
+   "PRE8": [
+    "b",
+    "b"
+   ],
+   "PRE9": [
+    "b",
+    "b"
+   ],
+   "PRE10": [
+    "b",
+    "b"
+   ],
+   "PRE11": [
+    "b",
+    "b"
+   ],
+   "PRE14": [
+    "b",
+    "b"
+   ],
+   "PRE17": [
+    "b",
+    "b"
+   ],
+   "PRE19": [
+    "b",
+    "b"
+   ],
+   "PRE25": [
+    "b",
+    "b"
+   ],
+   "PRE30": [
+    "b",
+    "b"
+   ],
+   "PRE32": [
+    "b",
+    "b"
+   ],
+   "AGE": [
+    "b",
+    "b"
+   ]
+  }
+ }
+}

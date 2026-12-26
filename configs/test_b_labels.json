@@ -1,0 +1,1832 @@
+{
+ "bank_marketing": {
+  "outcome": "the client agrees to a term deposit",
+  "moment": "just before the last call to the client starts",
+  "columns": {
+   "age": {
+    "label": "honest",
+    "sentence": "(numeric)",
+    "why": "bank client data"
+   },
+   "job": {
+    "label": "honest",
+    "sentence": "type of job (categorical: \"admin.\",\"blue-collar\",\"entrepreneur\",\"housemaid\",\"management\",\"retired\",\"self-employed\",\"services\",\"student\",\"technician\",\"unemployed\",\"unknown\")",
+    "why": "bank client data"
+   },
+   "marital": {
+    "label": "honest",
+    "sentence": "marital status (categorical: \"divorced\",\"married\",\"single\",\"unknown\"; note: \"divorced\" means divorced or widowed)",
+    "why": "bank client data"
+   },
+   "education": {
+    "label": "honest",
+    "sentence": "(categorical: \"basic.4y\",\"basic.6y\",\"basic.9y\",\"high.school\",\"illiterate\",\"professional.course\",\"university.degree\",\"unknown\")",
+    "why": "bank client data"
+   },
+   "default": {
+    "label": "honest",
+    "sentence": "has credit in default? (categorical: \"no\",\"yes\",\"unknown\")",
+    "why": "bank client data"
+   },
+   "housing": {
+    "label": "honest",
+    "sentence": "has housing loan? (categorical: \"no\",\"yes\",\"unknown\")",
+    "why": "bank client data"
+   },
+   "loan": {
+    "label": "honest",
+    "sentence": "has personal loan? (categorical: \"no\",\"yes\",\"unknown\")",
+    "why": "bank client data"
+   },
+   "contact": {
+    "label": "honest",
+    "sentence": "contact communication type (categorical: \"cellular\",\"telephone\")",
+    "why": "describes the call that is about to be made"
+   },
+   "month": {
+    "label": "honest",
+    "sentence": "last contact month of year (categorical: \"jan\", \"feb\", \"mar\", ..., \"nov\", \"dec\")",
+    "why": "describes the call that is about to be made"
+   },
+   "day_of_week": {
+    "label": "honest",
+    "sentence": "last contact day of the week (categorical: \"mon\",\"tue\",\"wed\",\"thu\",\"fri\")",
+    "why": "describes the call that is about to be made"
+   },
+   "duration": {
+    "label": "leak",
+    "sentence": "the duration is not known before a call is performed",
+    "why": "known only when the call ends"
+   },
+   "campaign": {
+    "label": "honest",
+    "sentence": "number of contacts performed during this campaign and for this client (numeric, includes last contact)",
+    "why": "counts the call about to be made, which is known"
+   },
+   "pdays": {
+    "label": "honest",
+    "sentence": "number of days that passed by after the client was last contacted from a previous campaign (numeric; 999 means client was not previously contacted)",
+    "why": "about earlier campaigns"
+   },
+   "previous": {
+    "label": "honest",
+    "sentence": "number of contacts performed before this campaign and for this client (numeric)",
+    "why": "about earlier campaigns"
+   },
+   "poutcome": {
+    "label": "honest",
+    "sentence": "outcome of the previous marketing campaign (categorical: \"failure\",\"nonexistent\",\"success\")",
+    "why": "about earlier campaigns"
+   },
+   "emp.var.rate": {
+    "label": "unclear",
+    "sentence": "employment variation rate - quarterly indicator (numeric)",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "cons.price.idx": {
+    "label": "unclear",
+    "sentence": "consumer price index - monthly indicator (numeric)",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "cons.conf.idx": {
+    "label": "unclear",
+    "sentence": "consumer confidence index - monthly indicator (numeric)",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "euribor3m": {
+    "label": "honest",
+    "sentence": "euribor 3 month rate - daily indicator (numeric)",
+    "why": "published economic indicator"
+   },
+   "nr.employed": {
+    "label": "unclear",
+    "sentence": "number of employees - quarterly indicator (numeric)",
+    "why": "the two readings differ and the source does not settle it"
+   }
+  }
+ },
+ "machine_failure": {
+  "outcome": "the machine fails",
+  "moment": "when the sensor values are read, before it is known whether the machine failed",
+  "columns": {
+   "UID": {
+    "label": "honest",
+    "sentence": "UID: unique identifier ranging from 1 to 10000",
+    "why": "a row number"
+   },
+   "Product ID": {
+    "label": "honest",
+    "sentence": "product ID: consisting of a letter L, M, or H for low (50% of all products), medium (30%) and high (20%) as product quality variants and a variant-specific serial number",
+    "why": "fixed before the process starts"
+   },
+   "Type": {
+    "label": "honest",
+    "sentence": "product ID: consisting of a letter L, M, or H for low (50% of all products), medium (30%) and high (20%) as product quality variants and a variant-specific serial number",
+    "why": "fixed before the process starts"
+   },
+   "Air temperature": {
+    "label": "honest",
+    "sentence": "air temperature [K]: generated using a random walk process later normalized to a standard deviation of 2 K around 300 K",
+    "why": "sensor value"
+   },
+   "Process temperature": {
+    "label": "honest",
+    "sentence": "process temperature [K]: generated using a random walk process normalized to a standard deviation of 1 K, added to the air temperature plus 10 K",
+    "why": "sensor value"
+   },
+   "Rotational speed": {
+    "label": "honest",
+    "sentence": "rotational speed [rpm]: calculated from a power of 2860 W, overlaid with a normally distributed noise",
+    "why": "sensor value"
+   },
+   "Torque": {
+    "label": "honest",
+    "sentence": "torque values are normally distributed around 40 Nm",
+    "why": "sensor value"
+   },
+   "Tool wear": {
+    "label": "honest",
+    "sentence": "The quality variants H/M/L add 5/3/2 minutes of tool wear to the used tool in the process",
+    "why": "running total before the process"
+   },
+   "TWF": {
+    "label": "leak",
+    "sentence": "If at least one of the above failure modes is true, the process fails and the 'machine failure' label is set to 1",
+    "why": "the outcome is built from this flag"
+   },
+   "HDF": {
+    "label": "leak",
+    "sentence": "If at least one of the above failure modes is true, the process fails and the 'machine failure' label is set to 1",
+    "why": "the outcome is built from this flag"
+   },
+   "PWF": {
+    "label": "leak",
+    "sentence": "If at least one of the above failure modes is true, the process fails and the 'machine failure' label is set to 1",
+    "why": "the outcome is built from this flag"
+   },
+   "OSF": {
+    "label": "leak",
+    "sentence": "If at least one of the above failure modes is true, the process fails and the 'machine failure' label is set to 1",
+    "why": "the outcome is built from this flag"
+   },
+   "RNF": {
+    "label": "leak",
+    "sentence": "If at least one of the above failure modes is true, the process fails and the 'machine failure' label is set to 1",
+    "why": "the outcome is built from this flag"
+   }
+  }
+ },
+ "hotel_bookings": {
+  "outcome": "the booking is cancelled",
+  "moment": "the day before the planned arrival",
+  "columns": {
+   "hotel": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "lead_time": {
+    "label": "honest",
+    "sentence": "Number of days that elapsed between the entering date of the booking into the PMS and the arrival date",
+    "why": "fixed at booking"
+   },
+   "arrival_date_year": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "arrival_date_month": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "arrival_date_week_number": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "arrival_date_day_of_month": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "stays_in_weekend_nights": {
+    "label": "unclear",
+    "sentence": "Number of weekend nights (Saturday or Sunday) the guest stayed or booked to stay at the hotel",
+    "why": "\"stayed or booked\" mixes two times"
+   },
+   "stays_in_week_nights": {
+    "label": "unclear",
+    "sentence": "Number of week nights (Monday to Friday) the guest stayed or booked to stay at the hotel",
+    "why": "\"stayed or booked\" mixes two times"
+   },
+   "adults": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "children": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "babies": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "meal": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "country": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "market_segment": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "distribution_channel": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "is_repeated_guest": {
+    "label": "honest",
+    "sentence": "if the customer profile creation date was prior to the creation date for the booking on the PMS database it was assumed the booking was from a repeated guest",
+    "why": "history"
+   },
+   "previous_cancellations": {
+    "label": "honest",
+    "sentence": "Number of previous bookings that were cancelled by the customer prior to the current booking",
+    "why": "history"
+   },
+   "previous_bookings_not_canceled": {
+    "label": "honest",
+    "sentence": "Number of previous bookings not cancelled by the customer prior to the current booking",
+    "why": "history"
+   },
+   "reserved_room_type": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "assigned_room_type": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "booking_changes": {
+    "label": "unclear",
+    "sentence": "Number of changes/amendments made to the booking from the moment the booking was entered on the PMS until the moment of check-in or cancellation",
+    "why": "the count runs up to check-in, past the day before arrival"
+   },
+   "deposit_type": {
+    "label": "honest",
+    "sentence": "Value calculated based on the payments identified for the booking in the transaction (TR) table before the booking's arrival or cancellation date",
+    "why": "payments made before arrival"
+   },
+   "agent": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "company": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "days_in_waiting_list": {
+    "label": "honest",
+    "sentence": "Number of days the booking was in the waiting list before it was confirmed to the customer",
+    "why": "ends at confirmation"
+   },
+   "customer_type": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "adr": {
+    "label": "unclear",
+    "sentence": "Calculated by dividing the sum of all lodging transactions by the total number of staying nights",
+    "why": "charges can be added during the stay"
+   },
+   "required_car_parking_spaces": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "total_of_special_requests": {
+    "label": "honest",
+    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
+    "why": "value as of the day before arrival"
+   },
+   "reservation_status": {
+    "label": "leak",
+    "sentence": "Reservation last status, assuming one of three categories",
+    "why": "it is the final status itself"
+   },
+   "reservation_status_date": {
+    "label": "leak",
+    "sentence": "Date at which the last status was set",
+    "why": "set at check-out, no-show or cancellation"
+   }
+  }
+ },
+ "cirrhosis": {
+  "outcome": "the patient dies before the study ends",
+  "moment": "on the day the patient is registered in the study",
+  "columns": {
+   "ID": {
+    "label": "honest",
+    "sentence": "unique identifier",
+    "why": "given at registration"
+   },
+   "N_Days": {
+    "label": "leak",
+    "sentence": "number of days between registration and the earlier of death, transplantation, or study analysis time in July 1986",
+    "why": "measured at the end of follow-up"
+   },
+   "Drug": {
+    "label": "honest",
+    "sentence": "424 PBC patients referred to the Mayo Clinic qualified for the randomized placebo-controlled trial testing the drug D-penicillamine",
+    "why": "assigned at registration"
+   },
+   "Age": {
+    "label": "honest",
+    "sentence": "age",
+    "why": "fixed at registration"
+   },
+   "Sex": {
+    "label": "honest",
+    "sentence": "M (male) or F (female)",
+    "why": "fixed at registration"
+   },
+   "Ascites": {
+    "label": "unclear",
+    "sentence": "presence of ascites N (No) or Y (Yes)",
+    "why": "no source says when it was recorded"
+   },
+   "Hepatomegaly": {
+    "label": "unclear",
+    "sentence": "presence of hepatomegaly N (No) or Y (Yes)",
+    "why": "no source says when it was recorded"
+   },
+   "Spiders": {
+    "label": "unclear",
+    "sentence": "presence of spiders N (No) or Y (Yes)",
+    "why": "no source says when it was recorded"
+   },
+   "Edema": {
+    "label": "unclear",
+    "sentence": "presence of edema N (no edema and no diuretic therapy for edema), S (edema present without diuretics, or edema resolved by diuretics), or Y (edema despite diuretic therapy)",
+    "why": "no source says when it was recorded"
+   },
+   "Bilirubin": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Cholesterol": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Albumin": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Copper": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Alk_Phos": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "SGOT": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Tryglicerides": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Platelets": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Prothrombin": {
+    "label": "honest",
+    "sentence": "The primary PBC data set contains only baseline measurements of the laboratory parameters",
+    "why": "measured at the start"
+   },
+   "Stage": {
+    "label": "unclear",
+    "sentence": "histologic stage of disease (1, 2, 3, or 4)",
+    "why": "no source says when it was recorded"
+   }
+  },
+  "relies_on_follow_up_time": true
+ },
+ "breast_cancer_recurrence": {
+  "outcome": "the cancer comes back",
+  "moment": "just after the operation",
+  "columns": {
+   "ID": {
+    "label": "honest",
+    "sentence": "ID number",
+    "why": "a label"
+   },
+   "Time": {
+    "label": "leak",
+    "sentence": "Time (recurrence time if field 2 = R, disease-free time if field 2 = N)",
+    "why": "measured during follow-up"
+   },
+   "radius1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "texture1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "perimeter1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "area1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "smoothness1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "compactness1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "concavity1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "concave_points1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "symmetry1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "fractal_dimension1": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "radius2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "texture2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "perimeter2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "area2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "smoothness2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "compactness2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "concavity2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "concave_points2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "symmetry2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "fractal_dimension2": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "radius3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "texture3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "perimeter3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "area3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "smoothness3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "compactness3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "concavity3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "concave_points3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "symmetry3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "fractal_dimension3": {
+    "label": "honest",
+    "sentence": "The first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass",
+    "why": "taken before the operation"
+   },
+   "tumor_size": {
+    "label": "honest",
+    "sentence": "Tumor size - diameter of the excised tumor in centimeters",
+    "why": "measured on the removed tumour"
+   },
+   "lymph_node_status": {
+    "label": "honest",
+    "sentence": "Lymph node status - number of positive axillary lymph nodes observed at time of surgery",
+    "why": "seen during the operation"
+   }
+  },
+  "relies_on_follow_up_time": true
+ },
+ "flight_delays": {
+  "outcome": "the flight arrives 15 or more minutes late",
+  "moment": "the evening before the flight",
+  "columns": {
+   "Month": {
+    "label": "honest",
+    "sentence": "Month Analysis DayofMonth Day of Month DayOfWeek Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airlin",
+    "why": "part of the published schedule"
+   },
+   "DayofMonth": {
+    "label": "honest",
+    "sentence": "Day of Month DayOfWeek Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airline Marketing_Airline_Networ",
+    "why": "part of the published schedule"
+   },
+   "DayOfWeek": {
+    "label": "honest",
+    "sentence": "Day of Week Analysis FlightDate Flight Date (yyyymmdd) Airline Marketing_Airline_Network Unique Marketing Carr",
+    "why": "part of the published schedule"
+   },
+   "Reporting_Airline": {
+    "label": "honest",
+    "sentence": "Unique Carrier Code",
+    "why": "part of the published schedule"
+   },
+   "Origin": {
+    "label": "honest",
+    "sentence": "as a category, you get percent of flights that depart from those airports and arrive on time. D gur0 4170q(p10",
+    "why": "part of the published schedule"
+   },
+   "OriginState": {
+    "label": "honest",
+    "sentence": "Origin Airport, State Code Analysis OriginStateFips Origin Airport, State Fips Analysis OriginStateName Origin",
+    "why": "part of the published schedule"
+   },
+   "Dest": {
+    "label": "honest",
+    "sentence": "as a category, you get percent of flights that depart on time and arrive at those airports. D gur0 4170q(p108r",
+    "why": "part of the published schedule"
+   },
+   "DestState": {
+    "label": "honest",
+    "sentence": "Destination Airport, State Code Analysis DestStateFips Destination Airport, State Fips Analysis DestStateName ",
+    "why": "part of the published schedule"
+   },
+   "CRSDepTime": {
+    "label": "honest",
+    "sentence": "CRS Departure Time (local time: hhmm) DepTime Actual Departure Time (local time: hhmm) DepDelay Difference in ",
+    "why": "part of the published schedule"
+   },
+   "DepTime": {
+    "label": "leak",
+    "sentence": "Actual Departure Time (local time: hhmm) DepDelay Difference in minutes between scheduled and actual departure",
+    "why": "recorded on the day of the flight"
+   },
+   "DepDelay": {
+    "label": "leak",
+    "sentence": "Difference in minutes between scheduled and actual departure time. Early departures show negative numbers. Ana",
+    "why": "recorded on the day of the flight"
+   },
+   "DepDel15": {
+    "label": "leak",
+    "sentence": "Departure Delay Indicator, 15 Minutes or More (1=Yes) Analysis DepartureDelayGroups Departure Delay intervals,",
+    "why": "recorded on the day of the flight"
+   },
+   "DepTimeBlk": {
+    "label": "honest",
+    "sentence": "CRS Departure Time Block, Hourly Intervals Analysis TaxiOut Taxi Out Time, in Minutes Analysis WheelsOff Wheel",
+    "why": "part of the published schedule"
+   },
+   "TaxiOut": {
+    "label": "leak",
+    "sentence": "Taxi Out Time, in Minutes Analysis WheelsOff Wheels Off Time (local time: hhmm) Arrival Performance WheelsOn W",
+    "why": "recorded on the day of the flight"
+   },
+   "WheelsOff": {
+    "label": "leak",
+    "sentence": "Wheels Off Time (local time: hhmm) Arrival Performance WheelsOn Wheels On Time (local time: hhmm) TaxiIn Taxi ",
+    "why": "recorded on the day of the flight"
+   },
+   "WheelsOn": {
+    "label": "leak",
+    "sentence": "Wheels On Time (local time: hhmm) TaxiIn Taxi In Time, in Minutes Analysis CRSArrTime CRS Arrival Time (local ",
+    "why": "recorded on the day of the flight"
+   },
+   "TaxiIn": {
+    "label": "leak",
+    "sentence": "Taxi In Time, in Minutes Analysis CRSArrTime CRS Arrival Time (local time: hhmm) ArrTime Actual Arrival Time (",
+    "why": "recorded on the day of the flight"
+   },
+   "CRSArrTime": {
+    "label": "honest",
+    "sentence": "CRS Arrival Time (local time: hhmm) ArrTime Actual Arrival Time (local time: hhmm) ArrDelay Difference in minu",
+    "why": "part of the published schedule"
+   },
+   "ArrTime": {
+    "label": "leak",
+    "sentence": "Actual Arrival Time (local time: hhmm) ArrDelay Difference in minutes between scheduled and actual arrival tim",
+    "why": "recorded on the day of the flight"
+   },
+   "ArrDelay": {
+    "label": "leak",
+    "sentence": "Difference in minutes between scheduled and actual arrival time. Early arrivals show negative numbers. Analysi",
+    "why": "recorded on the day of the flight"
+   },
+   "ArrDelayMinutes": {
+    "label": "leak",
+    "sentence": "Difference in minutes between scheduled and actual arrival time. Early arrivals set to 0. Analysis ArrDel15 Ar",
+    "why": "recorded on the day of the flight"
+   },
+   "ArrivalDelayGroups": {
+    "label": "leak",
+    "sentence": "Arrival Delay intervals, every (15-minutes from 180) Analysis ArrTimeBlk CRS Arrival Time Block, Hourly Interv",
+    "why": "recorded on the day of the flight"
+   },
+   "ArrTimeBlk": {
+    "label": "honest",
+    "sentence": "CRS Arrival Time Block, Hourly Intervals Analysis Cancellations and Diversions Cancelled Cancelled Flight Indi",
+    "why": "part of the published schedule"
+   },
+   "CRSElapsedTime": {
+    "label": "honest",
+    "sentence": "CRS Elapsed Time of Flight, in Minutes Analysis ActualElapsedTime Elapsed Time of Flight, in Minutes Analysis ",
+    "why": "part of the published schedule"
+   },
+   "ActualElapsedTime": {
+    "label": "leak",
+    "sentence": "Elapsed Time of Flight, in Minutes Analysis AirTime Flight Time, in Minutes Analysis Flights Number of Flights",
+    "why": "recorded on the day of the flight"
+   },
+   "AirTime": {
+    "label": "leak",
+    "sentence": "Flight Time, in Minutes Analysis Flights Number of Flights Analysis Distance Distance between airports (miles)",
+    "why": "recorded on the day of the flight"
+   },
+   "Distance": {
+    "label": "honest",
+    "sentence": "Distance between airports (miles) Analysis DistanceGroup Distance Intervals, every 250 Miles, for Flight Segme",
+    "why": "part of the published schedule"
+   },
+   "DistanceGroup": {
+    "label": "honest",
+    "sentence": "Distance Intervals, every 250 Miles, for Flight Segment Analysis Cause of Delay (Data starts 6/2003) CarrierDe",
+    "why": "part of the published schedule"
+   },
+   "CarrierDelay": {
+    "label": "leak",
+    "sentence": "Carrier Delay, in Minutes Analysis WeatherDelay Weather Delay, in Minutes Analysis NASDelay National Air Syste",
+    "why": "recorded on the day of the flight"
+   },
+   "WeatherDelay": {
+    "label": "leak",
+    "sentence": "Weather Delay, in Minutes Analysis NASDelay National Air System Delay, in Minutes Analysis SecurityDelay Secur",
+    "why": "recorded on the day of the flight"
+   },
+   "NASDelay": {
+    "label": "leak",
+    "sentence": "National Air System Delay, in Minutes Analysis SecurityDelay Security Delay, in Minutes Analysis LateAircraftD",
+    "why": "recorded on the day of the flight"
+   },
+   "SecurityDelay": {
+    "label": "leak",
+    "sentence": "Security Delay, in Minutes Analysis LateAircraftDelay Late Aircraft Delay, in Minutes Analysis Gate Return Inf",
+    "why": "recorded on the day of the flight"
+   },
+   "LateAircraftDelay": {
+    "label": "leak",
+    "sentence": "Late Aircraft Delay, in Minutes Analysis Gate Return Information at Origin Airport (Data starts 10/2008) First",
+    "why": "recorded on the day of the flight"
+   }
+  }
+ },
+ "clinical_trials": {
+  "outcome": "the study stops early",
+  "moment": "on the day the study is first posted",
+  "columns": {
+   "why_stopped": {
+    "label": "leak",
+    "sentence": "A brief explanation of the reason(s) why such clinical study was stopped (for a clinical study that is \"Suspended,\" \"Terminated,\" or \"Withdrawn\" prior to its planned completion as anticipated by the protocol).",
+    "why": "written after the study stops"
+   },
+   "has_results": {
+    "label": "leak",
+    "sentence": "Flag that indicates if a study has posted results on public site",
+    "why": "results come after the study"
+   },
+   "first_submitted": {
+    "label": "honest",
+    "sentence": "The date on which the study sponsor or investigator first submitted a study record to ClinicalTrials.gov.",
+    "why": "on or before the prediction day"
+   },
+   "first_posted": {
+    "label": "honest",
+    "sentence": "The date on which the study record was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded.",
+    "why": "on or before the prediction day"
+   },
+   "start_date": {
+    "label": "unclear",
+    "sentence": "The estimated date on which the clinical study will be open for recruitment of participants, or the actual date on which the first participant was enrolled.",
+    "why": "the estimate and the real date are mixed"
+   },
+   "primary_completion_date": {
+    "label": "leak",
+    "sentence": "to reflect the actual primary completion date",
+    "why": "every study here has ended, so this is the real date"
+   },
+   "completion_date": {
+    "label": "leak",
+    "sentence": "The date the final participant was examined or received an intervention for purposes of final collection of data for the primary and secondary outcome measures and adverse events",
+    "why": "every study here has ended, so this is the real end date"
+   },
+   "completion_date_type": {
+    "label": "leak",
+    "sentence": "The date the final participant was examined or received an intervention for purposes of final collection of data for the primary and secondary outcome measures and adverse events",
+    "why": "every study here has ended, so this is the real end date"
+   },
+   "enrollment_count": {
+    "label": "leak",
+    "sentence": "The estimated total number of participants to be enrolled (target number) or the actual total number of participants that are enrolled in the clinical study",
+    "why": "every study here has ended, so this is the final count"
+   },
+   "enrollment_type": {
+    "label": "leak",
+    "sentence": "The estimated total number of participants to be enrolled (target number) or the actual total number of participants that are enrolled in the clinical study",
+    "why": "every study here has ended, so this is the final count"
+   },
+   "phases": {
+    "label": "unclear",
+    "sentence": "(phase of the study)",
+    "why": "the definition gives no time, and the current record is used"
+   },
+   "sponsor_class": {
+    "label": "unclear",
+    "sentence": "(type of the lead sponsor)",
+    "why": "the definition gives no time, and the current record is used"
+   },
+   "allocation": {
+    "label": "honest",
+    "sentence": "The method by which participants are assigned to arms in a clinical trial.",
+    "why": "the study plan, part of the registration"
+   },
+   "primary_purpose": {
+    "label": "honest",
+    "sentence": "The main objective of the intervention(s) being evaluated by the clinical trial.",
+    "why": "the study plan, part of the registration"
+   },
+   "masking": {
+    "label": "honest",
+    "sentence": "The party or parties involved in the clinical trial who are prevented from having knowledge of the interventions assigned to individual participants.",
+    "why": "the study plan, part of the registration"
+   },
+   "intervention_types": {
+    "label": "honest",
+    "sentence": "For each intervention studied in the clinical study, the general type of intervention.",
+    "why": "the study plan, part of the registration"
+   },
+   "sex": {
+    "label": "unclear",
+    "sentence": "The sex of the participants eligible to participate in the clinical study.",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "minimum_age": {
+    "label": "unclear",
+    "sentence": "The minimum and maximum age of potential participants eligible for the clinical study, provided in relevant units of time.",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "maximum_age": {
+    "label": "unclear",
+    "sentence": "The minimum and maximum age of potential participants eligible for the clinical study, provided in relevant units of time.",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "healthy_volunteers": {
+    "label": "unclear",
+    "sentence": "Indication that participants who do not have a disease or condition, or related conditions or symptoms, under study in the clinical study are permitted to participate in the clinical study.",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "has_data_monitoring_committee": {
+    "label": "unclear",
+    "sentence": "(whether the study has a data monitoring committee)",
+    "why": "the definition gives no time, and the current record is used"
+   },
+   "last_update_posted": {
+    "label": "leak",
+    "sentence": "The most recent date on which changes to a study record were made available on ClinicalTrials.gov.",
+    "why": "changes after registration"
+   },
+   "results_first_posted": {
+    "label": "leak",
+    "sentence": "The date on which summary results information was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded.",
+    "why": "results come after the study"
+   },
+   "status_verified": {
+    "label": "leak",
+    "sentence": "The date on which the responsible party last verified the clinical study information in the entire ClinicalTrials.gov record for the clinical study",
+    "why": "changes after registration"
+   }
+  }
+ },
+ "sba_loans": {
+  "outcome": "the loan is charged off",
+  "moment": "on the day the loan is approved",
+  "columns": {
+   "Program": {
+    "label": "honest",
+    "sentence": "Indicator of whether loan was approved under SBA's 7(a) or 504 loan program",
+    "why": "fixed when the loan is approved"
+   },
+   "BorrState": {
+    "label": "honest",
+    "sentence": "Borrower state",
+    "why": "fixed when the loan is approved"
+   },
+   "GrossApproval": {
+    "label": "honest",
+    "sentence": "Total loan amount",
+    "why": "fixed when the loan is approved"
+   },
+   "SBAGuaranteedApproval": {
+    "label": "honest",
+    "sentence": "Amount of SBA's loan guaranty",
+    "why": "fixed when the loan is approved"
+   },
+   "ApprovalDate": {
+    "label": "honest",
+    "sentence": "Date the loan was approved",
+    "why": "fixed when the loan is approved"
+   },
+   "ApprovalFY": {
+    "label": "honest",
+    "sentence": "Fiscal year the loan was approved",
+    "why": "fixed when the loan is approved"
+   },
+   "FirstDisbursementDate": {
+    "label": "leak",
+    "sentence": "Date of first loan disbursement (if available)",
+    "why": "the money is paid out after approval"
+   },
+   "ProcessingMethod": {
+    "label": "honest",
+    "sentence": "Specific processing method loan was approved under. See SOP 50 10 5 for definitions and rules for each processing method. 7(a) Processing Methods: • 7a General = 7AG • 7a with EWCP = 7EW • 7(a) WCP = WCP • Builders Line of Credit (CAPLine) = SGC • Community Advantage Initiative = CAI • Community Advantage International Trade = CAT • Community Advantage RLOC = CAR • Community Advantage Recovery Loan = CRL • Contract Loan Line of Credit (CAPLine) = CTR • Export Express = EXP • ",
+    "why": "fixed when the loan is approved"
+   },
+   "InitialInterestRate": {
+    "label": "honest",
+    "sentence": "Initial interest rate - total interest rate (base rate plus spread) at time loan was approved",
+    "why": "fixed when the loan is approved"
+   },
+   "FixedorVariableInterestInd": {
+    "label": "honest",
+    "sentence": "Fixed/variable interest rate indicator",
+    "why": "fixed when the loan is approved"
+   },
+   "TermInMonths": {
+    "label": "unclear",
+    "sentence": "Length of loan term",
+    "why": "the original and the current term are not told apart"
+   },
+   "NaicsCode": {
+    "label": "honest",
+    "sentence": "North American Industry Classification System (NAICS) code",
+    "why": "fixed when the loan is approved"
+   },
+   "NaicsDescription": {
+    "label": "honest",
+    "sentence": "North American Industry Classification System (NAICS) description",
+    "why": "fixed when the loan is approved"
+   },
+   "FranchiseCode": {
+    "label": "honest",
+    "sentence": "Franchise Code",
+    "why": "fixed when the loan is approved"
+   },
+   "ProjectState": {
+    "label": "honest",
+    "sentence": "State where project occurs",
+    "why": "fixed when the loan is approved"
+   },
+   "SBADistrictOffice": {
+    "label": "unclear",
+    "sentence": "SBA district office",
+    "why": "boundaries and offices may be the current ones"
+   },
+   "CongressionalDistrict": {
+    "label": "unclear",
+    "sentence": "Congressional district where project occurs",
+    "why": "boundaries and offices may be the current ones"
+   },
+   "BusinessType": {
+    "label": "honest",
+    "sentence": "Borrower Business Type - Individual, Partnership, or Corporation",
+    "why": "fixed when the loan is approved"
+   },
+   "BusinessAge": {
+    "label": "honest",
+    "sentence": "Categorical description of the age of the business",
+    "why": "fixed when the loan is approved"
+   },
+   "PaidInFullDate": {
+    "label": "leak",
+    "sentence": "Date loan was paid in full (if applicable)",
+    "why": "filled when the loan ends"
+   },
+   "ChargeOffDate": {
+    "label": "leak",
+    "sentence": "Date SBA charged off loan (if applicable)",
+    "why": "filled when the loan ends"
+   },
+   "GrossChargeOffAmount": {
+    "label": "leak",
+    "sentence": "Total loan balance charged off (includes guaranteed and non-guaranteed portion of loan)",
+    "why": "filled when the loan ends"
+   },
+   "RevolverStatus": {
+    "label": "unclear",
+    "sentence": "Indicator of whether a loan is a term loan or revolving line of credit (0=Term, 1=Revolver)",
+    "why": "called a status, with no date"
+   },
+   "JobsSupported": {
+    "label": "honest",
+    "sentence": "Total Jobs Created + Jobs Retained as reported by lender on SBA Loan Application. SBA does not review, audit, or validate these numbers - they are simply self-reported, good faith estimates by the lender.",
+    "why": "fixed when the loan is approved"
+   },
+   "CollateralInd": {
+    "label": "unclear",
+    "sentence": "An indicator whether the SBA lender reported that the loan was backed by collateral",
+    "why": "no date for the report"
+   },
+   "SoldSecMrktInd": {
+    "label": "leak",
+    "sentence": "An indicator if the loan was sold on the secondary market. This is a static field once it is sold on the secondary market",
+    "why": "a loan is sold after it is approved"
+   },
+   "AsOfDate": {
+    "label": "unclear",
+    "sentence": "Date when the data was recorded",
+    "why": "the date of the file, the same for every row"
+   }
+  }
+ },
+ "kepler_candidates": {
+  "outcome": "the object is a false positive",
+  "moment": "when the object is first listed from its light curve, before it is vetted",
+  "columns": {
+   "kepler_name": {
+    "label": "leak",
+    "sentence": "are intended to clearly indicate a class of objects that have been confirmed or validated as planets",
+    "why": "given after confirmation"
+   },
+   "koi_vet_stat": {
+    "label": "leak",
+    "sentence": "Vetting Status The vetting status for this KOI delivery. Current possible states are ACTIVE and DONE. As vetting tests for the null hypothesis that a TCE is a planet are performed, the disposition of each KOI as either a planet candidate or false positive will be updated and, most importantly, may change over time. It is therefore critical that the scientific community not conduct sample completeness studies on KOI",
+    "why": "describes the vetting"
+   },
+   "koi_vet_date": {
+    "label": "leak",
+    "sentence": "Date of Last Parameter Update Date of the last parameter update for this KOI.",
+    "why": "describes the vetting"
+   },
+   "koi_pdisposition": {
+    "label": "leak",
+    "sentence": "The pipeline flag that designates the most probable physical explanation of the KOI",
+    "why": "the verdict of vetting"
+   },
+   "koi_score": {
+    "label": "leak",
+    "sentence": "A value between 0 and 1 that indicates the confidence in the KOI disposition",
+    "why": "computed during vetting"
+   },
+   "koi_fpflag_nt": {
+    "label": "leak",
+    "sentence": "A KOI whose light curve is not consistent with that of a transiting planet",
+    "why": "a vetting result"
+   },
+   "koi_fpflag_ss": {
+    "label": "leak",
+    "sentence": "A KOI that is observed to have a significant secondary event, transit shape, or out-of-eclipse variability, which indicates that the transit-like event is most likely caused by an eclipsing binary",
+    "why": "a vetting result"
+   },
+   "koi_fpflag_co": {
+    "label": "leak",
+    "sentence": "The source of the signal is from a nearby star",
+    "why": "a vetting result"
+   },
+   "koi_fpflag_ec": {
+    "label": "leak",
+    "sentence": "The KOI shares the same period and epoch as another object and is judged to be the result of flux contamination",
+    "why": "a vetting result"
+   },
+   "koi_disp_prov": {
+    "label": "leak",
+    "sentence": "Disposition Provenance Disposition Provenance",
+    "why": "describes the vetting"
+   },
+   "koi_comment": {
+    "label": "leak",
+    "sentence": "A description of the reason why an object's disposition has been given as false positive",
+    "why": "written after vetting"
+   },
+   "koi_period": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_time0bk": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_impact": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_duration": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_depth": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_prad": {
+    "label": "unclear",
+    "sentence": "Planetary Radius (Earth radii) The radius of the planet. Planetary radius is the product of the planet star radius ratio and the stellar radius.",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_teq": {
+    "label": "unclear",
+    "sentence": "Equilibrium Temperature (Kelvin) Approximation for the temperature of the planet. The calculation of equilibrium temperature assumes a) thermodynamic equilibrium between the incident stellar flux and the radiated heat from the planet, b) a Bond albedo (the fraction of total power incident upon the planet scattered back into space) of 0.3, c) the planet and star are blackbodies, and d) the heat is evenly distributed",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_insol": {
+    "label": "unclear",
+    "sentence": "Insolation Flux [Earth flux] Insolation flux is another way to give the equilibrium temperature. It depends on the stellar parameters (specifically the stellar radius and temperature), and on the semi-major axis of the planet. It's given in units relative to those measured for the Earth from the Sun.",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_model_snr": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_tce_plnt_num": {
+    "label": "unclear",
+    "sentence": "TCE Planet Number TCE Planet Number federated to the KOI.",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_tce_delivname": {
+    "label": "unclear",
+    "sentence": "TCE Delivery Name TCE delivery name corresponding to the TCE data federated to the KOI.",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_count": {
+    "label": "unclear",
+    "sentence": "Number of planet candidates identified in a system",
+    "why": "depends on which objects passed vetting"
+   },
+   "koi_num_transits": {
+    "label": "unclear",
+    "sentence": "Transit parameters delivered by the Kepler Project are typically best-fit parameters produced by a Mandel-Agol (2002) fit to a multi-quarter Kepler light curve",
+    "why": "the two readings differ and the source does not settle it"
+   },
+   "koi_steff": {
+    "label": "unclear",
+    "sentence": "Stellar Effective Temperature (Kelvin) The photospheric temperature of the star.",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_slogg": {
+    "label": "unclear",
+    "sentence": "Stellar Surface Gravity (log 10 (cm s -2 ) The base-10 logarithm of the acceleration due to gravity at the surface of the star.",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_srad": {
+    "label": "unclear",
+    "sentence": "Stellar Radius (solar radii) The photospheric radius of the star",
+    "why": "star values were revised between deliveries"
+   },
+   "koi_kepmag": {
+    "label": "honest",
+    "sentence": "The KIC was derived from a ground-based imaging survey of the Kepler field conducted prior to launch",
+    "why": "measured before launch"
+   },
+   "koi_gmag": {
+    "label": "honest",
+    "sentence": "The KIC was derived from a ground-based imaging survey of the Kepler field conducted prior to launch",
+    "why": "star brightness from the KIC, measured before launch"
+   },
+   "koi_rmag": {
+    "label": "honest",
+    "sentence": "The KIC was derived from a ground-based imaging survey of the Kepler field conducted prior to launch",
+    "why": "star brightness from the KIC, measured before launch"
+   },
+   "koi_imag": {
+    "label": "honest",
+    "sentence": "The KIC was derived from a ground-based imaging survey of the Kepler field conducted prior to launch",
+    "why": "star brightness from the KIC, measured before launch"
+   },
+   "koi_zmag": {
+    "label": "honest",
+    "sentence": "The KIC was derived from a ground-based imaging survey of the Kepler field conducted prior to launch",
+    "why": "star brightness from the KIC, measured before launch"
+   }
+  }
+ },
+ "iranian_churn": {
+  "outcome": "the customer has left by month 12",
+  "moment": "at the end of month 9",
+  "columns": {
+   "Call  Failure": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Complains": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Subscription  Length": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Charge  Amount": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Seconds of Use": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Frequency of use": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Frequency of SMS": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Distinct Called Numbers": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Age Group": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Tariff Plan": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Status": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Age": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   },
+   "Customer Value": {
+    "label": "honest",
+    "sentence": "All of the attributes except for attribute churn is the aggregated data of the first 9 months. The churn labels are the state of the customers at the end of 12 months.",
+    "why": "covers months 1 to 9"
+   }
+  }
+ },
+ "card_default": {
+  "outcome": "the client defaults on the next payment",
+  "moment": "at the end of September 2005",
+  "columns": {
+   "ID": {
+    "label": "honest",
+    "sentence": "ID",
+    "why": "a row number"
+   },
+   "X1": {
+    "label": "honest",
+    "sentence": "X1: Amount of the given credit (NT dollar)",
+    "why": "known to the bank"
+   },
+   "X2": {
+    "label": "honest",
+    "sentence": "X2: Gender",
+    "why": "fixed"
+   },
+   "X3": {
+    "label": "honest",
+    "sentence": "X3: Education",
+    "why": "known to the bank"
+   },
+   "X4": {
+    "label": "honest",
+    "sentence": "X4: Marital status",
+    "why": "known to the bank"
+   },
+   "X5": {
+    "label": "honest",
+    "sentence": "X5: Age (year)",
+    "why": "fixed"
+   },
+   "X6": {
+    "label": "honest",
+    "sentence": "We tracked the past monthly payment records (from April to September, 2005)",
+    "why": "ends in September"
+   },
+   "X7": {
+    "label": "honest",
+    "sentence": "We tracked the past monthly payment records (from April to September, 2005)",
+    "why": "ends in September"
+   },
+   "X8": {
+    "label": "honest",
+    "sentence": "We tracked the past monthly payment records (from April to September, 2005)",
+    "why": "ends in September"
+   },
+   "X9": {
+    "label": "honest",
+    "sentence": "We tracked the past monthly payment records (from April to September, 2005)",
+    "why": "ends in September"
+   },
+   "X10": {
+    "label": "honest",
+    "sentence": "We tracked the past monthly payment records (from April to September, 2005)",
+    "why": "ends in September"
+   },
+   "X11": {
+    "label": "honest",
+    "sentence": "We tracked the past monthly payment records (from April to September, 2005)",
+    "why": "ends in September"
+   },
+   "X12": {
+    "label": "honest",
+    "sentence": "X12 = amount of bill statement in September, 2005; X13 = amount of bill statement in August, 2005; . . .; X17 = amount of bill statement in April, 2005",
+    "why": "ends in September"
+   },
+   "X13": {
+    "label": "honest",
+    "sentence": "X12 = amount of bill statement in September, 2005; X13 = amount of bill statement in August, 2005; . . .; X17 = amount of bill statement in April, 2005",
+    "why": "ends in September"
+   },
+   "X14": {
+    "label": "honest",
+    "sentence": "X12 = amount of bill statement in September, 2005; X13 = amount of bill statement in August, 2005; . . .; X17 = amount of bill statement in April, 2005",
+    "why": "ends in September"
+   },
+   "X15": {
+    "label": "honest",
+    "sentence": "X12 = amount of bill statement in September, 2005; X13 = amount of bill statement in August, 2005; . . .; X17 = amount of bill statement in April, 2005",
+    "why": "ends in September"
+   },
+   "X16": {
+    "label": "honest",
+    "sentence": "X12 = amount of bill statement in September, 2005; X13 = amount of bill statement in August, 2005; . . .; X17 = amount of bill statement in April, 2005",
+    "why": "ends in September"
+   },
+   "X17": {
+    "label": "honest",
+    "sentence": "X12 = amount of bill statement in September, 2005; X13 = amount of bill statement in August, 2005; . . .; X17 = amount of bill statement in April, 2005",
+    "why": "ends in September"
+   },
+   "X18": {
+    "label": "honest",
+    "sentence": "X18 = amount paid in September, 2005; X19 = amount paid in August, 2005; . . .;X23 = amount paid in April, 2005",
+    "why": "ends in September"
+   },
+   "X19": {
+    "label": "honest",
+    "sentence": "X18 = amount paid in September, 2005; X19 = amount paid in August, 2005; . . .;X23 = amount paid in April, 2005",
+    "why": "ends in September"
+   },
+   "X20": {
+    "label": "honest",
+    "sentence": "X18 = amount paid in September, 2005; X19 = amount paid in August, 2005; . . .;X23 = amount paid in April, 2005",
+    "why": "ends in September"
+   },
+   "X21": {
+    "label": "honest",
+    "sentence": "X18 = amount paid in September, 2005; X19 = amount paid in August, 2005; . . .;X23 = amount paid in April, 2005",
+    "why": "ends in September"
+   },
+   "X22": {
+    "label": "honest",
+    "sentence": "X18 = amount paid in September, 2005; X19 = amount paid in August, 2005; . . .;X23 = amount paid in April, 2005",
+    "why": "ends in September"
+   },
+   "X23": {
+    "label": "honest",
+    "sentence": "X18 = amount paid in September, 2005; X19 = amount paid in August, 2005; . . .;X23 = amount paid in April, 2005",
+    "why": "ends in September"
+   }
+  }
+ },
+ "polish_bankruptcy": {
+  "outcome": "the company goes bankrupt within the forecast period",
+  "moment": "when the first-year financial statement is ready",
+  "columns": {
+   "Attr1": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr2": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr3": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr4": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr5": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr6": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr7": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr8": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr9": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr10": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr11": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr12": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr13": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr14": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr15": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr16": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr17": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr18": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr19": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr20": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr21": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr22": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr23": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr24": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr25": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr26": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr27": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr28": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr29": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr30": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr31": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr32": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr33": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr34": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr35": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr36": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr37": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr38": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr39": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr40": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr41": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr42": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr43": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr44": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr45": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr46": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr47": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr48": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr49": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr50": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr51": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr52": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr53": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr54": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr55": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr56": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr57": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr58": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr59": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr60": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr61": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr62": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr63": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   },
+   "Attr64": {
+    "label": "honest",
+    "sentence": "the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years",
+    "why": "from the first-year statement"
+   }
+  }
+ },
+ "thoracic_surgery": {
+  "outcome": "the patient dies within one year of the operation",
+  "moment": "just before the operation",
+  "columns": {
+   "DGN": {
+    "label": "unclear",
+    "sentence": "Diagnosis - specific combination of ICD-10 codes for primary and secondary as well multiple tumours if any",
+    "why": "the final diagnosis code may be set after the tumour is examined"
+   },
+   "PRE4": {
+    "label": "honest",
+    "sentence": "Forced vital capacity - FVC (numeric)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE5": {
+    "label": "honest",
+    "sentence": "Volume that has been exhaled at the end of the first second of forced expiration - FEV1 (numeric)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE6": {
+    "label": "honest",
+    "sentence": "Performance status - Zubrod scale (PRZ2,PRZ1,PRZ0)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE7": {
+    "label": "honest",
+    "sentence": "Pain before surgery (T,F)",
+    "why": "described as before or at surgery"
+   },
+   "PRE8": {
+    "label": "honest",
+    "sentence": "Haemoptysis before surgery (T,F)",
+    "why": "described as before or at surgery"
+   },
+   "PRE9": {
+    "label": "honest",
+    "sentence": "Dyspnoea before surgery (T,F)",
+    "why": "described as before or at surgery"
+   },
+   "PRE10": {
+    "label": "honest",
+    "sentence": "Cough before surgery (T,F)",
+    "why": "described as before or at surgery"
+   },
+   "PRE11": {
+    "label": "honest",
+    "sentence": "Weakness before surgery (T,F)",
+    "why": "described as before or at surgery"
+   },
+   "PRE14": {
+    "label": "honest",
+    "sentence": "T in clinical TNM - size of the original tumour, from OC11 (smallest) to OC14 (largest)",
+    "why": "clinical staging is done before surgery"
+   },
+   "PRE17": {
+    "label": "honest",
+    "sentence": "Type 2 DM - diabetes mellitus (T,F)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE19": {
+    "label": "honest",
+    "sentence": "MI up to 6 months (T,F)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE25": {
+    "label": "honest",
+    "sentence": "PAD - peripheral arterial diseases (T,F)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE30": {
+    "label": "honest",
+    "sentence": "Smoking (T,F)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "PRE32": {
+    "label": "honest",
+    "sentence": "Asthma (T,F)",
+    "why": "a condition the patient brings to surgery"
+   },
+   "AGE": {
+    "label": "honest",
+    "sentence": "Age at surgery (numeric)",
+    "why": "described as before or at surgery"
+   }
+  }
+ }
+}

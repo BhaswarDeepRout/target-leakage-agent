@@ -1,0 +1,1443 @@
+{
+ "checked_by": "AI models, not people",
+ "all": {
+  "columns": 1062,
+  "columns_fully_agreed": 930,
+  "column_agreement": 0.876,
+  "answers": 1962,
+  "answer_agreement": 0.903,
+  "kappa": 0.825,
+  "answers_where_both_were_sure": 1616,
+  "agreement_where_both_were_sure": 0.991,
+  "first_to_second": {
+   "after -> before": 8,
+   "after -> unclear": 15,
+   "before -> after": 6,
+   "before -> unclear": 30,
+   "unclear -> after": 60,
+   "unclear -> before": 71
+  }
+ },
+ "base": {
+  "columns": 716,
+  "columns_fully_agreed": 616,
+  "column_agreement": 0.86,
+  "answers": 1616,
+  "answer_agreement": 0.902,
+  "kappa": 0.831,
+  "answers_where_both_were_sure": 1314,
+  "agreement_where_both_were_sure": 0.989,
+  "first_to_second": {
+   "after -> before": 8,
+   "after -> unclear": 15,
+   "before -> after": 6,
+   "before -> unclear": 15,
+   "unclear -> after": 56,
+   "unclear -> before": 58
+  }
+ },
+ "test_b": {
+  "columns": 346,
+  "columns_fully_agreed": 314,
+  "column_agreement": 0.908,
+  "answers": 346,
+  "answer_agreement": 0.908,
+  "kappa": 0.765,
+  "answers_where_both_were_sure": 302,
+  "agreement_where_both_were_sure": 1.0,
+  "first_to_second": {
+   "before -> unclear": 15,
+   "unclear -> after": 4,
+   "unclear -> before": 13
+  }
+ },
+ "tables": {
+  "student_dropout": {
+   "columns": 37,
+   "columns_fully_agreed": 33,
+   "column_agreement": 0.892,
+   "answers": 111,
+   "answer_agreement": 0.946,
+   "kappa": 0.896,
+   "answers_where_both_were_sure": 87,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "after -> unclear": 6
+   }
+  },
+  "open_university": {
+   "columns": 20,
+   "columns_fully_agreed": 15,
+   "column_agreement": 0.75,
+   "answers": 60,
+   "answer_agreement": 0.783,
+   "kappa": 0.63,
+   "answers_where_both_were_sure": 47,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 1,
+    "unclear -> after": 6,
+    "unclear -> before": 6
+   }
+  },
+  "student_performance": {
+   "columns": 33,
+   "columns_fully_agreed": 31,
+   "column_agreement": 0.939,
+   "answers": 99,
+   "answer_agreement": 0.939,
+   "kappa": 0.893,
+   "answers_where_both_were_sure": 54,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 3,
+    "unclear -> before": 3
+   }
+  },
+  "sf_permits": {
+   "columns": 25,
+   "columns_fully_agreed": 23,
+   "column_agreement": 0.92,
+   "answers": 75,
+   "answer_agreement": 0.947,
+   "kappa": 0.882,
+   "answers_where_both_were_sure": 68,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 1,
+    "unclear -> after": 3
+   }
+  },
+  "norfolk_permits": {
+   "columns": 19,
+   "columns_fully_agreed": 11,
+   "column_agreement": 0.579,
+   "answers": 57,
+   "answer_agreement": 0.807,
+   "kappa": 0.669,
+   "answers_where_both_were_sure": 40,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 5,
+    "unclear -> after": 2,
+    "unclear -> before": 4
+   }
+  },
+  "seattle_events": {
+   "columns": 11,
+   "columns_fully_agreed": 11,
+   "column_agreement": 1.0,
+   "answers": 11,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 11,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "sf_inspections": {
+   "columns": 21,
+   "columns_fully_agreed": 17,
+   "column_agreement": 0.81,
+   "answers": 42,
+   "answer_agreement": 0.881,
+   "kappa": 0.82,
+   "answers_where_both_were_sure": 29,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "after -> unclear": 3,
+    "before -> unclear": 2
+   }
+  },
+  "sf_medical_calls": {
+   "columns": 18,
+   "columns_fully_agreed": 14,
+   "column_agreement": 0.778,
+   "answers": 54,
+   "answer_agreement": 0.889,
+   "kappa": 0.816,
+   "answers_where_both_were_sure": 45,
+   "agreement_where_both_were_sure": 0.956,
+   "first_to_second": {
+    "before -> after": 2,
+    "unclear -> after": 4
+   }
+  },
+  "nola_calls": {
+   "columns": 16,
+   "columns_fully_agreed": 15,
+   "column_agreement": 0.938,
+   "answers": 48,
+   "answer_agreement": 0.938,
+   "kappa": 0.88,
+   "answers_where_both_were_sure": 45,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 3
+   }
+  },
+  "austin_311": {
+   "columns": 11,
+   "columns_fully_agreed": 11,
+   "column_agreement": 1.0,
+   "answers": 11,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 11,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "austin_code": {
+   "columns": 8,
+   "columns_fully_agreed": 8,
+   "column_agreement": 1.0,
+   "answers": 8,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 6,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "montgomery_housing": {
+   "columns": 16,
+   "columns_fully_agreed": 14,
+   "column_agreement": 0.875,
+   "answers": 48,
+   "answer_agreement": 0.958,
+   "kappa": 0.929,
+   "answers_where_both_were_sure": 42,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 2
+   }
+  },
+  "cincinnati_lots": {
+   "columns": 16,
+   "columns_fully_agreed": 11,
+   "column_agreement": 0.688,
+   "answers": 48,
+   "answer_agreement": 0.896,
+   "kappa": 0.827,
+   "answers_where_both_were_sure": 40,
+   "agreement_where_both_were_sure": 0.975,
+   "first_to_second": {
+    "after -> before": 1,
+    "after -> unclear": 2,
+    "unclear -> after": 2
+   }
+  },
+  "seattle_police_complaints": {
+   "columns": 13,
+   "columns_fully_agreed": 11,
+   "column_agreement": 0.846,
+   "answers": 26,
+   "answer_agreement": 0.885,
+   "kappa": 0.803,
+   "answers_where_both_were_sure": 22,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 2,
+    "unclear -> after": 1
+   }
+  },
+  "insurance_complaints": {
+   "columns": 9,
+   "columns_fully_agreed": 9,
+   "column_agreement": 1.0,
+   "answers": 9,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 9,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "school_funding": {
+   "columns": 31,
+   "columns_fully_agreed": 29,
+   "column_agreement": 0.935,
+   "answers": 31,
+   "answer_agreement": 0.935,
+   "kappa": 0.901,
+   "answers_where_both_were_sure": 23,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 1,
+    "unclear -> after": 1
+   }
+  },
+  "storage_incentives": {
+   "columns": 34,
+   "columns_fully_agreed": 18,
+   "column_agreement": 0.529,
+   "answers": 102,
+   "answer_agreement": 0.765,
+   "kappa": 0.635,
+   "answers_where_both_were_sure": 56,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "after -> unclear": 1,
+    "unclear -> after": 8,
+    "unclear -> before": 15
+   }
+  },
+  "garment_teams": {
+   "columns": 15,
+   "columns_fully_agreed": 15,
+   "column_agreement": 1.0,
+   "answers": 15,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 12,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "animal_shelter": {
+   "columns": 14,
+   "columns_fully_agreed": 14,
+   "column_agreement": 1.0,
+   "answers": 14,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 14,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "online_shoppers": {
+   "columns": 18,
+   "columns_fully_agreed": 18,
+   "column_agreement": 1.0,
+   "answers": 18,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 15,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "uk_collisions": {
+   "columns": 35,
+   "columns_fully_agreed": 34,
+   "column_agreement": 0.971,
+   "answers": 105,
+   "answer_agreement": 0.981,
+   "kappa": 0.941,
+   "answers_where_both_were_sure": 101,
+   "agreement_where_both_were_sure": 0.99,
+   "first_to_second": {
+    "after -> before": 1,
+    "after -> unclear": 1
+   }
+  },
+  "rail_crossings": {
+   "columns": 42,
+   "columns_fully_agreed": 31,
+   "column_agreement": 0.738,
+   "answers": 84,
+   "answer_agreement": 0.833,
+   "kappa": 0.68,
+   "answers_where_both_were_sure": 74,
+   "agreement_where_both_were_sure": 0.932,
+   "first_to_second": {
+    "after -> before": 5,
+    "after -> unclear": 2,
+    "unclear -> after": 3,
+    "unclear -> before": 4
+   }
+  },
+  "diabetes_stays": {
+   "columns": 26,
+   "columns_fully_agreed": 21,
+   "column_agreement": 0.808,
+   "answers": 52,
+   "answer_agreement": 0.904,
+   "kappa": 0.839,
+   "answers_where_both_were_sure": 42,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 4,
+    "unclear -> before": 1
+   }
+  },
+  "it_incidents": {
+   "columns": 24,
+   "columns_fully_agreed": 24,
+   "column_agreement": 1.0,
+   "answers": 24,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 24,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "heart_attack": {
+   "columns": 51,
+   "columns_fully_agreed": 41,
+   "column_agreement": 0.804,
+   "answers": 153,
+   "answer_agreement": 0.83,
+   "kappa": 0.691,
+   "answers_where_both_were_sure": 126,
+   "agreement_where_both_were_sure": 0.992,
+   "first_to_second": {
+    "after -> before": 1,
+    "unclear -> after": 7,
+    "unclear -> before": 18
+   }
+  },
+  "heart_disease": {
+   "columns": 14,
+   "columns_fully_agreed": 14,
+   "column_agreement": 1.0,
+   "answers": 42,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 42,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "purchase_orders": {
+   "columns": 22,
+   "columns_fully_agreed": 20,
+   "column_agreement": 0.909,
+   "answers": 44,
+   "answer_agreement": 0.909,
+   "kappa": 0.831,
+   "answers_where_both_were_sure": 40,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 3,
+    "unclear -> before": 1
+   }
+  },
+  "air_freight": {
+   "columns": 19,
+   "columns_fully_agreed": 18,
+   "column_agreement": 0.947,
+   "answers": 57,
+   "answer_agreement": 0.947,
+   "kappa": 0.866,
+   "answers_where_both_were_sure": 54,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> before": 3
+   }
+  },
+  "world_bank": {
+   "columns": 18,
+   "columns_fully_agreed": 18,
+   "column_agreement": 1.0,
+   "answers": 36,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 26,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "drug_recalls": {
+   "columns": 13,
+   "columns_fully_agreed": 12,
+   "column_agreement": 0.923,
+   "answers": 13,
+   "answer_agreement": 0.923,
+   "kappa": 0.852,
+   "answers_where_both_were_sure": 12,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 1
+   }
+  },
+  "device_clearances": {
+   "columns": 15,
+   "columns_fully_agreed": 14,
+   "column_agreement": 0.933,
+   "answers": 15,
+   "answer_agreement": 0.933,
+   "kappa": 0.896,
+   "answers_where_both_were_sure": 9,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> before": 1
+   }
+  },
+  "mine_accidents": {
+   "columns": 29,
+   "columns_fully_agreed": 23,
+   "column_agreement": 0.793,
+   "answers": 58,
+   "answer_agreement": 0.897,
+   "kappa": 0.801,
+   "answers_where_both_were_sure": 56,
+   "agreement_where_both_were_sure": 0.929,
+   "first_to_second": {
+    "before -> after": 4,
+    "before -> unclear": 2
+   }
+  },
+  "storm_events": {
+   "columns": 23,
+   "columns_fully_agreed": 18,
+   "column_agreement": 0.783,
+   "answers": 46,
+   "answer_agreement": 0.87,
+   "kappa": 0.802,
+   "answers_where_both_were_sure": 32,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 4,
+    "unclear -> before": 2
+   }
+  },
+  "bank_marketing": {
+   "columns": 20,
+   "columns_fully_agreed": 16,
+   "column_agreement": 0.8,
+   "answers": 20,
+   "answer_agreement": 0.8,
+   "kappa": 0.298,
+   "answers_where_both_were_sure": 16,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 4
+   }
+  },
+  "machine_failure": {
+   "columns": 13,
+   "columns_fully_agreed": 13,
+   "column_agreement": 1.0,
+   "answers": 13,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 13,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "hotel_bookings": {
+   "columns": 31,
+   "columns_fully_agreed": 28,
+   "column_agreement": 0.903,
+   "answers": 31,
+   "answer_agreement": 0.903,
+   "kappa": 0.663,
+   "answers_where_both_were_sure": 27,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 1,
+    "unclear -> before": 2
+   }
+  },
+  "cirrhosis": {
+   "columns": 19,
+   "columns_fully_agreed": 14,
+   "column_agreement": 0.737,
+   "answers": 19,
+   "answer_agreement": 0.737,
+   "kappa": 0.246,
+   "answers_where_both_were_sure": 14,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> before": 5
+   }
+  },
+  "breast_cancer_recurrence": {
+   "columns": 34,
+   "columns_fully_agreed": 34,
+   "column_agreement": 1.0,
+   "answers": 34,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 34,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "flight_delays": {
+   "columns": 33,
+   "columns_fully_agreed": 33,
+   "column_agreement": 1.0,
+   "answers": 33,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 33,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "clinical_trials": {
+   "columns": 24,
+   "columns_fully_agreed": 17,
+   "column_agreement": 0.708,
+   "answers": 24,
+   "answer_agreement": 0.708,
+   "kappa": 0.541,
+   "answers_where_both_were_sure": 16,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 4,
+    "unclear -> after": 1,
+    "unclear -> before": 2
+   }
+  },
+  "sba_loans": {
+   "columns": 27,
+   "columns_fully_agreed": 22,
+   "column_agreement": 0.815,
+   "answers": 27,
+   "answer_agreement": 0.815,
+   "kappa": 0.638,
+   "answers_where_both_were_sure": 21,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "unclear -> after": 1,
+    "unclear -> before": 4
+   }
+  },
+  "kepler_candidates": {
+   "columns": 28,
+   "columns_fully_agreed": 20,
+   "column_agreement": 0.714,
+   "answers": 28,
+   "answer_agreement": 0.714,
+   "kappa": 0.56,
+   "answers_where_both_were_sure": 12,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {
+    "before -> unclear": 7,
+    "unclear -> after": 1
+   }
+  },
+  "iranian_churn": {
+   "columns": 13,
+   "columns_fully_agreed": 13,
+   "column_agreement": 1.0,
+   "answers": 13,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 13,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "card_default": {
+   "columns": 24,
+   "columns_fully_agreed": 24,
+   "column_agreement": 1.0,
+   "answers": 24,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 24,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "polish_bankruptcy": {
+   "columns": 64,
+   "columns_fully_agreed": 64,
+   "column_agreement": 1.0,
+   "answers": 64,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 64,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  },
+  "thoracic_surgery": {
+   "columns": 16,
+   "columns_fully_agreed": 16,
+   "column_agreement": 1.0,
+   "answers": 16,
+   "answer_agreement": 1.0,
+   "kappa": 1.0,
+   "answers_where_both_were_sure": 15,
+   "agreement_where_both_were_sure": 1.0,
+   "first_to_second": {}
+  }
+ },
+ "differences": [
+  {
+   "table": "student_dropout",
+   "column": "Curricular units 1st sem (credited)",
+   "first": "abb",
+   "second": "ubb"
+  },
+  {
+   "table": "student_dropout",
+   "column": "Curricular units 1st sem (enrolled)",
+   "first": "abb",
+   "second": "ubb"
+  },
+  {
+   "table": "student_dropout",
+   "column": "Curricular units 2nd sem (credited)",
+   "first": "aab",
+   "second": "uub"
+  },
+  {
+   "table": "student_dropout",
+   "column": "Curricular units 2nd sem (enrolled)",
+   "first": "aab",
+   "second": "uub"
+  },
+  {
+   "table": "open_university",
+   "column": "region",
+   "first": "uuu",
+   "second": "bbb"
+  },
+  {
+   "table": "open_university",
+   "column": "imd_band",
+   "first": "uuu",
+   "second": "bbb"
+  },
+  {
+   "table": "open_university",
+   "column": "studied_credits",
+   "first": "bbb",
+   "second": "ubb"
+  },
+  {
+   "table": "open_university",
+   "column": "first_assessment_day",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "open_university",
+   "column": "first_assessment_score",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "student_performance",
+   "column": "internet",
+   "first": "uuu",
+   "second": "bbb"
+  },
+  {
+   "table": "student_performance",
+   "column": "absences",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "sf_permits",
+   "column": "first_construction_document_date",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "sf_permits",
+   "column": "fire_only_permit",
+   "first": "bbb",
+   "second": "ubb"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "permit_use_class",
+   "first": "bbb",
+   "second": "ubb"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "permit_building_square_footage",
+   "first": "uuu",
+   "second": "ubb"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "permit_total_fee",
+   "first": "abb",
+   "second": "auu"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "permit_total_payments",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "permit_total_balance",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "permit_occupancy_required",
+   "first": "uuu",
+   "second": "ubb"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "inspection_type",
+   "first": "aab",
+   "second": "aau"
+  },
+  {
+   "table": "norfolk_permits",
+   "column": "inspection_status",
+   "first": "aab",
+   "second": "aau"
+  },
+  {
+   "table": "sf_inspections",
+   "column": "billable_inspection",
+   "first": "bb",
+   "second": "ub"
+  },
+  {
+   "table": "sf_inspections",
+   "column": "fee",
+   "first": "ab",
+   "second": "ub"
+  },
+  {
+   "table": "sf_inspections",
+   "column": "penalty_amount",
+   "first": "aa",
+   "second": "au"
+  },
+  {
+   "table": "sf_inspections",
+   "column": "posting_fee",
+   "first": "ab",
+   "second": "uu"
+  },
+  {
+   "table": "sf_medical_calls",
+   "column": "entry_dttm",
+   "first": "bbb",
+   "second": "abb"
+  },
+  {
+   "table": "sf_medical_calls",
+   "column": "response_dttm",
+   "first": "abb",
+   "second": "aab"
+  },
+  {
+   "table": "sf_medical_calls",
+   "column": "priority",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "sf_medical_calls",
+   "column": "final_priority",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "nola_calls",
+   "column": "priority",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "montgomery_housing",
+   "column": "service_request_closed_time",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "montgomery_housing",
+   "column": "service_request_status",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "cincinnati_lots",
+   "column": "sr_status",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "cincinnati_lots",
+   "column": "enf_status",
+   "first": "uuu",
+   "second": "auu"
+  },
+  {
+   "table": "cincinnati_lots",
+   "column": "enf_recd_date",
+   "first": "abb",
+   "second": "ubb"
+  },
+  {
+   "table": "cincinnati_lots",
+   "column": "enf_insp_area",
+   "first": "abb",
+   "second": "bbb"
+  },
+  {
+   "table": "cincinnati_lots",
+   "column": "clean_status",
+   "first": "aaa",
+   "second": "aau"
+  },
+  {
+   "table": "seattle_police_complaints",
+   "column": "incident_type",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "seattle_police_complaints",
+   "column": "allegation",
+   "first": "bb",
+   "second": "uu"
+  },
+  {
+   "table": "school_funding",
+   "column": "remaining_extension_count",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "school_funding",
+   "column": "service_start_date",
+   "first": "u",
+   "second": "a"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "eligible_system_owner",
+   "first": "uuu",
+   "second": "bbb"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "priority_customer_indicator",
+   "first": "uuu",
+   "second": "ubb"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "on_site_fossil_fuel",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "total_system_power_kw",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "total_system_energy_capacity",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "installed_location",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "system_pairing_original",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "system_pairing",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "paired_pv_system_size",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "up_front_incentive",
+   "first": "aaa",
+   "second": "aau"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "total_battery_cost",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "total_contract_price",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "gross_cost",
+   "first": "uuu",
+   "second": "uub"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "total_capital_deployed",
+   "first": "uuu",
+   "second": "aau"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "totaltaxrevenuegenerated",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "storage_incentives",
+   "column": "total_jobs",
+   "first": "uuu",
+   "second": "aaa"
+  },
+  {
+   "table": "uk_collisions",
+   "column": "number_of_casualties",
+   "first": "aaa",
+   "second": "aub"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "vehicledirection",
+   "first": "ab",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "highwayuserposition",
+   "first": "ab",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "equipmentinvolved",
+   "first": "ab",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "trainspeed",
+   "first": "ab",
+   "second": "ub"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "crossingwarning",
+   "first": "ab",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "highwayuseraction",
+   "first": "ab",
+   "second": "ub"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "driverinvehicle",
+   "first": "ab",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "numbervehicleoccupants",
+   "first": "uu",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "numberpeopleontrain",
+   "first": "uu",
+   "second": "bb"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "videotaken",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "rail_crossings",
+   "column": "videoused",
+   "first": "uu",
+   "second": "aa"
+  },
+  {
+   "table": "diabetes_stays",
+   "column": "payer_code",
+   "first": "uu",
+   "second": "ub"
+  },
+  {
+   "table": "diabetes_stays",
+   "column": "diag_1",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "diabetes_stays",
+   "column": "diag_2",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "diabetes_stays",
+   "column": "diag_3",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "diabetes_stays",
+   "column": "number_diagnoses",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "heart_attack",
+   "column": "ant_im",
+   "first": "uuu",
+   "second": "ubb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "inf_im",
+   "first": "uuu",
+   "second": "ubb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "K_BLOOD",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "NA_BLOOD",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "ALT_BLOOD",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "AST_BLOOD",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "L_BLOOD",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "ROE",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "TIME_B_S",
+   "first": "abb",
+   "second": "bbb"
+  },
+  {
+   "table": "heart_attack",
+   "column": "NITR_S",
+   "first": "uuu",
+   "second": "abb"
+  },
+  {
+   "table": "purchase_orders",
+   "column": "vendor_invoice_dated",
+   "first": "uu",
+   "second": "ab"
+  },
+  {
+   "table": "purchase_orders",
+   "column": "first_goods_receipt_at",
+   "first": "uu",
+   "second": "aa"
+  },
+  {
+   "table": "air_freight",
+   "column": "legs",
+   "first": "uuu",
+   "second": "bbb"
+  },
+  {
+   "table": "drug_recalls",
+   "column": "product_quantity",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "device_clearances",
+   "column": "third_party_flag",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "mine_accidents",
+   "column": "CAL_YR",
+   "first": "bb",
+   "second": "ab"
+  },
+  {
+   "table": "mine_accidents",
+   "column": "SUBUNIT",
+   "first": "bb",
+   "second": "ab"
+  },
+  {
+   "table": "mine_accidents",
+   "column": "UG_MINING_METHOD",
+   "first": "bb",
+   "second": "ab"
+  },
+  {
+   "table": "mine_accidents",
+   "column": "NO_INJURIES",
+   "first": "ab",
+   "second": "aa"
+  },
+  {
+   "table": "mine_accidents",
+   "column": "NATURE_INJURY",
+   "first": "ab",
+   "second": "au"
+  },
+  {
+   "table": "mine_accidents",
+   "column": "IMMED_NOTIFY",
+   "first": "ab",
+   "second": "au"
+  },
+  {
+   "table": "storm_events",
+   "column": "EVENT_TYPE",
+   "first": "uu",
+   "second": "ub"
+  },
+  {
+   "table": "storm_events",
+   "column": "SOURCE",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "storm_events",
+   "column": "TOR_LENGTH",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "storm_events",
+   "column": "TOR_WIDTH",
+   "first": "uu",
+   "second": "au"
+  },
+  {
+   "table": "storm_events",
+   "column": "TOR_OTHER_WFO",
+   "first": "uu",
+   "second": "ab"
+  },
+  {
+   "table": "bank_marketing",
+   "column": "emp.var.rate",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "bank_marketing",
+   "column": "cons.price.idx",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "bank_marketing",
+   "column": "cons.conf.idx",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "bank_marketing",
+   "column": "nr.employed",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "hotel_bookings",
+   "column": "stays_in_weekend_nights",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "hotel_bookings",
+   "column": "stays_in_week_nights",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "hotel_bookings",
+   "column": "booking_changes",
+   "first": "u",
+   "second": "a"
+  },
+  {
+   "table": "cirrhosis",
+   "column": "Ascites",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "cirrhosis",
+   "column": "Hepatomegaly",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "cirrhosis",
+   "column": "Spiders",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "cirrhosis",
+   "column": "Edema",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "cirrhosis",
+   "column": "Stage",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "start_date",
+   "first": "u",
+   "second": "a"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "phases",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "sponsor_class",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "sex",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "minimum_age",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "maximum_age",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "clinical_trials",
+   "column": "healthy_volunteers",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "sba_loans",
+   "column": "SBADistrictOffice",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "sba_loans",
+   "column": "CongressionalDistrict",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "sba_loans",
+   "column": "RevolverStatus",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "sba_loans",
+   "column": "CollateralInd",
+   "first": "u",
+   "second": "b"
+  },
+  {
+   "table": "sba_loans",
+   "column": "AsOfDate",
+   "first": "u",
+   "second": "a"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_period",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_time0bk",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_impact",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_duration",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_depth",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_model_snr",
+   "first": "b",
+   "second": "u"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_count",
+   "first": "u",
+   "second": "a"
+  },
+  {
+   "table": "kepler_candidates",
+   "column": "koi_num_transits",
+   "first": "b",
+   "second": "u"
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "student_dropout": {
+  "title": "Student dropout",
+  "split": "train",
+  "group": "education",
+  "documentation": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "open_university": {
+  "title": "Open University courses",
+  "split": "train",
+  "group": "education",
+  "documentation": "https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "student_performance": {
+  "title": "Student performance (Portuguese class)",
+  "split": "train",
+  "group": "education",
+  "documentation": "https://archive.ics.uci.edu/dataset/320/student+performance",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "sf_permits": {
+  "title": "San Francisco building permits",
+  "split": "train",
+  "group": "city permits",
+  "documentation": "https://data.sf.gov/d/i98e-djp9",
+  "licence": "PDDL 1.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "norfolk_permits": {
+  "title": "Norfolk permits",
+  "split": "train",
+  "group": "city permits",
+  "documentation": "https://data.norfolk.gov/d/bnrb-u445",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "seattle_events": {
+  "title": "Seattle event permits",
+  "split": "train",
+  "group": "city permits",
+  "documentation": "https://cos-data.seattle.gov/d/dm95-f8w5",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "sf_inspections": {
+  "title": "San Francisco fire inspections",
+  "split": "train",
+  "group": null,
+  "documentation": "https://data.sf.gov/d/wb4c-6hwj",
+  "licence": "PDDL 1.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "sf_medical_calls": {
+  "title": "San Francisco medical calls",
+  "split": "train",
+  "group": "emergency calls",
+  "documentation": "https://data.sf.gov/d/nuek-vuh3",
+  "licence": "PDDL 1.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "nola_calls": {
+  "title": "New Orleans police calls, 2019",
+  "split": "train",
+  "group": "emergency calls",
+  "documentation": "https://data.nola.gov/d/qf6q-pp4b",
+  "licence": "CC0 1.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "austin_311": {
+  "title": "Austin 311 requests",
+  "split": "train",
+  "group": "city complaints",
+  "documentation": "https://data.austintexas.gov/d/xwdj-i9he",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "austin_code": {
+  "title": "Austin code complaint cases",
+  "split": "train",
+  "group": "city complaints",
+  "documentation": "https://data.austintexas.gov/d/6wtj-zbtb",
+  "licence": "US Government Works",
+  "licence_checked_on": "2026-12-26"
+ },
+ "montgomery_housing": {
+  "title": "Montgomery County housing violations",
+  "split": "train",
+  "group": "city complaints",
+  "documentation": "https://data.montgomerycountymd.gov/d/k9nj-z35d",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "cincinnati_lots": {
+  "title": "Cincinnati private lot clean-ups",
+  "split": "train",
+  "group": "city complaints",
+  "documentation": "https://data.cincinnati-oh.gov/d/pk9w-99n6",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "seattle_police_complaints": {
+  "title": "Seattle police complaints",
+  "split": "train",
+  "group": null,
+  "documentation": "https://cos-data.seattle.gov/d/hyay-5x7b",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "insurance_complaints": {
+  "title": "Connecticut insurance complaints",
+  "split": "train",
+  "group": null,
+  "documentation": "https://data.ct.gov/d/t64r-mt64",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "school_funding": {
+  "title": "E-Rate school and library funding requests",
+  "split": "train",
+  "group": null,
+  "documentation": "https://datahub.usac.org/d/qdmp-ygft",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "storage_incentives": {
+  "title": "Connecticut energy storage incentives",
+  "split": "train",
+  "group": null,
+  "documentation": "https://data.ct.gov/d/uy2c-bbdw",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "garment_teams": {
+  "title": "Garment factory teams",
+  "split": "dev",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/597/productivity+prediction+of+garment+employees",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "animal_shelter": {
+  "title": "Austin animal shelter",
+  "split": "dev",
+  "group": null,
+  "documentation": "https://data.austintexas.gov/d/wter-evkm",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "online_shoppers": {
+  "title": "Online shoppers",
+  "split": "dev",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "uk_collisions": {
+  "title": "UK road collisions, 2023",
+  "split": "dev",
+  "group": "transport accidents",
+  "documentation": "https://www.data.gov.uk/dataset/cb7ae6f0-4be6-4935-9277-47e5ce24a11f/road-accidents-safety-data",
+  "licence": "OGL v3.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "rail_crossings": {
+  "title": "US rail crossing incidents",
+  "split": "dev",
+  "group": "transport accidents",
+  "documentation": "https://data.transportation.gov/d/7wn6-i5b9",
+  "licence": "Public domain",
+  "licence_checked_on": "2026-12-26"
+ },
+ "diabetes_stays": {
+  "title": "Diabetes hospital stays",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "it_incidents": {
+  "title": "IT incidents",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "heart_attack": {
+  "title": "Heart attack complications",
+  "split": "test_a",
+  "group": "heart",
+  "documentation": "https://archive.ics.uci.edu/dataset/579/myocardial+infarction+complications",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "heart_disease": {
+  "title": "Heart disease",
+  "split": "test_a",
+  "group": "heart",
+  "documentation": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "purchase_orders": {
+  "title": "Purchase orders (BPI Challenge 2019)",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "air_freight": {
+  "title": "Air freight (Cargo 2000)",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/382/cargo+2000+freight+tracking+and+tracing",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "world_bank": {
+  "title": "World Bank project ratings",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://financesone.worldbank.org/ieg%20world%20bank%20project%20performance%20ratings/DS00053",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "drug_recalls": {
+  "title": "US drug recalls",
+  "split": "test_a",
+  "group": "FDA",
+  "documentation": "https://open.fda.gov/apis/drug/enforcement/",
+  "licence": "CC0 1.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "device_clearances": {
+  "title": "US medical device clearances",
+  "split": "test_a",
+  "group": "FDA",
+  "documentation": "https://open.fda.gov/apis/device/510k/",
+  "licence": "CC0 1.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "mine_accidents": {
+  "title": "US mine accidents",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp",
+  "licence": "US federal work, no licence named",
+  "licence_checked_on": "2026-12-26",
+  "note": "Raw data is not republished."
+ },
+ "storm_events": {
+  "title": "US storm events, 2023",
+  "split": "test_a",
+  "group": null,
+  "documentation": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+  "licence": "US federal work, no licence named",
+  "licence_checked_on": "2026-12-26",
+  "note": "Raw data is not republished."
+ },
+ "bank_marketing": {
+  "title": "Bank marketing",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "machine_failure": {
+  "title": "AI4I 2020 machine failure (synthetic)",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "hotel_bookings": {
+  "title": "Hotel bookings",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://doi.org/10.1016/j.dib.2018.11.126",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "cirrhosis": {
+  "title": "Cirrhosis survival",
+  "split": "test_b",
+  "group": "follow-up",
+  "documentation": "https://archive.ics.uci.edu/dataset/878/cirrhosis+patient+survival+prediction+dataset-1",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26",
+  "note": "Laboratory timing comes from the R survival package documentation (pbcseq)."
+ },
+ "breast_cancer_recurrence": {
+  "title": "Breast cancer recurrence",
+  "split": "test_b",
+  "group": "follow-up",
+  "documentation": "https://archive.ics.uci.edu/dataset/16/breast+cancer+wisconsin+prognostic",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "flight_delays": {
+  "title": "US flights, January 2023",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FGK",
+  "licence": "US federal work, no licence named",
+  "licence_checked_on": "2026-12-26",
+  "note": "Raw data is not republished."
+ },
+ "clinical_trials": {
+  "title": "Clinical trials first posted in 2015",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://clinicaltrials.gov/policy/protocol-definitions",
+  "licence": "ClinicalTrials.gov terms: free use, credit required",
+  "licence_checked_on": "2026-12-26"
+ },
+ "sba_loans": {
+  "title": "US SBA 7(a) loans, 2010 to 2019",
+  "split": "test_b",
+  "group": "credit",
+  "documentation": "https://data.sba.gov/dataset/7a-504-foia",
+  "licence": "US Government Works",
+  "licence_checked_on": "2026-12-26"
+ },
+ "kepler_candidates": {
+  "title": "Kepler planet candidates",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html",
+  "licence": "NASA Exoplanet Archive: research use with acknowledgement",
+  "licence_checked_on": "2026-12-26",
+  "note": "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program."
+ },
+ "iranian_churn": {
+  "title": "Iranian telecom churn",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "card_default": {
+  "title": "Credit card default",
+  "split": "test_b",
+  "group": "credit",
+  "documentation": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "polish_bankruptcy": {
+  "title": "Polish company bankruptcy, year 1",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ },
+ "thoracic_surgery": {
+  "title": "Thoracic surgery",
+  "split": "test_b",
+  "group": null,
+  "documentation": "https://archive.ics.uci.edu/dataset/277/thoracic+surgery+data",
+  "licence": "CC BY 4.0",
+  "licence_checked_on": "2026-12-26"
+ }
+}

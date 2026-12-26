@@ -147,6 +147,12 @@ For reference only, also run a larger untrained model (Qwen3-8B, 4-bit). It does
 | 26 Dec 2026 | Three training tables about money or customers added: insurance complaints, school funding requests and energy storage incentives. The split is now 17 / 5 / 11. | Train had no such table. None is a version of a test B table. |
 | 26 Dec 2026 | Purchase orders: the outcome is a payment block that had to be removed, not late payment. | The source has no due date, so "paid late" cannot be defined. Its documentation does describe blocked invoices. |
 | 26 Dec 2026 | Names, street addresses, exact coordinates, and officer and contact names are never downloaded. Where a source only offers whole files, those columns are removed on a private Kaggle machine first. Race, ethnicity and sex are left out of the police complaints table. | Privacy. |
+| 26 Dec 2026 | Timeline cards and test B labels: a column is kept only if the first reading and the blind second reading agree, or if the source text decides it. Otherwise it is marked unclear and left out. | The plan says not to guess. The rule was applied before any score. |
+| 26 Dec 2026 | Heart attack table: the prediction moments are now admission, end of day one and end of day three. | The source names these moments and lists the columns known at each one. |
+| 26 Dec 2026 | Norfolk permits: the "first inspection" stage and moment are removed. | The table does not show which inspection a row describes. |
+| 26 Dec 2026 | Kepler: four star brightness columns added after the label check. | Only one honest column was left. These four are documented as measured before launch, and the second reader judged them blind as well. |
+| 26 Dec 2026 | Four economic indicators in the bank table are hidden, among them `cons.price.idx`, the strongest honest column in the pilot. | The source does not say whether each figure was published before the call. |
+| 26 Dec 2026 | Free-text columns with contact details removed: product descriptions in drug recalls and two comment columns in school funding. | They held company street addresses, and a few emails and phone numbers. |
 
 ## Outcomes and cutoffs
 

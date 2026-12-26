@@ -8,7 +8,7 @@ The agent gets a table, a goal and a **prediction moment** ("on the day the loan
 
 ## Status
 
-**Results are pending.** Only the project setup exists so far. No cases have been built and no model has been trained.
+**Results are pending.** The real tables are collected, and each column has been placed on its timeline from the source documentation. No cases have been built, no table has been scored and no model has been trained.
 
 The rules for building cases, the data splits, the systems the agent must beat and the definition of success were written down before any result. They are in [DECISIONS.md](DECISIONS.md).
 
@@ -25,12 +25,15 @@ $env:PYTHONUTF8 = "1"
 
 Set `PYTHONUTF8=1` for every run. PyTorch is the CPU build. Raw data and model weights are not stored in this repository.
 
+To rebuild the tables, run `scripts/fetch_tables.py`. It saves them outside the repository, in the folder named by `LEAKDATA`. The tables made on Kaggle come from `notebooks/strip_private_columns.py`.
+
 ## Files
 
 | Path | Contents |
 |---|---|
 | [DECISIONS.md](DECISIONS.md) | rules and limits, fixed before the results are known |
 | [DATA.md](DATA.md) | every dataset and model used, with its source and licence |
+| [TEST_B_LABELS.md](TEST_B_LABELS.md) | every column of the real test tables, with its label and source text |
 | `src/` | the code |
 | `scripts/` | scripts that build data, run experiments and make tables |
 | `configs/` | settings for each run |
@@ -40,4 +43,4 @@ Set `PYTHONUTF8=1` for every run. PyTorch is the CPU build. Raw data and model w
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). Datasets and models keep their own licences, listed in [DATA.md](DATA.md).
+The code is under the [MIT licence](LICENSE). Datasets, models and the source descriptions quoted in `configs/` keep their own licences, listed in [DATA.md](DATA.md).

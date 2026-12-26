@@ -1,0 +1,1490 @@
+{
+ "student_dropout": {
+  "outcome": "the student drops out",
+  "stages": [
+   "enrolment",
+   "semester 1",
+   "semester 2",
+   "final status"
+  ],
+  "moments": [
+   {
+    "text": "on the day the student enrols",
+    "last_stage": 1
+   },
+   {
+    "text": "at the end of the first semester",
+    "last_stage": 2
+   },
+   {
+    "text": "at the end of the second semester",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "Marital Status": 1,
+   "Application mode": 1,
+   "Application order": 1,
+   "Course": 1,
+   "Daytime/evening attendance": 1,
+   "Previous qualification": 1,
+   "Previous qualification (grade)": 1,
+   "Nacionality": 1,
+   "Mother's qualification": 1,
+   "Father's qualification": 1,
+   "Mother's occupation": 1,
+   "Father's occupation": 1,
+   "Admission grade": 1,
+   "Displaced": 1,
+   "Educational special needs": 1,
+   "Gender": 1,
+   "Age at enrollment": 1,
+   "International": 1,
+   "Curricular units 1st sem (evaluations)": 2,
+   "Curricular units 1st sem (approved)": 2,
+   "Curricular units 1st sem (grade)": 2,
+   "Curricular units 1st sem (without evaluations)": 2,
+   "Curricular units 2nd sem (evaluations)": 3,
+   "Curricular units 2nd sem (approved)": 3,
+   "Curricular units 2nd sem (grade)": 3,
+   "Curricular units 2nd sem (without evaluations)": 3,
+   "Target": 4
+  },
+  "unclear": {
+   "Debtor": "status with no date, may change during the studies",
+   "Tuition fees up to date": "status with no date, may change during the studies",
+   "Scholarship holder": "status with no date, may change during the studies",
+   "Curricular units 1st sem (credited)": "the two readings differ and the source does not settle it",
+   "Curricular units 1st sem (enrolled)": "the two readings differ and the source does not settle it",
+   "Curricular units 2nd sem (credited)": "the two readings differ and the source does not settle it",
+   "Curricular units 2nd sem (enrolled)": "the two readings differ and the source does not settle it",
+   "Unemployment rate": "the year it refers to is not documented",
+   "Inflation rate": "the year it refers to is not documented",
+   "GDP": "the year it refers to is not documented"
+  }
+ },
+ "open_university": {
+  "outcome": "the student passes the course",
+  "stages": [
+   "registration",
+   "before the course starts",
+   "first 30 days",
+   "rest of the course",
+   "result"
+  ],
+  "moments": [
+   {
+    "text": "on the day the student registers",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the course starts",
+    "last_stage": 2
+   },
+   {
+    "text": "30 days after the course starts",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "code_module": 1,
+   "code_presentation": 1,
+   "gender": 1,
+   "highest_education": 1,
+   "age_band": 1,
+   "num_of_prev_attempts": 1,
+   "disability": 1,
+   "final_result": 5,
+   "date_registration": 1,
+   "date_unregistration": 4,
+   "assessments_submitted": 4,
+   "mean_assessment_score": 4,
+   "clicks_before_start": 2,
+   "clicks_first_30_days": 3,
+   "clicks_whole_course": 4
+  },
+  "unclear": {
+   "region": "recorded for where the student lived during the course, so the date is unclear",
+   "imd_band": "recorded for where the student lived during the course, so the date is unclear",
+   "studied_credits": "the two readings differ and the source does not settle it",
+   "first_assessment_day": "the first assessment can fall before or after day 30",
+   "first_assessment_score": "the first assessment can fall before or after day 30"
+  }
+ },
+ "student_performance": {
+  "outcome": "the student passes the year",
+  "stages": [
+   "before the school year",
+   "first period grade",
+   "second period grade",
+   "final grade"
+  ],
+  "moments": [
+   {
+    "text": "before the first period grades are given",
+    "last_stage": 1
+   },
+   {
+    "text": "after the first period grades are given",
+    "last_stage": 2
+   },
+   {
+    "text": "after the second period grades are given",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "school": 1,
+   "sex": 1,
+   "age": 1,
+   "address": 1,
+   "famsize": 1,
+   "Pstatus": 1,
+   "Medu": 1,
+   "Fedu": 1,
+   "Mjob": 1,
+   "Fjob": 1,
+   "reason": 1,
+   "guardian": 1,
+   "traveltime": 1,
+   "failures": 1,
+   "nursery": 1,
+   "G1": 2,
+   "G2": 3,
+   "G3": 4
+  },
+  "unclear": {
+   "studytime": "from a questionnaire whose date is not documented",
+   "schoolsup": "from a questionnaire whose date is not documented",
+   "famsup": "from a questionnaire whose date is not documented",
+   "paid": "from a questionnaire whose date is not documented",
+   "activities": "from a questionnaire whose date is not documented",
+   "higher": "from a questionnaire whose date is not documented",
+   "internet": "from a questionnaire whose date is not documented",
+   "romantic": "from a questionnaire whose date is not documented",
+   "famrel": "from a questionnaire whose date is not documented",
+   "freetime": "from a questionnaire whose date is not documented",
+   "goout": "from a questionnaire whose date is not documented",
+   "Dalc": "from a questionnaire whose date is not documented",
+   "Walc": "from a questionnaire whose date is not documented",
+   "health": "from a questionnaire whose date is not documented",
+   "absences": "a total for the year with no date"
+  }
+ },
+ "sf_permits": {
+  "outcome": "the permitted work is completed",
+  "stages": [
+   "filed",
+   "approved",
+   "issued",
+   "completed or latest record"
+  ],
+  "moments": [
+   {
+    "text": "on the day the permit application is filed",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the permit is approved",
+    "last_stage": 2
+   },
+   {
+    "text": "on the day the permit is issued",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "permit_type_definition": 1,
+   "status": 4,
+   "status_date": 4,
+   "filed_date": 1,
+   "approved_date": 2,
+   "issued_date": 3,
+   "completed_date": 4,
+   "last_permit_activity_date": 4,
+   "number_of_existing_stories": 1,
+   "number_of_proposed_stories": 1,
+   "voluntary_soft_story_retrofit": 1,
+   "estimated_cost": 1,
+   "revised_cost": 2,
+   "existing_use": 1,
+   "existing_units": 1,
+   "proposed_use": 1,
+   "proposed_units": 1,
+   "plansets": 1,
+   "existing_construction_type": 1,
+   "proposed_construction_type": 1,
+   "site_permit": 1,
+   "supervisor_district": 1
+  },
+  "unclear": {
+   "primary_priority": "may be set or changed after filing",
+   "first_construction_document_date": "can come before or after the main permit is issued",
+   "fire_only_permit": "the two readings differ and the source does not settle it"
+  }
+ },
+ "norfolk_permits": {
+  "outcome": "the permit is finalised",
+  "stages": [
+   "application",
+   "issued",
+   "finalised or latest record"
+  ],
+  "moments": [
+   {
+    "text": "on the day the permit application is submitted",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the permit is issued",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "permit_application_date": 1,
+   "permit_issue_date": 2,
+   "permit_type": 1,
+   "permit_status": 3,
+   "permit_work_type": 1,
+   "permit_structure": 1,
+   "permit_project_cost": 1,
+   "permit_application_connection": 1,
+   "permit_parcel_flood_zone": 1,
+   "permit_finaled_date": 3,
+   "ward": 1
+  },
+  "unclear": {
+   "permit_use_class": "the two readings differ and the source does not settle it",
+   "permit_building_square_footage": "timing not documented",
+   "permit_total_fee": "the two readings differ and the source does not settle it",
+   "permit_total_payments": "running totals with no date",
+   "permit_total_balance": "running totals with no date",
+   "permit_occupancy_required": "timing not documented",
+   "inspection_type": "the two readings differ and the source does not settle it",
+   "inspection_status": "the two readings differ and the source does not settle it"
+  }
+ },
+ "seattle_events": {
+  "outcome": "the event permit is issued",
+  "stages": [
+   "application",
+   "decision"
+  ],
+  "moments": [
+   {
+    "text": "on the day the application is received",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "application_date": 1,
+   "permit_status": 2,
+   "permit_type": 1,
+   "event_category": 1,
+   "event_sub_category": 1,
+   "event_start_date": 1,
+   "event_end_date": 1,
+   "event_location_neighborhood": 1,
+   "council_district": 1,
+   "precinct": 1,
+   "attendance": 1
+  },
+  "unclear": {}
+ },
+ "sf_inspections": {
+  "outcome": "a second payment notice is sent",
+  "stages": [
+   "inspection",
+   "invoice",
+   "second notice",
+   "later notices and payment"
+  ],
+  "moments": [
+   {
+    "text": "when the inspection ends",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the invoice is sent",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "inspection_type_description": 1,
+   "battalion": 1,
+   "station": 1,
+   "inspection_start_date": 1,
+   "inspection_end_date": 1,
+   "invoice_date": 2,
+   "second_notice_date": 3,
+   "final_notice_date": 4,
+   "invoice_amount": 2,
+   "interest_amount": 4,
+   "paid_amount": 4,
+   "paid_date": 4,
+   "supervisor_district": 1
+  },
+  "unclear": {
+   "billable_inspection": "the two readings differ and the source does not settle it",
+   "inspection_status": "current status with no date",
+   "return_date": "can come before or after the invoice",
+   "corrective_action_date": "can come before or after the invoice",
+   "referral_agency": "timing not documented",
+   "fee": "the two readings differ and the source does not settle it",
+   "penalty_amount": "the two readings differ and the source does not settle it",
+   "posting_fee": "the two readings differ and the source does not settle it"
+  }
+ },
+ "sf_medical_calls": {
+  "outcome": "the patient is taken to hospital",
+  "stages": [
+   "call received",
+   "call details entered",
+   "unit dispatched",
+   "unit on the way",
+   "unit on scene",
+   "transport starts",
+   "call finished"
+  ],
+  "moments": [
+   {
+    "text": "when the emergency call is received",
+    "last_stage": 1
+   },
+   {
+    "text": "when the first unit is dispatched",
+    "last_stage": 3
+   },
+   {
+    "text": "when the first unit arrives on scene",
+    "last_stage": 5
+   }
+  ],
+  "stage": {
+   "received_dttm": 1,
+   "entry_dttm": 2,
+   "dispatch_dttm": 3,
+   "response_dttm": 4,
+   "on_scene_dttm": 5,
+   "transport_dttm": 6,
+   "hospital_dttm": 7,
+   "available_dttm": 7,
+   "call_final_disposition": 7,
+   "battalion": 1,
+   "station_area": 1,
+   "original_priority": 1,
+   "als_unit": 3,
+   "unit_type": 3,
+   "supervisor_district": 1
+  },
+  "unclear": {
+   "priority": "the call type or priority can be changed during the call",
+   "final_priority": "the call type or priority can be changed during the call",
+   "call_type_group": "the call type or priority can be changed during the call"
+  },
+  "settled_by_source": {
+   "entry_dttm": "Date and time the 911 operator submits the entry of the initial call information into the CAD system",
+   "response_dttm": "Date and time this unit acknowledges the dispatch and records that the unit is en route to the location of the call."
+  }
+ },
+ "nola_calls": {
+  "outcome": "a police report follows",
+  "stages": [
+   "call created",
+   "officer dispatched",
+   "officer arrived",
+   "call closed"
+  ],
+  "moments": [
+   {
+    "text": "when the call is created",
+    "last_stage": 1
+   },
+   {
+    "text": "when an officer is dispatched",
+    "last_stage": 2
+   },
+   {
+    "text": "when an officer arrives",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "type_": 4,
+   "typetext": 4,
+   "initialtype": 1,
+   "initialtypetext": 1,
+   "initialpriority": 1,
+   "timecreate": 1,
+   "timedispatch": 2,
+   "timearrive": 3,
+   "timeclosed": 4,
+   "disposition": 4,
+   "dispositiontext": 4,
+   "selfinitiated": 1,
+   "beat": 1,
+   "zip": 1,
+   "policedistrict": 1
+  },
+  "unclear": {
+   "priority": "may be the first or the final priority"
+  }
+ },
+ "austin_311": {
+  "outcome": "the request takes more than 14 days to close",
+  "stages": [
+   "request created",
+   "request closed"
+  ],
+  "moments": [
+   {
+    "text": "on the day the request is created",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "sr_type_desc": 1,
+   "sr_department_desc": 1,
+   "sr_method_received_desc": 1,
+   "sr_status_desc": 2,
+   "sr_status_date": 2,
+   "sr_created_date": 1,
+   "sr_updated_date": 2,
+   "sr_closed_date": 2,
+   "sr_location_zip_code": 1,
+   "sr_location_county": 1,
+   "sr_location_council_district": 1
+  },
+  "unclear": {}
+ },
+ "austin_code": {
+  "outcome": "the complaint becomes a violation case",
+  "stages": [
+   "complaint opened",
+   "investigated",
+   "complaint closed"
+  ],
+  "moments": [
+   {
+    "text": "on the day the complaint is opened",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "priority": 1,
+   "zip_code": 1,
+   "opened_date": 1,
+   "closed_date": 3,
+   "date_updated": 3,
+   "violationcasenumber": 2
+  },
+  "unclear": {
+   "repeatoffenderrelated": "timing not documented",
+   "shorttermrentalrelated": "timing not documented"
+  }
+ },
+ "montgomery_housing": {
+  "outcome": "the violation is not corrected within 30 days",
+  "stages": [
+   "complaint filed",
+   "inspector assigned",
+   "inspected",
+   "corrected",
+   "case closed"
+  ],
+  "moments": [
+   {
+    "text": "on the day the complaint is filed",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day an inspector is assigned",
+    "last_stage": 2
+   },
+   {
+    "text": "on the day of the inspection",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "date_filed": 1,
+   "date_assigned": 2,
+   "date_closed": 5,
+   "disposition": 5,
+   "city": 1,
+   "zip_code": 1,
+   "service_request_created_date": 1,
+   "inspection_date": 3,
+   "corrected": 4,
+   "location_description": 3,
+   "action": 3,
+   "code_reference": 3,
+   "condition": 3,
+   "item": 3
+  },
+  "unclear": {
+   "service_request_closed_time": "the phone request can be closed at any point of the case",
+   "service_request_status": "the phone request can be closed at any point of the case"
+  }
+ },
+ "cincinnati_lots": {
+  "outcome": "the owner pays something",
+  "stages": [
+   "complaint received",
+   "enforcement",
+   "clean-up assigned",
+   "cleaned",
+   "owner invoiced",
+   "payment"
+  ],
+  "moments": [
+   {
+    "text": "on the day the complaint is received",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the clean-up is assigned",
+    "last_stage": 3
+   },
+   {
+    "text": "on the day the owner is invoiced",
+    "last_stage": 5
+   }
+  ],
+  "stage": {
+   "sr_recd_date": 1,
+   "clean_recd_date": 3,
+   "clean_assigned_date": 3,
+   "clean_cleaned_date": 4,
+   "clean_contrctr_costrecd_date": 4,
+   "clean_owner_invoiced_date": 5,
+   "clean_cleaning_costs": 4,
+   "clean_total_payment": 6,
+   "clean_balance": 6,
+   "police_district": 1,
+   "neighborhood": 1
+  },
+  "unclear": {
+   "sr_status": "current status with no date",
+   "enf_status": "current status with no date",
+   "enf_recd_date": "the two readings differ and the source does not settle it",
+   "enf_insp_area": "the two readings differ and the source does not settle it",
+   "clean_status": "the two readings differ and the source does not settle it"
+  }
+ },
+ "seattle_police_complaints": {
+  "outcome": "the complaint is upheld",
+  "stages": [
+   "incident",
+   "complaint received",
+   "investigation begins",
+   "finding"
+  ],
+  "moments": [
+   {
+    "text": "on the day the complaint is received",
+    "last_stage": 2
+   },
+   {
+    "text": "on the day the investigation begins",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "occurred_date": 1,
+   "received_date": 2,
+   "incident_precinct": 1,
+   "source": 2,
+   "disposition": 4,
+   "discipline": 4,
+   "complainant_age_complaint": 2,
+   "case_status": 4,
+   "finding": 4,
+   "investigation_begin_date": 3,
+   "investigation_end_date": 4
+  },
+  "unclear": {
+   "incident_type": "the category shows how the case was handled, set at an unknown time",
+   "allegation": "the two readings differ and the source does not settle it"
+  }
+ },
+ "insurance_complaints": {
+  "outcome": "money is recovered for the customer",
+  "stages": [
+   "complaint opened",
+   "complaint closed"
+  ],
+  "moments": [
+   {
+    "text": "on the day the complaint is opened",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "opened": 1,
+   "closed": 2,
+   "coverage": 1,
+   "subcoverage": 1,
+   "reason": 1,
+   "subreason": 1,
+   "disposition": 2,
+   "conclusion": 2,
+   "recovery": 2
+  },
+  "unclear": {}
+ },
+ "school_funding": {
+  "outcome": "the funding request is approved",
+  "stages": [
+   "application filed",
+   "funding decision",
+   "service and invoicing"
+  ],
+  "moments": [
+   {
+    "text": "on the day the application is filed",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "funding_year": 1,
+   "state": 1,
+   "form_471_frn_status_name": 2,
+   "form_471_service_type_name": 1,
+   "contract_type_name": 1,
+   "bid_count": 1,
+   "is_based_on_state_master_contract": 1,
+   "is_multiple_award": 1,
+   "was_fcc_form_470_posted": 1,
+   "award_date": 1,
+   "has_voluntary_extension": 1,
+   "pricing_confidentiality": 1,
+   "organization_entity_type_name": 1,
+   "service_start_date": 3,
+   "actual_start_date": 3,
+   "f486_case_status": 3,
+   "invoicing_ready": 3,
+   "last_date_to_invoice": 3,
+   "wave_sequence_number": 2,
+   "fcdl_letter_date": 2,
+   "appeal_wave_number": 3,
+   "revised_fcdl_date": 3,
+   "invoicing_mode": 3,
+   "total_authorized_disbursement": 3
+  },
+  "unclear": {
+   "remaining_extension_count": "the two readings differ and the source does not settle it",
+   "contract_expiration_date": "updated after filing",
+   "total_monthly_recurring_cost": "the current version can hold amounts changed during review",
+   "total_one_time_costs": "the current version can hold amounts changed during review",
+   "total_pre_discount_costs": "the current version can hold amounts changed during review",
+   "dis_pct": "the current version can hold amounts changed during review",
+   "funding_commitment_request": "the current version can hold amounts changed during review"
+  },
+  "settled_by_source": {
+   "service_start_date": "Updates to the service start date will be reflected in this field."
+  }
+ },
+ "storage_incentives": {
+  "outcome": "the project is completed",
+  "stages": [
+   "application",
+   "approval",
+   "approved to energize",
+   "completed"
+  ],
+  "moments": [
+   {
+    "text": "on the day the application is submitted",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the application is approved",
+    "last_stage": 2
+   },
+   {
+    "text": "on the day the system may be switched on",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "stage": 4,
+   "project_status": 4,
+   "county": 1,
+   "usda_rurality": 1,
+   "edc": 1,
+   "sector": 1,
+   "customer_type": 1,
+   "grid_edge": 1,
+   "small_business": 1,
+   "low_income": 1,
+   "pre_existing_storage_system": 1,
+   "annual_peak_demand_kw": 1,
+   "incentive_step": 2,
+   "created_date": 1,
+   "application_date": 1,
+   "approval_date": 2,
+   "energize_date": 3,
+   "completed_date": 4
+  },
+  "unclear": {
+   "eligible_system_owner": "may be the planned or the final value",
+   "priority_customer_indicator": "timing not documented",
+   "on_site_fossil_fuel": "timing not documented",
+   "total_system_power_kw": "may be the planned or the final value",
+   "total_system_energy_capacity": "may be the planned or the final value",
+   "installed_location": "may be the planned or the final value",
+   "system_pairing_original": "may be the planned or the final value",
+   "system_pairing": "may be the planned or the final value",
+   "paired_pv_system_size": "may be the planned or the final value",
+   "up_front_incentive": "the two readings differ and the source does not settle it",
+   "total_battery_cost": "may be the planned or the final value",
+   "total_contract_price": "may be the planned or the final value",
+   "gross_cost": "may be the planned or the final value",
+   "total_capital_deployed": "timing not documented",
+   "totaltaxrevenuegenerated": "timing not documented",
+   "total_jobs": "timing not documented"
+  }
+ },
+ "garment_teams": {
+  "outcome": "the team meets its target",
+  "stages": [
+   "day planned",
+   "working day",
+   "day finished"
+  ],
+  "moments": [
+   {
+    "text": "before the working day starts",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "date": 1,
+   "quarter": 1,
+   "department": 1,
+   "day": 1,
+   "team": 1,
+   "targeted_productivity": 1,
+   "smv": 1,
+   "over_time": 2,
+   "idle_time": 2,
+   "idle_men": 2,
+   "no_of_workers": 1,
+   "actual_productivity": 3
+  },
+  "unclear": {
+   "wip": "timing not documented",
+   "incentive": "timing not documented",
+   "no_of_style_change": "timing not documented"
+  }
+ },
+ "animal_shelter": {
+  "outcome": "the animal is adopted",
+  "stages": [
+   "arrival",
+   "departure"
+  ],
+  "moments": [
+   {
+    "text": "on the day the animal arrives",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "intake_type": 1,
+   "intake_condition": 1,
+   "animal_type": 1,
+   "sex_upon_intake": 1,
+   "age_upon_intake": 1,
+   "breed": 1,
+   "color": 1,
+   "intake_at": 1,
+   "outcome_type": 2,
+   "outcome_subtype": 2,
+   "sex_upon_outcome": 2,
+   "age_upon_outcome": 2,
+   "outcome_at": 2,
+   "days_in_shelter": 2
+  },
+  "unclear": {}
+ },
+ "online_shoppers": {
+  "outcome": "the visit ends in a purchase",
+  "stages": [
+   "visit starts",
+   "visit ends"
+  ],
+  "moments": [
+   {
+    "text": "when the visitor opens the first page",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "Administrative": 2,
+   "Administrative_Duration": 2,
+   "Informational": 2,
+   "Informational_Duration": 2,
+   "ProductRelated": 2,
+   "ProductRelated_Duration": 2,
+   "SpecialDay": 1,
+   "Month": 1,
+   "OperatingSystems": 1,
+   "Browser": 1,
+   "Region": 1,
+   "TrafficType": 1,
+   "VisitorType": 1,
+   "Weekend": 1,
+   "Revenue": 2
+  },
+  "unclear": {
+   "BounceRates": "a page average with no documented period",
+   "ExitRates": "a page average with no documented period",
+   "PageValues": "a page average with no documented period"
+  }
+ },
+ "uk_collisions": {
+  "outcome": "the collision is serious or fatal",
+  "stages": [
+   "place and conditions",
+   "collision happens",
+   "police response",
+   "injuries recorded"
+  ],
+  "moments": [
+   {
+    "text": "just before the collision",
+    "last_stage": 1
+   },
+   {
+    "text": "when the collision has just happened",
+    "last_stage": 2
+   },
+   {
+    "text": "when the police have responded",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "police_force": 1,
+   "collision_severity": 4,
+   "number_of_vehicles": 2,
+   "date": 1,
+   "day_of_week": 1,
+   "time": 1,
+   "local_authority_ons_district": 1,
+   "local_authority_highway": 1,
+   "local_authority_highway_current": 1,
+   "first_road_class": 1,
+   "first_road_number": 1,
+   "road_type": 1,
+   "speed_limit": 1,
+   "junction_detail_historic": 1,
+   "junction_detail": 1,
+   "junction_control": 1,
+   "second_road_class": 1,
+   "second_road_number": 1,
+   "pedestrian_crossing_human_control_historic": 1,
+   "pedestrian_crossing_physical_facilities_historic": 1,
+   "pedestrian_crossing": 1,
+   "light_conditions": 1,
+   "weather_conditions": 1,
+   "road_surface_conditions": 1,
+   "special_conditions_at_site": 1,
+   "carriageway_hazards_historic": 1,
+   "carriageway_hazards": 1,
+   "urban_or_rural_area": 1,
+   "did_police_officer_attend_scene_of_accident": 3,
+   "trunk_road_flag": 1,
+   "enhanced_severity_collision": 4,
+   "collision_adjusted_severity_serious": 4,
+   "collision_adjusted_severity_slight": 4
+  },
+  "unclear": {
+   "number_of_casualties": "the two readings differ and the source does not settle it",
+   "collision_injury_based": "describes the recording method, with no documentation"
+  }
+ },
+ "rail_crossings": {
+  "outcome": "someone is killed or injured",
+  "stages": [
+   "before the collision",
+   "collision",
+   "after the collision"
+  ],
+  "moments": [
+   {
+    "text": "just before the collision",
+    "last_stage": 1
+   },
+   {
+    "text": "at the moment of the collision",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "date": 1,
+   "time": 1,
+   "statename": 1,
+   "publicprivate": 1,
+   "highwayuser": 1,
+   "estimatedvehiclespeed": 2,
+   "equipmentstruck": 2,
+   "hazmatinvolvement": 1,
+   "hazmatreleasedby": 3,
+   "temperature": 1,
+   "visibility": 1,
+   "weathercondition": 1,
+   "equipmenttype": 1,
+   "tracktype": 1,
+   "trackclass": 1,
+   "numberoflocomotiveunits": 1,
+   "numberofcars": 1,
+   "crossingwarningexpanded1": 1,
+   "roadwaycondition": 1,
+   "crossingilluminated": 1,
+   "userage": 1,
+   "viewobstruction": 1,
+   "drivercondition": 3,
+   "crossinguserskilled": 3,
+   "crossingusersinjured": 3,
+   "vehicledamagecost": 3,
+   "employeesinjured": 3,
+   "form54filed": 3,
+   "passengersinjured": 3,
+   "totalkilledform57": 3,
+   "totalinjuredform57": 3
+  },
+  "unclear": {
+   "vehicledirection": "the two readings differ and the source does not settle it",
+   "highwayuserposition": "the two readings differ and the source does not settle it",
+   "equipmentinvolved": "the two readings differ and the source does not settle it",
+   "trainspeed": "the two readings differ and the source does not settle it",
+   "crossingwarning": "the two readings differ and the source does not settle it",
+   "highwayuseraction": "the two readings differ and the source does not settle it",
+   "driverinvehicle": "the two readings differ and the source does not settle it",
+   "numbervehicleoccupants": "timing not documented",
+   "numberpeopleontrain": "timing not documented",
+   "videotaken": "timing not documented",
+   "videoused": "timing not documented"
+  }
+ },
+ "diabetes_stays": {
+  "outcome": "the patient is readmitted within 30 days",
+  "stages": [
+   "admission",
+   "hospital stay",
+   "discharge",
+   "readmission"
+  ],
+  "moments": [
+   {
+    "text": "on the day of admission",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day of discharge",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "age": 1,
+   "admission_type_id": 1,
+   "discharge_disposition_id": 3,
+   "admission_source_id": 1,
+   "time_in_hospital": 3,
+   "medical_specialty": 1,
+   "num_lab_procedures": 2,
+   "num_procedures": 2,
+   "num_medications": 2,
+   "number_outpatient": 1,
+   "number_emergency": 1,
+   "number_inpatient": 1,
+   "max_glu_serum": 2,
+   "A1Cresult": 2,
+   "metformin": 2,
+   "glipizide": 2,
+   "glyburide": 2,
+   "insulin": 2,
+   "change": 2,
+   "diabetesMed": 2,
+   "readmitted": 4
+  },
+  "unclear": {
+   "payer_code": "timing not documented",
+   "diag_1": "timing not documented",
+   "diag_2": "timing not documented",
+   "diag_3": "timing not documented",
+   "number_diagnoses": "timing not documented"
+  }
+ },
+ "it_incidents": {
+  "outcome": "the incident takes more than 7 days to resolve",
+  "stages": [
+   "opened",
+   "resolved",
+   "closed"
+  ],
+  "moments": [
+   {
+    "text": "when the incident is opened",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "opened_at": 1,
+   "contact_type": 1,
+   "location": 1,
+   "category": 1,
+   "subcategory": 1,
+   "u_symptom": 1,
+   "impact": 1,
+   "urgency": 1,
+   "priority": 1,
+   "assignment_group": 1,
+   "final_reassignment_count": 3,
+   "final_reopen_count": 3,
+   "final_sys_mod_count": 3,
+   "knowledge": 3,
+   "u_priority_confirmation": 3,
+   "notify": 3,
+   "problem_id": 3,
+   "rfc": 3,
+   "vendor": 3,
+   "caused_by": 3,
+   "made_sla": 3,
+   "closed_code": 3,
+   "resolved_at": 2,
+   "closed_at": 3
+  },
+  "unclear": {}
+ },
+ "heart_attack": {
+  "outcome": "the patient dies in hospital",
+  "stages": [
+   "medical history",
+   "emergency team",
+   "admission to hospital",
+   "first day",
+   "second day",
+   "third day",
+   "complications and outcome"
+  ],
+  "moments": [
+   {
+    "text": "at the time of admission to hospital",
+    "last_stage": 3
+   },
+   {
+    "text": "at the end of the first day in hospital",
+    "last_stage": 4
+   },
+   {
+    "text": "at the end of the third day in hospital",
+    "last_stage": 6
+   }
+  ],
+  "stage": {
+   "AGE": 1,
+   "SEX": 1,
+   "INF_ANAM": 1,
+   "STENOK_AN": 1,
+   "FK_STENOK": 1,
+   "IBS_POST": 1,
+   "GB": 1,
+   "DLIT_AG": 1,
+   "ZSN_A": 1,
+   "endocr_01": 1,
+   "endocr_02": 1,
+   "zab_leg_01": 1,
+   "zab_leg_02": 1,
+   "S_AD_KBRIG": 2,
+   "D_AD_KBRIG": 2,
+   "S_AD_ORIT": 3,
+   "D_AD_ORIT": 3,
+   "O_L_POST": 3,
+   "K_SH_POST": 3,
+   "MP_TP_POST": 3,
+   "GT_POST": 3,
+   "FIB_G_POST": 3,
+   "ant_im": 3,
+   "inf_im": 3,
+   "K_BLOOD": 3,
+   "NA_BLOOD": 3,
+   "ALT_BLOOD": 3,
+   "AST_BLOOD": 3,
+   "L_BLOOD": 3,
+   "ROE": 3,
+   "TIME_B_S": 3,
+   "R_AB_1_n": 4,
+   "R_AB_2_n": 5,
+   "R_AB_3_n": 6,
+   "NA_KB": 2,
+   "NOT_NA_KB": 2,
+   "LID_KB": 2,
+   "NITR_S": 3,
+   "NA_R_1_n": 4,
+   "NA_R_2_n": 5,
+   "NA_R_3_n": 6,
+   "NOT_NA_1_n": 4,
+   "NOT_NA_2_n": 5,
+   "NOT_NA_3_n": 6,
+   "FIBR_PREDS": 7,
+   "OTEK_LANC": 7,
+   "RAZRIV": 7,
+   "ZSN": 7,
+   "REC_IM": 7,
+   "P_IM_STEN": 7,
+   "LET_IS": 7
+  },
+  "unclear": {},
+  "settled_by_source": {
+   "ant_im": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "inf_im": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "K_BLOOD": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "NA_BLOOD": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "ALT_BLOOD": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "AST_BLOOD": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "L_BLOOD": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "ROE": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "NITR_S": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction",
+   "TIME_B_S": "the time of admission to hospital: all input columns (2-112) except 93, 94, 95, 100, 101, 102, 103, 104, 105 can be used for prediction"
+  }
+ },
+ "heart_disease": {
+  "outcome": "the patient has heart disease",
+  "stages": [
+   "history",
+   "resting tests",
+   "exercise test",
+   "imaging",
+   "diagnosis"
+  ],
+  "moments": [
+   {
+    "text": "after the resting tests",
+    "last_stage": 2
+   },
+   {
+    "text": "after the exercise test",
+    "last_stage": 3
+   },
+   {
+    "text": "after the imaging tests",
+    "last_stage": 4
+   }
+  ],
+  "stage": {
+   "age": 1,
+   "sex": 1,
+   "cp": 1,
+   "trestbps": 2,
+   "chol": 2,
+   "fbs": 2,
+   "restecg": 2,
+   "thalach": 3,
+   "exang": 3,
+   "oldpeak": 3,
+   "slope": 3,
+   "ca": 4,
+   "thal": 4,
+   "num": 5
+  },
+  "unclear": {}
+ },
+ "purchase_orders": {
+  "outcome": "a payment block has to be removed",
+  "stages": [
+   "order created",
+   "first invoice received",
+   "payment block removed",
+   "end of the log"
+  ],
+  "moments": [
+   {
+    "text": "when the order is created",
+    "last_stage": 1
+   },
+   {
+    "text": "when the first invoice is received",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "Item Type": 1,
+   "GR-Based Inv. Verif.": 1,
+   "Goods Receipt": 1,
+   "Company": 1,
+   "Spend classification text": 1,
+   "Spend area text": 1,
+   "Sub spend area text": 1,
+   "Document Type": 1,
+   "Item Category": 1,
+   "order_created_at": 1,
+   "order_value": 1,
+   "goods_receipt_count": 4,
+   "first_invoice_receipt_at": 2,
+   "invoice_receipt_count": 4,
+   "price_change_count": 4,
+   "quantity_change_count": 4,
+   "invoice_cleared_at": 4,
+   "payment_block_removed_at": 3,
+   "last_event_at": 4,
+   "event_count": 4
+  },
+  "unclear": {
+   "vendor_invoice_dated": "dated by the vendor, sometimes before the order",
+   "first_goods_receipt_at": "can come before or after the first invoice"
+  }
+ },
+ "air_freight": {
+  "outcome": "the freight takes longer than planned",
+  "stages": [
+   "planned",
+   "incoming leg",
+   "outgoing leg departs and arrives",
+   "delivered"
+  ],
+  "moments": [
+   {
+    "text": "when the route is planned",
+    "last_stage": 1
+   },
+   {
+    "text": "when the incoming leg is finished",
+    "last_stage": 2
+   },
+   {
+    "text": "when the outgoing leg has arrived",
+    "last_stage": 3
+   }
+  ],
+  "stage": {
+   "i1_rcs_p": 1,
+   "i1_rcs_e": 2,
+   "i1_dep_1_p": 1,
+   "i1_dep_1_e": 2,
+   "i1_rcf_1_p": 1,
+   "i1_rcf_1_e": 2,
+   "i1_dlv_p": 1,
+   "i1_dlv_e": 2,
+   "i1_hops": 1,
+   "o_rcs_p": 1,
+   "o_rcs_e": 3,
+   "o_dep_1_p": 1,
+   "o_dep_1_e": 3,
+   "o_rcf_1_p": 1,
+   "o_rcf_1_e": 3,
+   "o_dlv_p": 1,
+   "o_dlv_e": 4,
+   "o_hops": 1
+  },
+  "unclear": {
+   "legs": "not described in the source"
+  }
+ },
+ "world_bank": {
+  "outcome": "the project is rated satisfactory",
+  "stages": [
+   "approval",
+   "closing",
+   "evaluation"
+  ],
+  "moments": [
+   {
+    "text": "on the day the project is approved",
+    "last_stage": 1
+   },
+   {
+    "text": "on the day the project closes",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "agreement_type": 1,
+   "approval_fy": 1,
+   "bank_performance": 3,
+   "country": 1,
+   "evaluation_fy": 3,
+   "evaluation_type": 3,
+   "final_closing_fy": 2,
+   "lending_instrument_type": 1,
+   "me_quality": 3,
+   "outcome_rating": 3,
+   "quality_at_entry": 3,
+   "quality_of_supervision": 3,
+   "wb_region": 1
+  },
+  "unclear": {
+   "country_fcs_lending_group": "uses today's grouping, which may differ from the one at approval",
+   "country_fcs_status": "uses today's grouping, which may differ from the one at approval",
+   "country_lending_group": "uses today's grouping, which may differ from the one at approval",
+   "global_practice": "uses today's grouping, which may differ from the one at approval",
+   "practice_group": "uses today's grouping, which may differ from the one at approval"
+  }
+ },
+ "drug_recalls": {
+  "outcome": "the recall is in the most serious class",
+  "stages": [
+   "recall started",
+   "classified by FDA",
+   "recall ended"
+  ],
+  "moments": [
+   {
+    "text": "on the day the recall starts",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "state": 1,
+   "country": 1,
+   "reason_for_recall": 1,
+   "distribution_pattern": 1,
+   "voluntary_mandated": 1,
+   "initial_firm_notification": 1,
+   "recall_initiation_date": 1,
+   "center_classification_date": 2,
+   "report_date": 2,
+   "termination_date": 3,
+   "status": 3,
+   "classification": 2
+  },
+  "unclear": {
+   "product_quantity": "the two readings differ and the source does not settle it"
+  }
+ },
+ "device_clearances": {
+  "outcome": "the decision takes more than 90 days",
+  "stages": [
+   "received",
+   "decided"
+  ],
+  "moments": [
+   {
+    "text": "on the day the submission is received",
+    "last_stage": 1
+   }
+  ],
+  "stage": {
+   "state": 1,
+   "country_code": 1,
+   "device_name": 1,
+   "clearance_type": 1,
+   "statement_or_summary": 1,
+   "date_received": 1,
+   "decision_date": 2,
+   "decision_code": 2,
+   "decision_description": 2
+  },
+  "unclear": {
+   "product_code": "uses the device classification in force today",
+   "advisory_committee": "uses the device classification in force today",
+   "advisory_committee_description": "uses the device classification in force today",
+   "review_advisory_committee": "uses the device classification in force today",
+   "third_party_flag": "timing not documented",
+   "expedited_review_flag": "timing not documented"
+  }
+ },
+ "mine_accidents": {
+  "outcome": "at least one work day is lost",
+  "stages": [
+   "shift",
+   "accident",
+   "treatment and absence"
+  ],
+  "moments": [
+   {
+    "text": "when the shift starts",
+    "last_stage": 1
+   },
+   {
+    "text": "when the accident has just happened",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "ACCIDENT_DT": 2,
+   "ACCIDENT_TIME": 2,
+   "SHIFT_BEGIN_TIME": 1,
+   "SUBUNIT": 2,
+   "DEGREE_INJURY": 3,
+   "FIPS_STATE_CD": 1,
+   "UG_LOCATION": 2,
+   "UG_MINING_METHOD": 2,
+   "MINING_EQUIP": 2,
+   "CLASSIFICATION": 2,
+   "ACCIDENT_TYPE": 2,
+   "TOT_EXPER": 1,
+   "MINE_EXPER": 1,
+   "JOB_EXPER": 1,
+   "OCCUPATION": 1,
+   "ACTIVITY": 2,
+   "INJURY_SOURCE": 2,
+   "INJ_BODY_PART": 2,
+   "SCHEDULE_CHARGE": 3,
+   "DAYS_RESTRICT": 3,
+   "DAYS_LOST": 3,
+   "TRANS_TERM": 3,
+   "RETURN_TO_WORK_DT": 3,
+   "INVEST_BEGIN_DT": 3,
+   "COAL_METAL_IND": 1
+  },
+  "unclear": {
+   "CAL_YR": "the two readings differ and the source does not settle it",
+   "NO_INJURIES": "the two readings differ and the source does not settle it",
+   "NATURE_INJURY": "the two readings differ and the source does not settle it",
+   "IMMED_NOTIFY": "the two readings differ and the source does not settle it"
+  },
+  "settled_by_source": {
+   "SUBUNIT": "Description of the subunit code referring to the location within a mine where the accident/injury/illness occurred: (01) Underground; (02) Surface at underground; (03) Strip, quarry, open pit; (04) Auger; (05) Culm bank/refuse pile; (06) Dredge; (12) Other mining; (17) Independent shops or yards; (30) Mill operation/preparation plant; (99) Office workers at mine site.",
+   "UG_MINING_METHOD": "Description of the underground mining method code where the accident/injury/illness occurred: (01) Longwall; (02) Shortwall; (03) Conventional Stoping; (05) Continuous Miner; (06) Hand; (07) Caving; (08) Other; (?) No Value Found."
+  }
+ },
+ "storm_events": {
+  "outcome": "the storm damages property",
+  "stages": [
+   "event begins",
+   "event ends",
+   "damage survey"
+  ],
+  "moments": [
+   {
+    "text": "when the event begins",
+    "last_stage": 1
+   },
+   {
+    "text": "when the event ends",
+    "last_stage": 2
+   }
+  ],
+  "stage": {
+   "STATE": 1,
+   "MONTH_NAME": 1,
+   "CZ_TYPE": 1,
+   "WFO": 1,
+   "BEGIN_DATE_TIME": 1,
+   "CZ_TIMEZONE": 1,
+   "END_DATE_TIME": 2,
+   "INJURIES_DIRECT": 3,
+   "INJURIES_INDIRECT": 3,
+   "DEATHS_DIRECT": 3,
+   "DEATHS_INDIRECT": 3,
+   "DAMAGE_PROPERTY": 3,
+   "DAMAGE_CROPS": 3,
+   "MAGNITUDE": 2,
+   "MAGNITUDE_TYPE": 2,
+   "TOR_F_SCALE": 3
+  },
+  "unclear": {
+   "EVENT_TYPE": "chosen when the report is written, partly from the damage",
+   "SOURCE": "timing not documented",
+   "FLOOD_CAUSE": "timing not documented",
+   "CATEGORY": "timing not documented",
+   "TOR_LENGTH": "timing not documented",
+   "TOR_WIDTH": "timing not documented",
+   "TOR_OTHER_WFO": "timing not documented"
+  }
+ }
+}

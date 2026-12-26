@@ -1,0 +1,1896 @@
+{
+ "air_freight": {
+  "split": "test_a",
+  "rows": 3943,
+  "rows_available": 3943,
+  "columns": [
+   "legs",
+   "i1_rcs_p",
+   "i1_rcs_e",
+   "i1_dep_1_p",
+   "i1_dep_1_e",
+   "i1_rcf_1_p",
+   "i1_rcf_1_e",
+   "i1_dlv_p",
+   "i1_dlv_e",
+   "i1_hops",
+   "o_rcs_p",
+   "o_rcs_e",
+   "o_dep_1_p",
+   "o_dep_1_e",
+   "o_rcf_1_p",
+   "o_rcf_1_e",
+   "o_dlv_p",
+   "o_dlv_e",
+   "o_hops"
+  ],
+  "sha256": "fe8b20e7c969ebffae3b39f400c758a92a28e5f81c6b63e9361f2e7e8efd94f1",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/382/cargo+2000+freight+tracking+and+tracing.zip",
+    "bytes": 1145363,
+    "sha256": "6f21dcb4d3973a9a2daa651dba66e788764927da17c5bd452236f814d9f489e2"
+   }
+  ]
+ },
+ "animal_shelter": {
+  "split": "dev",
+  "rows": 20000,
+  "rows_available": 34277,
+  "columns": [
+   "intake_type",
+   "intake_condition",
+   "animal_type",
+   "sex_upon_intake",
+   "age_upon_intake",
+   "breed",
+   "color",
+   "intake_at",
+   "outcome_type",
+   "outcome_subtype",
+   "sex_upon_outcome",
+   "age_upon_outcome",
+   "outcome_at",
+   "days_in_shelter"
+  ],
+  "sha256": "da571ff4e4879738b1b63dbd6263a5409d6163c272e13189df6d46c29a2a067f",
+  "sources": [
+   {
+    "url": "https://data.austintexas.gov/resource/wter-evkm.csv?%24select=animal_id%2Cdatetime%2Cintake_type%2Cintake_condition%2Canimal_type%2Csex_upon_intake%2Cage_upon_intake%2Cbreed%2Ccolor&%24limit=50000&%24order=%3Aid&%24where=datetime+between+%272017-01-01%27+and+%272018-12-31%27",
+    "bytes": 4198777,
+    "sha256": "d638dc7711cd85b68db904b61bf14e66d6c684c413c39c81e3e1bf5458abe06a"
+   },
+   {
+    "url": "https://data.austintexas.gov/resource/9t4d-g238.csv?%24select=animal_id%2Cdatetime%2Coutcome_type%2Coutcome_subtype%2Csex_upon_outcome%2Cage_upon_outcome&%24limit=200000&%24order=%3Aid",
+    "bytes": 12998629,
+    "sha256": "4672d04fbd6358fefc809b1582277b56e90eda7cb1ae27811a24d4f87143fbe3"
+   }
+  ]
+ },
+ "austin_311": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 50000,
+  "columns": [
+   "sr_type_desc",
+   "sr_department_desc",
+   "sr_method_received_desc",
+   "sr_status_desc",
+   "sr_status_date",
+   "sr_created_date",
+   "sr_updated_date",
+   "sr_closed_date",
+   "sr_location_zip_code",
+   "sr_location_county",
+   "sr_location_council_district"
+  ],
+  "sha256": "91bf04f93ff785285c0a2a4ec45434dcbc7dc70ea6729b0538e2843681168c8a",
+  "sources": [
+   {
+    "url": "https://data.austintexas.gov/resource/xwdj-i9he.csv?%24select=sr_type_desc%2Csr_department_desc%2Csr_method_received_desc%2Csr_status_desc%2Csr_status_date%2Csr_created_date%2Csr_updated_date%2Csr_closed_date%2Csr_location_zip_code%2Csr_location_county%2Csr_location_council_district&%24limit=50000&%24order=%3Aid&%24where=sr_created_date+between+%272019-01-01%27+and+%272023-12-31%27+and+sr_status_desc+in+%28%27Closed%27%2C%27Resolved%27%29",
+    "bytes": 9768817,
+    "sha256": "a0a336fd333d3cfcab728f0dd73b02a8882478a71410a81fad9d75fe53277056"
+   }
+  ]
+ },
+ "austin_code": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 79875,
+  "columns": [
+   "priority",
+   "zip_code",
+   "opened_date",
+   "closed_date",
+   "date_updated",
+   "violationcasenumber",
+   "repeatoffenderrelated",
+   "shorttermrentalrelated"
+  ],
+  "sha256": "bdbc1b583e872f3de4a4aa8dd881e5b07b3dd29fd6f3f41cbe4c6cbbc53db448",
+  "sources": [
+   {
+    "url": "https://data.austintexas.gov/resource/6wtj-zbtb.csv?%24select=priority%2Cstatus%2Czip_code%2Copened_date%2Cclosed_date%2Cdepartment%2Ccase_type%2Cdate_updated%2Cviolationcasenumber%2Crepeatoffenderrelated%2Cshorttermrentalrelated&%24limit=90000&%24order=%3Aid&%24where=status%3D%27Closed%27",
+    "bytes": 11307663,
+    "sha256": "cc114b9643a8a9887bfaca6563f444c2932aec7d5cdda777073ecb840a88409b"
+   }
+  ]
+ },
+ "bank_marketing": {
+  "split": "test_b",
+  "rows": 20000,
+  "rows_available": 41188,
+  "columns": [
+   "age",
+   "job",
+   "marital",
+   "education",
+   "default",
+   "housing",
+   "loan",
+   "contact",
+   "month",
+   "day_of_week",
+   "duration",
+   "campaign",
+   "pdays",
+   "previous",
+   "poutcome",
+   "emp.var.rate",
+   "cons.price.idx",
+   "cons.conf.idx",
+   "euribor3m",
+   "nr.employed"
+  ],
+  "sha256": "2a6e006b476514b0a80f955cba83b70ace044bae57af4de23bac5e128111c8b3",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+    "bytes": 1023843,
+    "sha256": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4"
+   }
+  ]
+ },
+ "breast_cancer_recurrence": {
+  "split": "test_b",
+  "rows": 198,
+  "rows_available": 198,
+  "columns": [
+   "ID",
+   "Time",
+   "radius1",
+   "texture1",
+   "perimeter1",
+   "area1",
+   "smoothness1",
+   "compactness1",
+   "concavity1",
+   "concave_points1",
+   "symmetry1",
+   "fractal_dimension1",
+   "radius2",
+   "texture2",
+   "perimeter2",
+   "area2",
+   "smoothness2",
+   "compactness2",
+   "concavity2",
+   "concave_points2",
+   "symmetry2",
+   "fractal_dimension2",
+   "radius3",
+   "texture3",
+   "perimeter3",
+   "area3",
+   "smoothness3",
+   "compactness3",
+   "concavity3",
+   "concave_points3",
+   "symmetry3",
+   "fractal_dimension3",
+   "tumor_size",
+   "lymph_node_status"
+  ],
+  "sha256": "7f670ccbc6c2631c880c21b6a1f60cdc9d82ac23067ec52c035cc5aca58a1fa1",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/16/data.csv",
+    "bytes": 44831,
+    "sha256": "63be12c84657bccaddf4abfc4c9174fd0224a9c48995bb0ca67048275311dff0"
+   }
+  ]
+ },
+ "card_default": {
+  "split": "test_b",
+  "rows": 20000,
+  "rows_available": 30000,
+  "columns": [
+   "ID",
+   "X1",
+   "X2",
+   "X3",
+   "X4",
+   "X5",
+   "X6",
+   "X7",
+   "X8",
+   "X9",
+   "X10",
+   "X11",
+   "X12",
+   "X13",
+   "X14",
+   "X15",
+   "X16",
+   "X17",
+   "X18",
+   "X19",
+   "X20",
+   "X21",
+   "X22",
+   "X23"
+  ],
+  "sha256": "9c7fdcb9fa3bcde6647deada446d5931b59476e19e3b6bc7032c830f031f3d53",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/350/data.csv",
+    "bytes": 2897080,
+    "sha256": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0"
+   }
+  ]
+ },
+ "cincinnati_lots": {
+  "split": "train",
+  "rows": 14268,
+  "rows_available": 14268,
+  "columns": [
+   "sr_status",
+   "sr_recd_date",
+   "enf_status",
+   "enf_recd_date",
+   "enf_insp_area",
+   "clean_status",
+   "clean_recd_date",
+   "clean_assigned_date",
+   "clean_cleaned_date",
+   "clean_contrctr_costrecd_date",
+   "clean_owner_invoiced_date",
+   "clean_cleaning_costs",
+   "clean_total_payment",
+   "clean_balance",
+   "police_district",
+   "neighborhood"
+  ],
+  "sha256": "5598794fb39d4f9666079d9a6df9899d791371779d7b0cc915a533d7fc7241e8",
+  "sources": [
+   {
+    "url": "https://data.cincinnati-oh.gov/resource/pk9w-99n6.csv?%24select=sr_status%2Csr_sub_type_desc%2Csr_recd_date%2Cenf_status%2Cenf_recd_date%2Cenf_sub_type_desc%2Cenf_insp_area%2Cclean_sub_type_desc%2Cclean_status%2Cclean_recd_date%2Cclean_assigned_date%2Cclean_cleaned_date%2Cclean_contrctr_costrecd_date%2Cclean_owner_invoiced_date%2Cclean_cleaning_costs%2Cclean_total_payment%2Cclean_balance%2Ccrew_type_01_desc%2Cpolice_district%2Cneighborhood&%24limit=50000&%24order=%3Aid&%24where=clean_owner_invoiced_date+is+not+null",
+    "bytes": 3619404,
+    "sha256": "d40c3e4256add65c950d2263674efc705f7c7013385d71039a3935bfacc670f0"
+   }
+  ]
+ },
+ "cirrhosis": {
+  "split": "test_b",
+  "rows": 418,
+  "rows_available": 418,
+  "columns": [
+   "ID",
+   "N_Days",
+   "Drug",
+   "Age",
+   "Sex",
+   "Ascites",
+   "Hepatomegaly",
+   "Spiders",
+   "Edema",
+   "Bilirubin",
+   "Cholesterol",
+   "Albumin",
+   "Copper",
+   "Alk_Phos",
+   "SGOT",
+   "Tryglicerides",
+   "Platelets",
+   "Prothrombin",
+   "Stage"
+  ],
+  "sha256": "57c7ada991a37ad947b5c1bcb59b5a9610c680b52a2f82d38d4171e6b3d14cf9",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/878/data.csv",
+    "bytes": 32961,
+    "sha256": "539c167d30de2dc84d23376712b7f96b4ebb77d76f375574d02d2c51b76861cf"
+   }
+  ]
+ },
+ "clinical_trials": {
+  "split": "test_b",
+  "rows": 15784,
+  "rows_available": 15784,
+  "columns": [
+   "why_stopped",
+   "has_results",
+   "first_submitted",
+   "first_posted",
+   "start_date",
+   "primary_completion_date",
+   "completion_date",
+   "completion_date_type",
+   "enrollment_count",
+   "enrollment_type",
+   "phases",
+   "sponsor_class",
+   "allocation",
+   "primary_purpose",
+   "masking",
+   "intervention_types",
+   "sex",
+   "minimum_age",
+   "maximum_age",
+   "healthy_volunteers",
+   "has_data_monitoring_committee",
+   "last_update_posted",
+   "results_first_posted",
+   "status_verified"
+  ],
+  "sha256": "7726caae328f2c6631d4f909f6165953fc8517fc8abff132f7afffc24d7aa1e8",
+  "sources": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate",
+    "bytes": 912396,
+    "sha256": "0e7962919ab44dc32fb43a5441a5d2093418ba24471c568bba5b305cdf221a0e"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4YmzyQsPgw",
+    "bytes": 917017,
+    "sha256": "737c6da4cc5570dd3510d888c001a6903247c6c21526df71e7b4fbccea4ed31f"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4fnzyXsfkw",
+    "bytes": 917593,
+    "sha256": "ff56d50f862840f1708f870234f7511ab613dc0a9dc413cbeb3ccc0659e1c68f"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4dlTqVsPww",
+    "bytes": 916691,
+    "sha256": "28a19e301e86bae31488ec04f9d9cca4acc98daa85bb731941a7f2ad1c43942d"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnDqRsPo1IQ",
+    "bytes": 918769,
+    "sha256": "0608b6c35764c7ebfb107973dc078bfaf6cd557b272ec74bf19d43f1bf294cb8"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bnz-XvP81IQ",
+    "bytes": 918698,
+    "sha256": "26cf3d87075b3902ffedc3e2a2272400d53ac890b8c5e0c6238e85c4ec4fde22"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4bmTaTufk0IQ",
+    "bytes": 916319,
+    "sha256": "19be56f61cef9d86508d34c0cd6bfbb4456dec1fa25215fa5be882c4e6ef453a"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4blDuQvPg7IQ",
+    "bytes": 914998,
+    "sha256": "38c6bff252705606e5cc69cca35619640697ce45781cd9a39bcf53ce2f244971"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4YnT-bv_U_IQ",
+    "bytes": 917391,
+    "sha256": "a8574f1c1c18fdf507e72098a7af0f01b80caf15fbef129e74cfbfb0469a10a7"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4YnzeSvv8-IQ",
+    "bytes": 916385,
+    "sha256": "9ab0a28088a00fbef2ffe9c2cfbf027dea0f458542af71a51d629665794cc058"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4Ymj2bvvk7IQ",
+    "bytes": 917795,
+    "sha256": "2a261d0f151278bf9a97d6dedc85043e2001eb772b62ae054b6e0032d256a7d1"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4YlT6bufg_IQ",
+    "bytes": 914357,
+    "sha256": "d039fad068db60389da59a66182d996fd5a7676724b0118eca406dce82b4f874"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4ZnTiWvvo4IQ",
+    "bytes": 918799,
+    "sha256": "c2efccaba1580e81ff4329040539060dc36f0e98888cff68cd129986344a9489"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4ZmD2XsfQ8IQ",
+    "bytes": 916584,
+    "sha256": "6f8081c7c6211ff4a74d198e6e2bd400bd53b6bde22382148fda47c6ca7cf6ea"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4ZmzyTvfQ9IQ",
+    "bytes": 914496,
+    "sha256": "bc928aa0724a25e6c4531f3442ff8e1436aff7549ba4476737a0e7ebb2ce0052"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2015-01-01%2C2015-12-31%5D+AND+AREA%5BStudyType%5DINTERVENTIONAL&filter.overallStatus=COMPLETED%2CTERMINATED%2CWITHDRAWN%2CSUSPENDED&pageSize=1000&fields=OverallStatus%7CWhyStopped%7CHasResults%7CStudyFirstSubmitDate%7CStudyFirstPostDate%7CStartDate%7CStartDateType%7CPrimaryCompletionDate%7CPrimaryCompletionDateType%7CCompletionDate%7CCompletionDateType%7CEnrollmentCount%7CEnrollmentType%7CPhase%7CLeadSponsorClass%7CDesignAllocation%7CDesignPrimaryPurpose%7CDesignMasking%7CInterventionType%7CSex%7CMinimumAge%7CMaximumAge%7CHealthyVolunteers%7COversightHasDMC%7CLastUpdatePostDate%7CResultsFirstPostDate%7CStatusVerifiedDate&pageToken=ZVd75sGOmvk2wRk2CJf6_LLhwYqWP8cod7KrgP4ZlTaTvv48IQ",
+    "bytes": 717821,
+    "sha256": "94cbd5f832e4545461daa9198d25924ea9f91a33bf026f47cefa96efa4ede065"
+   }
+  ]
+ },
+ "device_clearances": {
+  "split": "test_a",
+  "rows": 20000,
+  "rows_available": 20000,
+  "columns": [
+   "state",
+   "country_code",
+   "device_name",
+   "product_code",
+   "advisory_committee",
+   "advisory_committee_description",
+   "review_advisory_committee",
+   "clearance_type",
+   "third_party_flag",
+   "expedited_review_flag",
+   "statement_or_summary",
+   "date_received",
+   "decision_date",
+   "decision_code",
+   "decision_description"
+  ],
+  "sha256": "ac9988840b2b18e04ec103b92ada0d0394a2abbe889b8e9acff3ff125b086ef3",
+  "sources": [
+   {
+    "url": "https://download.open.fda.gov/device/510k/device-510k-0001-of-0001.json.zip",
+    "sha256": "e4a0f10f33e1620541994d3665afd5852ba1fae772088d555ffa9c773b52241f"
+   }
+  ]
+ },
+ "diabetes_stays": {
+  "split": "test_a",
+  "rows": 20000,
+  "rows_available": 101766,
+  "columns": [
+   "age",
+   "admission_type_id",
+   "discharge_disposition_id",
+   "admission_source_id",
+   "time_in_hospital",
+   "payer_code",
+   "medical_specialty",
+   "num_lab_procedures",
+   "num_procedures",
+   "num_medications",
+   "number_outpatient",
+   "number_emergency",
+   "number_inpatient",
+   "diag_1",
+   "diag_2",
+   "diag_3",
+   "number_diagnoses",
+   "max_glu_serum",
+   "A1Cresult",
+   "metformin",
+   "glipizide",
+   "glyburide",
+   "insulin",
+   "change",
+   "diabetesMed",
+   "readmitted"
+  ],
+  "sha256": "b41123a5505e9d727f0806c4f4fea2d393e67a9189546d2d11c1eb8b497686a3",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/296/data.csv",
+    "bytes": 19545081,
+    "sha256": "f792c388d9b470aac4fbf21c39b176534d55a116e7626881c30bbe7ab0341422"
+   }
+  ]
+ },
+ "drug_recalls": {
+  "split": "test_a",
+  "rows": 18196,
+  "rows_available": 18196,
+  "columns": [
+   "state",
+   "country",
+   "product_quantity",
+   "reason_for_recall",
+   "distribution_pattern",
+   "voluntary_mandated",
+   "initial_firm_notification",
+   "recall_initiation_date",
+   "center_classification_date",
+   "report_date",
+   "termination_date",
+   "status",
+   "classification"
+  ],
+  "sha256": "1984a006d9d7fcefd844adff502fac41f3fb29df6b2c1e610e4529266965a03a",
+  "sources": [
+   {
+    "url": "https://download.open.fda.gov/drug/enforcement/drug-enforcement-0001-of-0001.json.zip",
+    "sha256": "afa0ced424e3c2ded6e8fb523c87059211f34f3b1b9048a95cb88dbfaae268eb"
+   }
+  ]
+ },
+ "flight_delays": {
+  "split": "test_b",
+  "rows": 20000,
+  "rows_available": 527197,
+  "columns": [
+   "Month",
+   "DayofMonth",
+   "DayOfWeek",
+   "Reporting_Airline",
+   "Origin",
+   "OriginState",
+   "Dest",
+   "DestState",
+   "CRSDepTime",
+   "DepTime",
+   "DepDelay",
+   "DepDel15",
+   "DepTimeBlk",
+   "TaxiOut",
+   "WheelsOff",
+   "WheelsOn",
+   "TaxiIn",
+   "CRSArrTime",
+   "ArrTime",
+   "ArrDelay",
+   "ArrDelayMinutes",
+   "ArrivalDelayGroups",
+   "ArrTimeBlk",
+   "CRSElapsedTime",
+   "ActualElapsedTime",
+   "AirTime",
+   "Distance",
+   "DistanceGroup",
+   "CarrierDelay",
+   "WeatherDelay",
+   "NASDelay",
+   "SecurityDelay",
+   "LateAircraftDelay"
+  ],
+  "sha256": "46b1729d9bb9666dec5c523bd7b7bf87858dd824f03f221b2a4760e104c8708b",
+  "sources": [
+   {
+    "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2023_1.zip",
+    "bytes": 27068766,
+    "sha256": "327924faa362d360747e9e4cf37f461c877441916321754f1789fadd61fd403a"
+   }
+  ]
+ },
+ "garment_teams": {
+  "split": "dev",
+  "rows": 1197,
+  "rows_available": 1197,
+  "columns": [
+   "date",
+   "quarter",
+   "department",
+   "day",
+   "team",
+   "targeted_productivity",
+   "smv",
+   "wip",
+   "over_time",
+   "incentive",
+   "idle_time",
+   "idle_men",
+   "no_of_style_change",
+   "no_of_workers",
+   "actual_productivity"
+  ],
+  "sha256": "ce72197123560bfa68e3c1109fca554ebf2dd27b3c1929dd05c37a33fddba3ef",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/597/data.csv",
+    "bytes": 96194,
+    "sha256": "2cd10add9f5a0f0ff79aec7a71e1a2f19c69a571b471c3b5a09189c6881321e1"
+   }
+  ]
+ },
+ "heart_attack": {
+  "split": "test_a",
+  "rows": 1700,
+  "rows_available": 1700,
+  "columns": [
+   "AGE",
+   "SEX",
+   "INF_ANAM",
+   "STENOK_AN",
+   "FK_STENOK",
+   "IBS_POST",
+   "GB",
+   "DLIT_AG",
+   "ZSN_A",
+   "endocr_01",
+   "endocr_02",
+   "zab_leg_01",
+   "zab_leg_02",
+   "S_AD_KBRIG",
+   "D_AD_KBRIG",
+   "S_AD_ORIT",
+   "D_AD_ORIT",
+   "O_L_POST",
+   "K_SH_POST",
+   "MP_TP_POST",
+   "GT_POST",
+   "FIB_G_POST",
+   "ant_im",
+   "inf_im",
+   "K_BLOOD",
+   "NA_BLOOD",
+   "ALT_BLOOD",
+   "AST_BLOOD",
+   "L_BLOOD",
+   "ROE",
+   "TIME_B_S",
+   "R_AB_1_n",
+   "R_AB_2_n",
+   "R_AB_3_n",
+   "NA_KB",
+   "NOT_NA_KB",
+   "LID_KB",
+   "NITR_S",
+   "NA_R_1_n",
+   "NA_R_2_n",
+   "NA_R_3_n",
+   "NOT_NA_1_n",
+   "NOT_NA_2_n",
+   "NOT_NA_3_n",
+   "FIBR_PREDS",
+   "OTEK_LANC",
+   "RAZRIV",
+   "ZSN",
+   "REC_IM",
+   "P_IM_STEN",
+   "LET_IS"
+  ],
+  "sha256": "af5ae8db4f10d0426eff4d9a0e09508446a945ad2b8adb79522f0b8e8610246c",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/579/data.csv",
+    "bytes": 485483,
+    "sha256": "335805edbe66e47f0dc322c0d9c010da64384830ad68d80030b705f964ce95ac"
+   }
+  ]
+ },
+ "heart_disease": {
+  "split": "test_a",
+  "rows": 303,
+  "rows_available": 303,
+  "columns": [
+   "age",
+   "sex",
+   "cp",
+   "trestbps",
+   "chol",
+   "fbs",
+   "restecg",
+   "thalach",
+   "exang",
+   "oldpeak",
+   "slope",
+   "ca",
+   "thal",
+   "num"
+  ],
+  "sha256": "a20780dc81f00c3176b01b72ceb14c73eab7ddf42c04b6bbadfc42ef10e42ecb",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/45/data.csv",
+    "bytes": 11334,
+    "sha256": "868cd646a53ffbc55611192bae7496911a163937c185710f6b8aa11549b88df1"
+   }
+  ]
+ },
+ "hotel_bookings": {
+  "split": "test_b",
+  "rows": 20000,
+  "rows_available": 119390,
+  "columns": [
+   "hotel",
+   "lead_time",
+   "arrival_date_year",
+   "arrival_date_month",
+   "arrival_date_week_number",
+   "arrival_date_day_of_month",
+   "stays_in_weekend_nights",
+   "stays_in_week_nights",
+   "adults",
+   "children",
+   "babies",
+   "meal",
+   "country",
+   "market_segment",
+   "distribution_channel",
+   "is_repeated_guest",
+   "previous_cancellations",
+   "previous_bookings_not_canceled",
+   "reserved_room_type",
+   "assigned_room_type",
+   "booking_changes",
+   "deposit_type",
+   "agent",
+   "company",
+   "days_in_waiting_list",
+   "customer_type",
+   "adr",
+   "required_car_parking_spaces",
+   "total_of_special_requests",
+   "reservation_status",
+   "reservation_status_date"
+  ],
+  "sha256": "e4c132074b03fdb9828ce6f4cb5816e130737d0cf6cb2db7b1df515b8b0f0728",
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2020/2020-02-11/hotels.csv",
+    "bytes": 16855599,
+    "sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06"
+   }
+  ]
+ },
+ "insurance_complaints": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 91694,
+  "columns": [
+   "opened",
+   "closed",
+   "coverage",
+   "subcoverage",
+   "reason",
+   "subreason",
+   "disposition",
+   "conclusion",
+   "recovery"
+  ],
+  "sha256": "16970bc7581a2e3b27d051107feb573de0fd702e0d8dc80ce1b80918369b838f",
+  "sources": [
+   {
+    "url": "https://data.ct.gov/resource/t64r-mt64.csv?%24select=opened%2Cclosed%2Ccoverage%2Csubcoverage%2Creason%2Csubreason%2Cdisposition%2Cconclusion%2Crecovery%2Cstatus&%24limit=100000&%24order=%3Aid&%24where=status%3D%27Closed%27",
+    "bytes": 14873078,
+    "sha256": "e914b891695c0d5d991b3789a7e7f013ed46f2cc294268429a9a8f9ae547a344"
+   }
+  ]
+ },
+ "iranian_churn": {
+  "split": "test_b",
+  "rows": 3150,
+  "rows_available": 3150,
+  "columns": [
+   "Call  Failure",
+   "Complains",
+   "Subscription  Length",
+   "Charge  Amount",
+   "Seconds of Use",
+   "Frequency of use",
+   "Frequency of SMS",
+   "Distinct Called Numbers",
+   "Age Group",
+   "Tariff Plan",
+   "Status",
+   "Age",
+   "Customer Value"
+  ],
+  "sha256": "1b7dc7d4bd8a836c702f686cd6663720ddb0cbdcf26c914a584e80be8c4c5b86",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/563/data.csv",
+    "bytes": 131728,
+    "sha256": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1"
+   }
+  ]
+ },
+ "it_incidents": {
+  "split": "test_a",
+  "rows": 20000,
+  "rows_available": 23362,
+  "columns": [
+   "opened_at",
+   "contact_type",
+   "location",
+   "category",
+   "subcategory",
+   "u_symptom",
+   "impact",
+   "urgency",
+   "priority",
+   "assignment_group",
+   "final_reassignment_count",
+   "final_reopen_count",
+   "final_sys_mod_count",
+   "knowledge",
+   "u_priority_confirmation",
+   "notify",
+   "problem_id",
+   "rfc",
+   "vendor",
+   "caused_by",
+   "made_sla",
+   "closed_code",
+   "resolved_at",
+   "closed_at"
+  ],
+  "sha256": "ff0d24f476abd525a21d8561585facb77598f27ec0e1f451d4ef89413e9e97fe",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/498/incident+management+process+enriched+event+log.zip",
+    "bytes": 2400214,
+    "sha256": "6294e29a311647306bfdfc85783f7df66517c197b9cd49aa5ee36ba9c525d1d6"
+   }
+  ]
+ },
+ "kepler_candidates": {
+  "split": "test_b",
+  "rows": 7587,
+  "rows_available": 7587,
+  "columns": [
+   "kepler_name",
+   "koi_vet_stat",
+   "koi_vet_date",
+   "koi_pdisposition",
+   "koi_score",
+   "koi_fpflag_nt",
+   "koi_fpflag_ss",
+   "koi_fpflag_co",
+   "koi_fpflag_ec",
+   "koi_disp_prov",
+   "koi_comment",
+   "koi_period",
+   "koi_time0bk",
+   "koi_impact",
+   "koi_duration",
+   "koi_depth",
+   "koi_prad",
+   "koi_teq",
+   "koi_insol",
+   "koi_model_snr",
+   "koi_tce_plnt_num",
+   "koi_tce_delivname",
+   "koi_count",
+   "koi_num_transits",
+   "koi_steff",
+   "koi_slogg",
+   "koi_srad",
+   "koi_kepmag",
+   "koi_gmag",
+   "koi_rmag",
+   "koi_imag",
+   "koi_zmag"
+  ],
+  "sha256": "6f2291c8c04949a04477206ee941c5c9a8239ae89f6cf092ecc8102ab084ac39",
+  "sources": [
+   {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+koi_disposition%2Ckepler_name%2Ckoi_vet_stat%2Ckoi_vet_date%2Ckoi_pdisposition%2Ckoi_score%2Ckoi_fpflag_nt%2Ckoi_fpflag_ss%2Ckoi_fpflag_co%2Ckoi_fpflag_ec%2Ckoi_disp_prov%2Ckoi_comment%2Ckoi_period%2Ckoi_time0bk%2Ckoi_impact%2Ckoi_duration%2Ckoi_depth%2Ckoi_prad%2Ckoi_teq%2Ckoi_insol%2Ckoi_model_snr%2Ckoi_tce_plnt_num%2Ckoi_tce_delivname%2Ckoi_count%2Ckoi_num_transits%2Ckoi_steff%2Ckoi_slogg%2Ckoi_srad%2Ckoi_kepmag%2Ckoi_gmag%2Ckoi_rmag%2Ckoi_imag%2Ckoi_zmag+from+cumulative&format=csv",
+    "bytes": 2571267,
+    "sha256": "3b132274e48170abec34f03a422810c17db746ede16256df067fdcaf31ad6520"
+   }
+  ]
+ },
+ "machine_failure": {
+  "split": "test_b",
+  "rows": 10000,
+  "rows_available": 10000,
+  "columns": [
+   "UID",
+   "Product ID",
+   "Type",
+   "Air temperature",
+   "Process temperature",
+   "Rotational speed",
+   "Torque",
+   "Tool wear",
+   "TWF",
+   "HDF",
+   "PWF",
+   "OSF",
+   "RNF"
+  ],
+  "sha256": "6e053eab5d4f1c483761b05a7c939fd0bca908a03559ce673152cdd39a1b19cc",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/601/data.csv",
+    "bytes": 518125,
+    "sha256": "ffc3c28f35b1a1636eacd2bf46aca0ff5e795b4a8eb934309c5819079e9b5a18"
+   }
+  ]
+ },
+ "mine_accidents": {
+  "split": "test_a",
+  "rows": 20000,
+  "rows_available": 20000,
+  "columns": [
+   "CAL_YR",
+   "ACCIDENT_DT",
+   "ACCIDENT_TIME",
+   "SHIFT_BEGIN_TIME",
+   "SUBUNIT",
+   "DEGREE_INJURY",
+   "FIPS_STATE_CD",
+   "UG_LOCATION",
+   "UG_MINING_METHOD",
+   "MINING_EQUIP",
+   "CLASSIFICATION",
+   "ACCIDENT_TYPE",
+   "NO_INJURIES",
+   "TOT_EXPER",
+   "MINE_EXPER",
+   "JOB_EXPER",
+   "OCCUPATION",
+   "ACTIVITY",
+   "INJURY_SOURCE",
+   "NATURE_INJURY",
+   "INJ_BODY_PART",
+   "SCHEDULE_CHARGE",
+   "DAYS_RESTRICT",
+   "DAYS_LOST",
+   "TRANS_TERM",
+   "RETURN_TO_WORK_DT",
+   "IMMED_NOTIFY",
+   "INVEST_BEGIN_DT",
+   "COAL_METAL_IND"
+  ],
+  "sha256": "d7829f69b460e24422b7265cb99115ea8f68eddb37e2f94ff5b49905ef628312",
+  "sources": [
+   {
+    "url": "https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip",
+    "bytes": 52512876,
+    "sha256": "b02e35664715164f435b931b1ac7caf3f957e8b2642a54c39d5178966878cfe7"
+   }
+  ]
+ },
+ "montgomery_housing": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 80000,
+  "columns": [
+   "date_filed",
+   "date_assigned",
+   "date_closed",
+   "disposition",
+   "city",
+   "zip_code",
+   "service_request_created_date",
+   "service_request_closed_time",
+   "service_request_status",
+   "inspection_date",
+   "corrected",
+   "location_description",
+   "action",
+   "code_reference",
+   "condition",
+   "item"
+  ],
+  "sha256": "b9ece6a47af221d0ef0959797570c551dc456f87ac52aee28c3159ad48d29076",
+  "sources": [
+   {
+    "url": "https://data.montgomerycountymd.gov/resource/k9nj-z35d.csv?%24select=date_filed%2Cdate_assigned%2Cdate_closed%2Cdisposition%2Ccity%2Czip_code%2Cservice_request_created_date%2Cservice_request_closed_time%2Cservice_request_status%2Cinspection_date%2Ccorrected%2Clocation_description%2Caction%2Ccode_reference%2Ccondition%2Citem&%24limit=80000&%24order=%3Aid&%24where=inspection_date+is+not+null+and+date_filed+between+%272016-01-01%27+and+%272024-12-31%27",
+    "bytes": 25060447,
+    "sha256": "15078c431c0eda7eb676569ad35069f6585e6a0c9f262915580a79944c85b7d7"
+   }
+  ]
+ },
+ "nola_calls": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 60000,
+  "columns": [
+   "type_",
+   "typetext",
+   "priority",
+   "initialtype",
+   "initialtypetext",
+   "initialpriority",
+   "timecreate",
+   "timedispatch",
+   "timearrive",
+   "timeclosed",
+   "disposition",
+   "dispositiontext",
+   "selfinitiated",
+   "beat",
+   "zip",
+   "policedistrict"
+  ],
+  "sha256": "ac7d2cef607a4cd3a008721a3eb185f1b1334339a5769c2da8a4e8ed4cc2f493",
+  "sources": [
+   {
+    "url": "https://data.nola.gov/resource/qf6q-pp4b.csv?%24select=type_%2Ctypetext%2Cpriority%2Cinitialtype%2Cinitialtypetext%2Cinitialpriority%2Ctimecreate%2Ctimedispatch%2Ctimearrive%2Ctimeclosed%2Cdisposition%2Cdispositiontext%2Cselfinitiated%2Cbeat%2Czip%2Cpolicedistrict&%24limit=60000&%24order=%3Aid&%24where=dispositiontext+not+in+%28%27VOID%27%2C%27DUPLICATE%27%2C%27Test+incident%27%2C%27None%27%29",
+    "bytes": 12709576,
+    "sha256": "17677c073fa6d951bc3d30650fabbf1a77adcd354e0d845267006257a62d2829"
+   }
+  ]
+ },
+ "norfolk_permits": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 41747,
+  "columns": [
+   "permit_application_date",
+   "permit_issue_date",
+   "permit_type",
+   "permit_status",
+   "permit_use_class",
+   "permit_work_type",
+   "permit_structure",
+   "permit_building_square_footage",
+   "permit_total_fee",
+   "permit_total_payments",
+   "permit_total_balance",
+   "permit_project_cost",
+   "permit_occupancy_required",
+   "permit_application_connection",
+   "permit_parcel_flood_zone",
+   "inspection_type",
+   "inspection_status",
+   "permit_finaled_date",
+   "ward"
+  ],
+  "sha256": "baad3d2e5ee607c2077bdfe715449fc9b643a6381a97b8821a4a7f1949632ea5",
+  "sources": [
+   {
+    "url": "https://data.norfolk.gov/resource/bnrb-u445.csv?%24select=ftpuser%2Cpermit_application_date%2Cpermit_issue_date%2Cpermit_type%2Cpermit_status%2Cpermit_use_class%2Cpermit_work_type%2Cpermit_structure%2Cpermit_building_square_footage%2Cpermit_total_fee%2Cpermit_total_payments%2Cpermit_total_balance%2Cpermit_project_cost%2Cpermit_occupancy_required%2Cpermit_application_connection%2Cpermit_parcel_flood_zone%2Cinspection_type%2Cinspection_status%2Cinspection_scheduled_date%2Cinspection_completed_date%2Cpermit_finaled_date%2Cward&%24limit=150000&%24order=ftpuser&%24where=permit_application_date+between+%272015-01-01%27+and+%272021-12-31%27",
+    "bytes": 38005084,
+    "sha256": "e15d3b6812c34650f0437b9ca8301d03eacb106fbf4da625851dee174775eea1"
+   }
+  ]
+ },
+ "online_shoppers": {
+  "split": "dev",
+  "rows": 12330,
+  "rows_available": 12330,
+  "columns": [
+   "Administrative",
+   "Administrative_Duration",
+   "Informational",
+   "Informational_Duration",
+   "ProductRelated",
+   "ProductRelated_Duration",
+   "BounceRates",
+   "ExitRates",
+   "PageValues",
+   "SpecialDay",
+   "Month",
+   "OperatingSystems",
+   "Browser",
+   "Region",
+   "TrafficType",
+   "VisitorType",
+   "Weekend",
+   "Revenue"
+  ],
+  "sha256": "ff32fcded687bc1e9dc7f64244b24a030ec667f6f1b08db689ff5769890eb838",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/468/data.csv",
+    "bytes": 1072063,
+    "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9"
+   }
+  ]
+ },
+ "open_university": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 32593,
+  "columns": [
+   "code_module",
+   "code_presentation",
+   "gender",
+   "region",
+   "highest_education",
+   "imd_band",
+   "age_band",
+   "num_of_prev_attempts",
+   "studied_credits",
+   "disability",
+   "final_result",
+   "date_registration",
+   "date_unregistration",
+   "first_assessment_day",
+   "first_assessment_score",
+   "assessments_submitted",
+   "mean_assessment_score",
+   "clicks_before_start",
+   "clicks_first_30_days",
+   "clicks_whole_course"
+  ],
+  "sha256": "34a46f785b9b7af3f56052c6476176f99613779d35e181b8e7f7c1a401d187ff",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip",
+    "bytes": 46748244,
+    "sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4"
+   }
+  ]
+ },
+ "polish_bankruptcy": {
+  "split": "test_b",
+  "rows": 7027,
+  "rows_available": 7027,
+  "columns": [
+   "Attr1",
+   "Attr2",
+   "Attr3",
+   "Attr4",
+   "Attr5",
+   "Attr6",
+   "Attr7",
+   "Attr8",
+   "Attr9",
+   "Attr10",
+   "Attr11",
+   "Attr12",
+   "Attr13",
+   "Attr14",
+   "Attr15",
+   "Attr16",
+   "Attr17",
+   "Attr18",
+   "Attr19",
+   "Attr20",
+   "Attr21",
+   "Attr22",
+   "Attr23",
+   "Attr24",
+   "Attr25",
+   "Attr26",
+   "Attr27",
+   "Attr28",
+   "Attr29",
+   "Attr30",
+   "Attr31",
+   "Attr32",
+   "Attr33",
+   "Attr34",
+   "Attr35",
+   "Attr36",
+   "Attr37",
+   "Attr38",
+   "Attr39",
+   "Attr40",
+   "Attr41",
+   "Attr42",
+   "Attr43",
+   "Attr44",
+   "Attr45",
+   "Attr46",
+   "Attr47",
+   "Attr48",
+   "Attr49",
+   "Attr50",
+   "Attr51",
+   "Attr52",
+   "Attr53",
+   "Attr54",
+   "Attr55",
+   "Attr56",
+   "Attr57",
+   "Attr58",
+   "Attr59",
+   "Attr60",
+   "Attr61",
+   "Attr62",
+   "Attr63",
+   "Attr64"
+  ],
+  "sha256": "bca7a93cd1744b5ba882bc4712f68ec48ab9c2885ba94fcb807796c3edc8fb0b",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/365/polish+companies+bankruptcy+data.zip",
+    "bytes": 8834471,
+    "sha256": "17377929aa0b204bbf957e56462cf827c19fe4e2ce89f27dfbc77f9ea2bb16c9"
+   }
+  ]
+ },
+ "purchase_orders": {
+  "split": "test_a",
+  "rows": 20000,
+  "rows_available": 20000,
+  "columns": [
+   "Item Type",
+   "GR-Based Inv. Verif.",
+   "Goods Receipt",
+   "Company",
+   "Spend classification text",
+   "Spend area text",
+   "Sub spend area text",
+   "Document Type",
+   "Item Category",
+   "order_created_at",
+   "order_value",
+   "vendor_invoice_dated",
+   "first_goods_receipt_at",
+   "goods_receipt_count",
+   "first_invoice_receipt_at",
+   "invoice_receipt_count",
+   "price_change_count",
+   "quantity_change_count",
+   "invoice_cleared_at",
+   "payment_block_removed_at",
+   "last_event_at",
+   "event_count"
+  ],
+  "sha256": "bb868cc1b7356de89e572c7fc1f9c8a14522a8a31d68171de532056fffbcbc08",
+  "sources": [
+   {
+    "url": "https://data.4tu.nl/file/35ed7122-966a-484e-a0e1-749b64e3366d/864493d1-3a58-47f6-ad6f-27f95f995828",
+    "bytes": 728558522,
+    "sha256": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7"
+   }
+  ]
+ },
+ "rail_crossings": {
+  "split": "dev",
+  "rows": 20000,
+  "rows_available": 27877,
+  "columns": [
+   "date",
+   "time",
+   "statename",
+   "publicprivate",
+   "highwayuser",
+   "estimatedvehiclespeed",
+   "vehicledirection",
+   "highwayuserposition",
+   "equipmentinvolved",
+   "equipmentstruck",
+   "hazmatinvolvement",
+   "hazmatreleasedby",
+   "temperature",
+   "visibility",
+   "weathercondition",
+   "equipmenttype",
+   "tracktype",
+   "trackclass",
+   "numberoflocomotiveunits",
+   "numberofcars",
+   "trainspeed",
+   "crossingwarningexpanded1",
+   "crossingwarning",
+   "roadwaycondition",
+   "crossingilluminated",
+   "userage",
+   "highwayuseraction",
+   "viewobstruction",
+   "drivercondition",
+   "driverinvehicle",
+   "crossinguserskilled",
+   "crossingusersinjured",
+   "vehicledamagecost",
+   "numbervehicleoccupants",
+   "employeesinjured",
+   "numberpeopleontrain",
+   "form54filed",
+   "passengersinjured",
+   "videotaken",
+   "videoused",
+   "totalkilledform57",
+   "totalinjuredform57"
+  ],
+  "sha256": "3fe41b080a301a0542c300bbfacb5797b735f649d90e7daba411cd01e0ea3203",
+  "sources": [
+   {
+    "url": "https://data.transportation.gov/resource/7wn6-i5b9.csv?%24select=date%2Ctime%2Cstatename%2Cpublicprivate%2Chighwayuser%2Cestimatedvehiclespeed%2Cvehicledirection%2Chighwayuserposition%2Cequipmentinvolved%2Cequipmentstruck%2Chazmatinvolvement%2Chazmatreleasedby%2Ctemperature%2Cvisibility%2Cweathercondition%2Cequipmenttype%2Ctracktype%2Ctrackclass%2Cnumberoflocomotiveunits%2Cnumberofcars%2Ctrainspeed%2Ccrossingwarningexpanded1%2Ccrossingwarning%2Croadwaycondition%2Ccrossingilluminated%2Cuserage%2Chighwayuseraction%2Cviewobstruction%2Cdrivercondition%2Cdriverinvehicle%2Ccrossinguserskilled%2Ccrossingusersinjured%2Cvehicledamagecost%2Cnumbervehicleoccupants%2Cemployeesinjured%2Cnumberpeopleontrain%2Cform54filed%2Cpassengersinjured%2Cvideotaken%2Cvideoused%2Ctotalkilledform57%2Ctotalinjuredform57&%24limit=50000&%24order=%3Aid&%24where=date+between+%272012-01-01%27+and+%272024-12-31%27",
+    "bytes": 11305330,
+    "sha256": "07d43e927efa03c87c28a33b59bedd752e976f01903e5ba8e5ab7349002a61f0"
+   }
+  ]
+ },
+ "sba_loans": {
+  "split": "test_b",
+  "rows": 20000,
+  "rows_available": 20000,
+  "columns": [
+   "Program",
+   "BorrState",
+   "GrossApproval",
+   "SBAGuaranteedApproval",
+   "ApprovalDate",
+   "ApprovalFY",
+   "FirstDisbursementDate",
+   "ProcessingMethod",
+   "InitialInterestRate",
+   "FixedorVariableInterestInd",
+   "TermInMonths",
+   "NaicsCode",
+   "NaicsDescription",
+   "FranchiseCode",
+   "ProjectState",
+   "SBADistrictOffice",
+   "CongressionalDistrict",
+   "BusinessType",
+   "BusinessAge",
+   "PaidInFullDate",
+   "ChargeOffDate",
+   "GrossChargeOffAmount",
+   "RevolverStatus",
+   "JobsSupported",
+   "CollateralInd",
+   "SoldSecMrktInd",
+   "AsOfDate"
+  ],
+  "sha256": "79a05c4d23d01a9860dfc817f79807addc4b5a2492e741fae6505ae69de14596",
+  "sources": [
+   {
+    "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+    "bytes": 255300948,
+    "sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2"
+   }
+  ]
+ },
+ "school_funding": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 60000,
+  "columns": [
+   "funding_year",
+   "state",
+   "form_471_frn_status_name",
+   "form_471_service_type_name",
+   "contract_type_name",
+   "bid_count",
+   "is_based_on_state_master_contract",
+   "is_multiple_award",
+   "was_fcc_form_470_posted",
+   "award_date",
+   "has_voluntary_extension",
+   "remaining_extension_count",
+   "pricing_confidentiality",
+   "contract_expiration_date",
+   "total_monthly_recurring_cost",
+   "total_one_time_costs",
+   "total_pre_discount_costs",
+   "dis_pct",
+   "funding_commitment_request",
+   "organization_entity_type_name",
+   "service_start_date",
+   "actual_start_date",
+   "f486_case_status",
+   "invoicing_ready",
+   "last_date_to_invoice",
+   "wave_sequence_number",
+   "fcdl_letter_date",
+   "appeal_wave_number",
+   "revised_fcdl_date",
+   "invoicing_mode",
+   "total_authorized_disbursement"
+  ],
+  "sha256": "8aaa0ceb6d132dda60ffd37f7c397a0859f66ecb925a63074cd08222f56df72e",
+  "sources": [
+   {
+    "url": "https://datahub.usac.org/resource/qdmp-ygft.csv?%24select=funding_year%2Cstate%2Cis_certified_in_window%2Cform_471_frn_status_name%2Cform_471_service_type_name%2Ccontract_type_name%2Cbid_count%2Cis_based_on_state_master_contract%2Cis_multiple_award%2Cwas_fcc_form_470_posted%2Caward_date%2Chas_voluntary_extension%2Cremaining_extension_count%2Cpricing_confidentiality%2Ccontract_expiration_date%2Ctotal_monthly_recurring_cost%2Ctotal_one_time_costs%2Ctotal_pre_discount_costs%2Cdis_pct%2Cfunding_commitment_request%2Corganization_entity_type_name%2Cservice_start_date%2Cactual_start_date%2Cf486_case_status%2Cinvoicing_ready%2Clast_date_to_invoice%2Cwave_sequence_number%2Cfcdl_letter_date%2Cuser_generated_fcdl_date%2Cappeal_wave_number%2Crevised_fcdl_date%2Cinvoicing_mode%2Ctotal_authorized_disbursement&%24limit=60000&%24order=%3Aid&%24where=form_version%3D%27Current%27+and+form_471_frn_status_name+in+%28%27Funded%27%2C%27Denied%27%2C%27Cancelled%27%29+and+funding_year+between+%272019%27+and+%272024%27",
+    "bytes": 21469289,
+    "sha256": "562d66bd62789f2c5e4df1e1597946ed89c51938e4db0ebd4ecb735dd17eb8c4"
+   }
+  ]
+ },
+ "seattle_events": {
+  "split": "train",
+  "rows": 1973,
+  "rows_available": 1973,
+  "columns": [
+   "application_date",
+   "permit_status",
+   "permit_type",
+   "event_category",
+   "event_sub_category",
+   "event_start_date",
+   "event_end_date",
+   "event_location_neighborhood",
+   "council_district",
+   "precinct",
+   "attendance"
+  ],
+  "sha256": "098460c50dc97618ee9293e65872c6079c4b3c9695b46f96a023906d9574d8e8",
+  "sources": [
+   {
+    "url": "https://cos-data.seattle.gov/resource/dm95-f8w5.csv?%24select=application_date%2Cpermit_status%2Cpermit_type%2Cevent_category%2Cevent_sub_category%2Cevent_start_date%2Cevent_end_date%2Cevent_location_neighborhood%2Ccouncil_district%2Cprecinct%2Cattendance&%24limit=50000&%24order=%3Aid",
+    "bytes": 326940,
+    "sha256": "e1d944862c50bc88711299e49d8c0f6288b8fe657689a7afa3bc9d4fb1f3f43e"
+   }
+  ]
+ },
+ "seattle_police_complaints": {
+  "split": "train",
+  "rows": 17190,
+  "rows_available": 17190,
+  "columns": [
+   "occurred_date",
+   "received_date",
+   "incident_precinct",
+   "source",
+   "incident_type",
+   "allegation",
+   "disposition",
+   "discipline",
+   "complainant_age_complaint",
+   "case_status",
+   "finding",
+   "investigation_begin_date",
+   "investigation_end_date"
+  ],
+  "sha256": "69963a219b4bd9942bc3abb7353460be16a94b0942d5125db0dbce18cd244322",
+  "sources": [
+   {
+    "url": "https://cos-data.seattle.gov/resource/hyay-5x7b.csv?%24select=occurred_date%2Creceived_date%2Cincident_precinct%2Csource%2Cincident_type%2Callegation%2Cdisposition%2Cdiscipline%2Ccomplainant_age_complaint%2Ccase_status%2Cfinding%2Cinvestigation_begin_date%2Cinvestigation_end_date&%24limit=50000&%24order=%3Aid&%24where=finding+like+%27Sustained%25%27+or+finding+like+%27Not+Sustained%25%27",
+    "bytes": 4343772,
+    "sha256": "2b354ca647738a1c2c9c48f9d87220caed595fc1b6ed36275be99a55e74dda31"
+   }
+  ]
+ },
+ "sf_inspections": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 80000,
+  "columns": [
+   "inspection_type_description",
+   "battalion",
+   "station",
+   "billable_inspection",
+   "inspection_start_date",
+   "inspection_end_date",
+   "inspection_status",
+   "return_date",
+   "corrective_action_date",
+   "referral_agency",
+   "invoice_date",
+   "second_notice_date",
+   "final_notice_date",
+   "invoice_amount",
+   "fee",
+   "penalty_amount",
+   "posting_fee",
+   "interest_amount",
+   "paid_amount",
+   "paid_date",
+   "supervisor_district"
+  ],
+  "sha256": "ba743c0fa971d2053a4d89ce8b24a90a6e78ec455dd74be24c820528e3aaeb41",
+  "sources": [
+   {
+    "url": "https://data.sf.gov/resource/wb4c-6hwj.csv?%24select=inspection_type_description%2Cbattalion%2Cstation%2Cbillable_inspection%2Cinspection_start_date%2Cinspection_end_date%2Cinspection_status%2Creturn_date%2Ccorrective_action_date%2Creferral_agency%2Cinvoice_date%2Csecond_notice_date%2Cfinal_notice_date%2Clien_date%2Csent_to_bureau_of_delinquent_revenue%2Cinvoice_amount%2Cfee%2Cpenalty_amount%2Cposting_fee%2Cinterest_amount%2Cpaid_amount%2Cpaid_date%2Csupervisor_district&%24limit=80000&%24order=%3Aid&%24where=invoice_date+is+not+null",
+    "bytes": 16521943,
+    "sha256": "36b3222738eea2bb94fcbe2c65b4d47906ddc4ec788e11f950d8b256193beb59"
+   }
+  ]
+ },
+ "sf_medical_calls": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 50000,
+  "columns": [
+   "received_dttm",
+   "entry_dttm",
+   "dispatch_dttm",
+   "response_dttm",
+   "on_scene_dttm",
+   "transport_dttm",
+   "hospital_dttm",
+   "available_dttm",
+   "call_final_disposition",
+   "battalion",
+   "station_area",
+   "original_priority",
+   "priority",
+   "final_priority",
+   "als_unit",
+   "call_type_group",
+   "unit_type",
+   "supervisor_district"
+  ],
+  "sha256": "a15dac35550d56111bb9db13df57ee16b602e5ff111ba7281b9fc9b34ea32a5d",
+  "sources": [
+   {
+    "url": "https://data.sf.gov/resource/nuek-vuh3.csv?%24select=received_dttm%2Centry_dttm%2Cdispatch_dttm%2Cresponse_dttm%2Con_scene_dttm%2Ctransport_dttm%2Chospital_dttm%2Cavailable_dttm%2Ccall_final_disposition%2Cbattalion%2Cstation_area%2Coriginal_priority%2Cpriority%2Cfinal_priority%2Cals_unit%2Ccall_type_group%2Cnumber_of_alarms%2Cunit_type%2Csupervisor_district&%24limit=50000&%24order=%3Aid&%24where=call_type%3D%27Medical+Incident%27+and+unit_sequence_in_call_dispatch%3D1+and+call_date+between+%272023-01-01%27+and+%272023-06-30%27",
+    "bytes": 13407144,
+    "sha256": "763bd4b3a16eab02f59632c6cd9aa69dcad6b301f26d48eb8af3d5ecf08a1ade"
+   }
+  ]
+ },
+ "sf_permits": {
+  "split": "train",
+  "rows": 20000,
+  "rows_available": 50000,
+  "columns": [
+   "permit_type_definition",
+   "primary_priority",
+   "status",
+   "status_date",
+   "filed_date",
+   "approved_date",
+   "issued_date",
+   "first_construction_document_date",
+   "completed_date",
+   "last_permit_activity_date",
+   "number_of_existing_stories",
+   "number_of_proposed_stories",
+   "voluntary_soft_story_retrofit",
+   "fire_only_permit",
+   "estimated_cost",
+   "revised_cost",
+   "existing_use",
+   "existing_units",
+   "proposed_use",
+   "proposed_units",
+   "plansets",
+   "existing_construction_type",
+   "proposed_construction_type",
+   "site_permit",
+   "supervisor_district"
+  ],
+  "sha256": "16df2afc79691cac971c8dbc7f6465d4e94b1347a26169b790c2c33e350aa6c2",
+  "sources": [
+   {
+    "url": "https://data.sf.gov/resource/i98e-djp9.csv?%24select=permit_type_definition%2Cprimary_priority%2Cstatus%2Cstatus_date%2Cfiled_date%2Capproved_date%2Cissued_date%2Cfirst_construction_document_date%2Ccompleted_date%2Clast_permit_activity_date%2Cnumber_of_existing_stories%2Cnumber_of_proposed_stories%2Cvoluntary_soft_story_retrofit%2Cfire_only_permit%2Cestimated_cost%2Crevised_cost%2Cexisting_use%2Cexisting_units%2Cproposed_use%2Cproposed_units%2Cplansets%2Cexisting_construction_type%2Cproposed_construction_type%2Csite_permit%2Capplication_submission_method%2Csupervisor_district&%24limit=50000&%24order=%3Aid&%24where=filed_date+between+%272015-01-01%27+and+%272019-12-31%27+and+primary_address_flag%3D%27Y%27",
+    "bytes": 13347272,
+    "sha256": "20c942cdbaf72a7220ed26fd453a47d91badb5c9621b146489c0172edd45cd20"
+   }
+  ]
+ },
+ "storage_incentives": {
+  "split": "train",
+  "rows": 883,
+  "rows_available": 883,
+  "columns": [
+   "stage",
+   "project_status",
+   "county",
+   "usda_rurality",
+   "eligible_system_owner",
+   "edc",
+   "sector",
+   "customer_type",
+   "priority_customer_indicator",
+   "grid_edge",
+   "small_business",
+   "low_income",
+   "on_site_fossil_fuel",
+   "pre_existing_storage_system",
+   "total_system_power_kw",
+   "total_system_energy_capacity",
+   "annual_peak_demand_kw",
+   "installed_location",
+   "system_pairing_original",
+   "system_pairing",
+   "paired_pv_system_size",
+   "up_front_incentive",
+   "total_battery_cost",
+   "total_contract_price",
+   "gross_cost",
+   "incentive_step",
+   "created_date",
+   "application_date",
+   "approval_date",
+   "energize_date",
+   "completed_date",
+   "total_capital_deployed",
+   "totaltaxrevenuegenerated",
+   "total_jobs"
+  ],
+  "sha256": "393b9a925c7c172602efe91d8e9293b0e449eaaea5e2f7407d3087dd442b793a",
+  "sources": [
+   {
+    "url": "https://data.ct.gov/resource/uy2c-bbdw.csv?%24select=stage%2Cproject_status%2Ccounty%2Cusda_rurality%2Celigible_system_owner%2Cedc%2Csector%2Ccustomer_type%2Cpriority_customer_indicator%2Cgrid_edge%2Csmall_business%2Clow_income%2Con_site_fossil_fuel%2Cpre_existing_storage_system%2Ctotal_system_power_kw%2Ctotal_system_energy_capacity%2Cannual_peak_demand_kw%2Cinstalled_location%2Csystem_pairing_original%2Csystem_pairing%2Cpaired_pv_system_size%2Cup_front_incentive%2Ctotal_battery_cost%2Ctotal_contract_price%2Cgross_cost%2Cincentive_step%2Ccreated_date%2Capplication_date%2Capproval_date%2Cenergize_date%2Ccompleted_date%2Ctotal_capital_deployed%2Ctotaltaxrevenuegenerated%2Ctotal_jobs&%24limit=50000&%24order=%3Aid",
+    "bytes": 1060598,
+    "sha256": "ea12a319fb263b493fbb644054f2c9fc929db7e429264a36109f5304dafbe85d"
+   }
+  ]
+ },
+ "storm_events": {
+  "split": "test_a",
+  "rows": 20000,
+  "rows_available": 20000,
+  "columns": [
+   "STATE",
+   "MONTH_NAME",
+   "EVENT_TYPE",
+   "CZ_TYPE",
+   "WFO",
+   "BEGIN_DATE_TIME",
+   "CZ_TIMEZONE",
+   "END_DATE_TIME",
+   "INJURIES_DIRECT",
+   "INJURIES_INDIRECT",
+   "DEATHS_DIRECT",
+   "DEATHS_INDIRECT",
+   "DAMAGE_PROPERTY",
+   "DAMAGE_CROPS",
+   "SOURCE",
+   "MAGNITUDE",
+   "MAGNITUDE_TYPE",
+   "FLOOD_CAUSE",
+   "CATEGORY",
+   "TOR_F_SCALE",
+   "TOR_LENGTH",
+   "TOR_WIDTH",
+   "TOR_OTHER_WFO"
+  ],
+  "sha256": "d0f9e58e541b5b23cbd05b2f81fdf4af23492714dad0e22a88a19e4dada395a1",
+  "sources": [
+   {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+    "bytes": 16415689,
+    "sha256": "731b7c9e73900a815f0352f65c469903976f1c971614963eb5cd37196d0b47a4"
+   }
+  ]
+ },
+ "student_dropout": {
+  "split": "train",
+  "rows": 4424,
+  "rows_available": 4424,
+  "columns": [
+   "Marital Status",
+   "Application mode",
+   "Application order",
+   "Course",
+   "Daytime/evening attendance",
+   "Previous qualification",
+   "Previous qualification (grade)",
+   "Nacionality",
+   "Mother's qualification",
+   "Father's qualification",
+   "Mother's occupation",
+   "Father's occupation",
+   "Admission grade",
+   "Displaced",
+   "Educational special needs",
+   "Debtor",
+   "Tuition fees up to date",
+   "Gender",
+   "Scholarship holder",
+   "Age at enrollment",
+   "International",
+   "Curricular units 1st sem (credited)",
+   "Curricular units 1st sem (enrolled)",
+   "Curricular units 1st sem (evaluations)",
+   "Curricular units 1st sem (approved)",
+   "Curricular units 1st sem (grade)",
+   "Curricular units 1st sem (without evaluations)",
+   "Curricular units 2nd sem (credited)",
+   "Curricular units 2nd sem (enrolled)",
+   "Curricular units 2nd sem (evaluations)",
+   "Curricular units 2nd sem (approved)",
+   "Curricular units 2nd sem (grade)",
+   "Curricular units 2nd sem (without evaluations)",
+   "Unemployment rate",
+   "Inflation rate",
+   "GDP",
+   "Target"
+  ],
+  "sha256": "5254f374d2d6fefc3919c937a51a847f594a99aba8a73cf86c186c5908b565c3",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/697/data.csv",
+    "bytes": 495642,
+    "sha256": "a1b1a6531bbb93a5c7fdf0093b47172776652a4ffb12342fb79655c85b74801b"
+   }
+  ]
+ },
+ "student_performance": {
+  "split": "train",
+  "rows": 649,
+  "rows_available": 649,
+  "columns": [
+   "school",
+   "sex",
+   "age",
+   "address",
+   "famsize",
+   "Pstatus",
+   "Medu",
+   "Fedu",
+   "Mjob",
+   "Fjob",
+   "reason",
+   "guardian",
+   "traveltime",
+   "studytime",
+   "failures",
+   "schoolsup",
+   "famsup",
+   "paid",
+   "activities",
+   "nursery",
+   "higher",
+   "internet",
+   "romantic",
+   "famrel",
+   "freetime",
+   "goout",
+   "Dalc",
+   "Walc",
+   "health",
+   "absences",
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "sha256": "2b9fb8655bde4e4a580459c3f90660237321514dc5ee545ff31219d34a805ffb",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/320/student+performance.zip",
+    "bytes": 40735,
+    "sha256": "82ae9d66437b9808df42e8c89d2bb179c46e9cfbcf06f38abc1d20b3b747e177"
+   }
+  ]
+ },
+ "thoracic_surgery": {
+  "split": "test_b",
+  "rows": 470,
+  "rows_available": 470,
+  "columns": [
+   "DGN",
+   "PRE4",
+   "PRE5",
+   "PRE6",
+   "PRE7",
+   "PRE8",
+   "PRE9",
+   "PRE10",
+   "PRE11",
+   "PRE14",
+   "PRE17",
+   "PRE19",
+   "PRE25",
+   "PRE30",
+   "PRE32",
+   "AGE"
+  ],
+  "sha256": "bc3195a46209411a0b1c726d728f53669be4eebeb11f3ca35b6640b0815aaf42",
+  "sources": [
+   {
+    "url": "https://archive.ics.uci.edu/static/public/277/data.csv",
+    "bytes": 23810,
+    "sha256": "d7856924d2410ab479ae43f38dc62fe0e84d4e428625ceeeb6b269b9233500c9"
+   }
+  ]
+ },
+ "uk_collisions": {
+  "split": "dev",
+  "rows": 20000,
+  "rows_available": 20000,
+  "columns": [
+   "police_force",
+   "collision_severity",
+   "number_of_vehicles",
+   "number_of_casualties",
+   "date",
+   "day_of_week",
+   "time",
+   "local_authority_ons_district",
+   "local_authority_highway",
+   "local_authority_highway_current",
+   "first_road_class",
+   "first_road_number",
+   "road_type",
+   "speed_limit",
+   "junction_detail_historic",
+   "junction_detail",
+   "junction_control",
+   "second_road_class",
+   "second_road_number",
+   "pedestrian_crossing_human_control_historic",
+   "pedestrian_crossing_physical_facilities_historic",
+   "pedestrian_crossing",
+   "light_conditions",
+   "weather_conditions",
+   "road_surface_conditions",
+   "special_conditions_at_site",
+   "carriageway_hazards_historic",
+   "carriageway_hazards",
+   "urban_or_rural_area",
+   "did_police_officer_attend_scene_of_accident",
+   "trunk_road_flag",
+   "enhanced_severity_collision",
+   "collision_injury_based",
+   "collision_adjusted_severity_serious",
+   "collision_adjusted_severity_slight"
+  ],
+  "sha256": "e4d3ee92ea3892e10144c9f14c4d8cb6460d6cad5ea4b9647dabece3f264febd",
+  "sources": [
+   {
+    "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2023.csv",
+    "bytes": 19790001,
+    "sha256": "0c01d4194b4e4c5e1b242a43c633bc30e22cf16e8becca698e63a37f71410cfa"
+   }
+  ]
+ },
+ "world_bank": {
+  "split": "test_a",
+  "rows": 12597,
+  "rows_available": 12597,
+  "columns": [
+   "agreement_type",
+   "approval_fy",
+   "bank_performance",
+   "country",
+   "country_fcs_lending_group",
+   "country_fcs_status",
+   "country_lending_group",
+   "evaluation_fy",
+   "evaluation_type",
+   "final_closing_fy",
+   "global_practice",
+   "lending_instrument_type",
+   "me_quality",
+   "outcome_rating",
+   "practice_group",
+   "quality_at_entry",
+   "quality_of_supervision",
+   "wb_region"
+  ],
+  "sha256": "5ee9c5ad08c5226b2430f946f5da49224e03a2be86db731da3b07e53444d3b52",
+  "sources": [
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=0",
+    "bytes": 826380,
+    "sha256": "5eb648e4a522638065fb0d8740dd79ca1b8ebfa16ffc90b62f9667b46d9a939d"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=1000",
+    "bytes": 826997,
+    "sha256": "c40b230a8c8eb6d35416d01218845367427b437e803bf2d53cde2f1074b5205f"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=2000",
+    "bytes": 825435,
+    "sha256": "240c245a233f49c8ada2ba43dff7132527fd4603c0545a5e86c600d0443db3e7"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=3000",
+    "bytes": 843467,
+    "sha256": "2cfb7afa2c382b45b48f23454eb13abee96ebfd1ff368d36c057c9ce623f5eb6"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=4000",
+    "bytes": 833833,
+    "sha256": "9398c4506e1e2699f288d0cbc7e225b57fde2cdbb0b7d882b4ff83f3717727eb"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=5000",
+    "bytes": 818364,
+    "sha256": "fad063723a421d86630a478cf670426fc569ac39e370f7eaa407b0369e0d4b45"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=6000",
+    "bytes": 884949,
+    "sha256": "de68c69933e11966e149229811179bf30e409b052b6de8a5be936e42108a8cc0"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=7000",
+    "bytes": 906661,
+    "sha256": "ef54474a3e769097ded505d0b23024ba897f51c3dee3475b5dc49b6db25764ec"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=8000",
+    "bytes": 917619,
+    "sha256": "ee9e2387db10516ff862e2ba60561695d3c7e78ef3863aeef96aa9f5125bf90e"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=9000",
+    "bytes": 921827,
+    "sha256": "d2676a1d6bcc3ed0877b069908ddb90abc6d80088eadf60487033a087b213f2f"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=10000",
+    "bytes": 922068,
+    "sha256": "eba717f4684bf21fa6a7a4fdab19506ad59ba33a36db988cd45e17be10c678ae"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=11000",
+    "bytes": 918566,
+    "sha256": "7d8281cc88f670e8a3e2ba83e0a16331e4c80d0664bf84d342ad5dab6097a26f"
+   },
+   {
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00053&resourceId=RS00049&type=json&top=1000&skip=12000",
+    "bytes": 691034,
+    "sha256": "2701d86959ea7b2f9f42d25086c024046f221e55a793342ad8e0a50cb0f6aaa8"
+   }
+  ]
+ }
+}
