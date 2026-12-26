@@ -137,3 +137,62 @@ For reference only, also run a larger untrained model (Qwen3-8B, 4-bit). It does
 
 | Date | Change | Reason |
 |---|---|---|
+| 26 Dec 2026 | `assigned_room_type` in the hotel table is not a leak. The pilot had 5 known leaks, not 6. | The hotel paper says values were taken as of the day before arrival. |
+| 26 Dec 2026 | New test B rule: **label every column**. Each table gets one fixed prediction moment, and every column is marked honest, leak or unclear, with the source text behind it. Unclear columns are hidden from the agent and every rival. Clean tables get the same treatment. | Otherwise the agent would be marked wrong for finding a second real leak. |
+| 26 Dec 2026 | New test B rule: **count kinds, not only tables**. At most 2 leaky tables may rely on a follow-up or survival time. | Several tables with the same kind of leak would count one skill many times. |
+| 26 Dec 2026 | Test B: Titanic and standard telco churn are not used, so only 2 of the 4 pilot tables remain (hotel, bank). Results are still reported with and without them. | Titanic names its passengers, and no clear licence was found for either table. |
+| 26 Dec 2026 | Test B: bone marrow transplant and echocardiogram dropped. US SBA loans and Kepler candidates added. | The two dropped tables were small and relied on survival time. The two added ones have documented leaks of other kinds and terms that allow this use. |
+| 26 Dec 2026 | Base tables: hepatitis C, police stops and Cincinnati police complaints dropped. | Decided by the project owner. |
+| 26 Dec 2026 | Base tables: diabetes stays and IT incidents moved from train to test A. Garment teams moved from train to development. | Decided by the project owner, to give 14 / 5 / 11 before additions. |
+| 26 Dec 2026 | Three training tables about money or customers added: insurance complaints, school funding requests and energy storage incentives. The split is now 17 / 5 / 11. | Train had no such table. None is a version of a test B table. |
+| 26 Dec 2026 | Purchase orders: the outcome is a payment block that had to be removed, not late payment. | The source has no due date, so "paid late" cannot be defined. Its documentation does describe blocked invoices. |
+| 26 Dec 2026 | Names, street addresses, exact coordinates, and officer and contact names are never downloaded. Where a source only offers whole files, those columns are removed on a private Kaggle machine first. Race, ethnicity and sex are left out of the police complaints table. | Privacy. |
+
+## Outcomes and cutoffs
+
+Written on 26 December 2026, **before any table was downloaded** and before any score. The only data seen were counts of status values in the city tables and two sample records.
+
+### Cutoffs chosen for this project
+
+| Table | Outcome is "yes" when | Reason for the cutoff |
+|---|---|---|
+| Student performance | final grade is 10 or more out of 20 | the usual pass mark on this scale |
+| Austin 311 requests | closed more than 14 days after it was created | two weeks is a plain meaning of "slow" for a city request |
+| Montgomery housing violations | not corrected within 30 days of the inspection | one month is a plain meaning of "late" for a repair |
+| IT incidents | resolved more than 7 days after it was opened | one week is a plain meaning of "slow" for support |
+| Air freight | total actual time is longer than total planned time | any overrun is late, so no margin is chosen |
+| Garment teams | actual productivity is at or above the target | the target is set in the data |
+| Diabetes stays | readmitted within 30 days | the source records this group separately |
+| Drug recalls | classified as Class I | FDA's most serious class |
+| Device clearances | decision more than 90 days after it was received | FDA's review goal is 90 days |
+| World Bank projects | rated moderately satisfactory or better | the upper half of the rating scale |
+| UK collisions | severity is serious or fatal | the two upper levels of the source's three |
+
+### Outcomes with no cutoff
+
+| Table | Outcome is "yes" when |
+|---|---|
+| Student dropout | the final status is dropout |
+| Open University | the result is pass or distinction |
+| SF building permits | a completion date exists, for permits filed from 2015 to 2019 |
+| Norfolk permits | a finalised date exists, for applications from 2015 to 2021 |
+| Seattle event permits | issued or complete, against cancelled, withdrawn or denied |
+| SF fire inspections | a second payment notice was sent, among inspections that were invoiced |
+| SF medical calls | the final disposition is a transport to hospital |
+| New Orleans police calls | the disposition is "report to follow" |
+| Austin code cases | a violation case number exists |
+| Cincinnati lot clean-ups | the owner paid something, among clean-ups that were invoiced |
+| Seattle police complaints | the finding is sustained |
+| Insurance complaints | money was recovered |
+| School funding requests | funded, against denied or cancelled |
+| Energy storage incentives | completed, for applications up to June 2025 |
+| Austin animal shelter | the stay ended in adoption |
+| Online shoppers | the visit ended in a purchase |
+| US rail crossings | at least one person was killed or injured |
+| Heart attack complications | the patient died in hospital |
+| Heart disease | any level of disease was diagnosed |
+| Purchase orders | a payment block was removed at least once |
+| US mine accidents | at least one work day was lost |
+| US storm events | property damage above zero |
+
+Rows with no final outcome yet, such as open cases, are left out. If an outcome proves unusable once the data is loaded, the change and its reason are added to the log.
