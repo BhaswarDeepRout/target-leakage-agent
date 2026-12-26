@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data (kept outside the repo)
+data/
+leakdata/
+*.parquet
+*.arff
+
+# Model weights and checkpoints
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Tokens and secrets
+.env
+.env.*
+.kaggle/
+kaggle.json
+credentials.json
+access_token
+*.token
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
