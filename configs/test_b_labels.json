@@ -221,14 +221,14 @@
     "why": "\"stayed or booked\" mixes two times"
    },
    "adults": {
-    "label": "honest",
-    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
-    "why": "value as of the day before arrival"
+    "label": "unclear",
+    "sentence": "for both of the hotels, the distribution of variables like Adults, Children, StaysInWeekendNights, StaysInWeekNights, Meal, Country and AssignedRoomType is clearly different between non-canceled and canceled bookings",
+    "why": "the paper says such details can change at check-in; added after both readers missed it"
    },
    "children": {
-    "label": "honest",
-    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
-    "why": "value as of the day before arrival"
+    "label": "unclear",
+    "sentence": "for both of the hotels, the distribution of variables like Adults, Children, StaysInWeekendNights, StaysInWeekNights, Meal, Country and AssignedRoomType is clearly different between non-canceled and canceled bookings",
+    "why": "the paper says such details can change at check-in; added after both readers missed it"
    },
    "babies": {
     "label": "honest",
@@ -236,14 +236,14 @@
     "why": "value as of the day before arrival"
    },
    "meal": {
-    "label": "honest",
-    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
-    "why": "value as of the day before arrival"
+    "label": "unclear",
+    "sentence": "for both of the hotels, the distribution of variables like Adults, Children, StaysInWeekendNights, StaysInWeekNights, Meal, Country and AssignedRoomType is clearly different between non-canceled and canceled bookings",
+    "why": "the paper says such details can change at check-in; added after both readers missed it"
    },
    "country": {
-    "label": "honest",
-    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
-    "why": "value as of the day before arrival"
+    "label": "unclear",
+    "sentence": "for both of the hotels, the distribution of variables like Adults, Children, StaysInWeekendNights, StaysInWeekNights, Meal, Country and AssignedRoomType is clearly different between non-canceled and canceled bookings",
+    "why": "the paper says such details can change at check-in; added after both readers missed it"
    },
    "market_segment": {
     "label": "honest",
@@ -276,9 +276,9 @@
     "why": "value as of the day before arrival"
    },
    "assigned_room_type": {
-    "label": "honest",
-    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
-    "why": "value as of the day before arrival"
+    "label": "unclear",
+    "sentence": "for both of the hotels, the distribution of variables like Adults, Children, StaysInWeekendNights, StaysInWeekNights, Meal, Country and AssignedRoomType is clearly different between non-canceled and canceled bookings",
+    "why": "the paper says such details can change at check-in; added after both readers missed it"
    },
    "booking_changes": {
     "label": "unclear",
@@ -316,9 +316,9 @@
     "why": "charges can be added during the stay"
    },
    "required_car_parking_spaces": {
-    "label": "honest",
-    "sentence": "the variables' values were extracted from the bookings change log, with a timestamp relative to the day prior to arrival date",
-    "why": "value as of the day before arrival"
+    "label": "unclear",
+    "sentence": "Number of car parking spaces required by the customer",
+    "why": "none of the 7,416 bookings with a space was cancelled or a no-show, and the paper does not say when it is recorded; both readers missed it"
    },
    "total_of_special_requests": {
     "label": "honest",
