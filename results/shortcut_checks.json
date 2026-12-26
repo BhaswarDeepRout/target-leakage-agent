@@ -1,0 +1,35 @@
+{
+ "without the goal, flipping columns": {
+  "trained_on_train": 0.5,
+  "trained_inside_development": 0.5,
+  "auc": 0.5,
+  "columns": 382,
+  "limit": [
+   0.45,
+   0.55
+  ],
+  "passed": true
+ },
+ "note style, position and name length": {
+  "trained_on_train": 0.5618,
+  "trained_inside_development": 0.4581,
+  "auc": 0.5618,
+  "columns": 3019,
+  "limit": [
+   0.4,
+   0.6
+  ],
+  "passed": true
+ },
+ "planted or real": {
+  "auc": 0.513,
+  "columns": 3019,
+  "leaks_among_planted": 0.1352,
+  "leaks_among_real": 0.1498,
+  "limit": [
+   0.0,
+   0.6
+  ],
+  "passed": true
+ }
+}

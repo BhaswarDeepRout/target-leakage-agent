@@ -1,0 +1,88 @@
+{
+ "harder_versions_used": 0,
+ "harder_versions_allowed": 2,
+ "repairs": [
+  {
+   "what": "Hindsight texts now cover 50 to 70% of rows instead of 25 to 45%, so they always show among the example values.",
+   "why": "The scripted expert missed 9 of 25. The plan says every leak must be findable.",
+   "before": {
+    "scripted expert": 0.992
+   },
+   "after": {
+    "scripted expert": 1.0
+   },
+   "when": "before any rival ran"
+  },
+  {
+   "what": "Honest columns with suspicious names got shorter names.",
+   "why": "The style check scored 0.630. The longest name in a case was almost always honest.",
+   "before": {
+    "scan": 0.501,
+    "rules": 0.654,
+    "LightGBM": 0.62
+   },
+   "after": {
+    "scan": 0.501,
+    "rules": 0.654,
+    "LightGBM": 0.625
+   }
+  },
+  {
+   "what": "Real flipping and leaking columns are used more often, slightly fewer real honest ones, and real names are written like planted ones.",
+   "why": "With 2.5 times more training cases the style check scored 0.626. Real columns leaked in 9% of cases and planted ones in 17%.",
+   "before": {
+    "scan": 0.503,
+    "rules": 0.654,
+    "LightGBM": 0.638
+   },
+   "after": {
+    "scan": 0.437,
+    "rules": 0.628,
+    "LightGBM": 0.586
+   }
+  },
+  {
+   "what": "Every real name over 20 characters got a short one.",
+   "why": "The style check scored 0.603. Very long names marked the few real columns that flip.",
+   "before": {
+    "scan": 0.437,
+    "rules": 0.628,
+    "LightGBM": 0.586
+   },
+   "after": {
+    "scan": 0.437,
+    "rules": 0.628,
+    "LightGBM": 0.594
+   }
+  },
+  {
+   "what": "Every planted leak now has at least one planted decoy in the same case.",
+   "why": "A few cases had more planted leaks than decoys, which breaks a rule in the plan.",
+   "before": {
+    "scan": 0.437,
+    "rules": 0.628,
+    "LightGBM": 0.594
+   },
+   "after": {
+    "scan": 0.438,
+    "rules": 0.632,
+    "LightGBM": 0.6
+   }
+  },
+  {
+   "what": "Real and planted notes have the same form, and process fields and generic columns leak about equally often.",
+   "why": "The style check was back at 0.605, and 0.594 on 1,500 fresh cases. Generic columns leaked in 10% of cases and process fields in 16%.",
+   "before": {
+    "scan": 0.438,
+    "rules": 0.632,
+    "LightGBM": 0.6
+   },
+   "after": {
+    "scan": 0.459,
+    "rules": 0.632,
+    "LightGBM": 0.581
+   }
+  }
+ ],
+ "note": "These repairs remove hints, keep the plan's rules or make leaks findable. None was made to lower a rival, but together they moved the best rival from 0.654 to 0.632. On 1,500 fresh development cases the final style check is 0.567."
+}

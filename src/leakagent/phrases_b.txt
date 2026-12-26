@@ -1,0 +1,46 @@
+## garment_teams | moments 1,2
+1 | 1 | 0 hours | ev: shift plan fixed; daily plan posted | cl: the foreman pins up the plan; the line is set up for the day; the morning briefing is held; the workers get their tasks | mo: The foreman is pinning up the plan and the machines are off; Workers are hearing what they will sew today; The morning briefing is being held; No needle has moved yet | f: machine_age_years:n, new_workers:n, fabric_type:c(cotton/denim/knit), buyer_visit_today:y
+2 | + | 4 hours | ev: midday stop; lunch count | cl: the line pauses for lunch; the supervisor does the noon round; the first half of the shift is over; the canteen opens | mo: The line has stopped for lunch and will start again; Half of the shift is over; The supervisor is on the noon round; The canteen has opened and the afternoon is still to come | f: needle_breaks_morning:n, pieces_before_lunch:n, morning_faults:n, helper_sent:y
+3 | 2 | 3 hours | ev: last hour check; afternoon round | cl: the sewing for the day is nearly over; the supervisor does the last round; the machines are about to stop; the late shift is getting ready | mo: - | f: machine_stops:n, water_breaks:n, pieces_reworked:n
+4 | 3 | 1 hours | ev: output counted; day closed | cl: the finished pieces are counted; the day sheet is signed; the clerk adds up the output; the cartons are sealed | mo: - | f: cartons_sealed:n, quality_grade:c(1st/2nd/3rd), bonus_paid:m, day_sheet_signed_by:c(X/Y)
+sus: met_target_prev:y; final_output_prev:n; line_closed_june:y
+yes: extra pay noted for the line; cartons left early; manager praised the team
+no: missing pieces moved to tomorrow; line kept back after hours; reason for shortfall written down
+start: thread colour changed; two people on leave; new style from the buyer; fan near the door is broken
+
+## animal_shelter | moments 1,2
+1 | 1 | 0 days | ev: intake; arrival at centre | cl: the animal comes through the door; the front desk checks the animal in; staff first see the animal; the finder hands the animal over | mo: The animal has just come through the door; The front desk is checking the animal in; A finder has handed the animal over; Staff are seeing this animal for the first time | f: weight_lb:n, collar_present:y, coat_condition:s, brought_by:c(finder/owner/officer)
+2 | + | 7 days | ev: week-one check; day 7 vet round | cl: the vet makes the weekly round; the animal has had a week to settle; the kennel team swaps notes after seven days; the first full week in the kennel is over | mo: A week has gone by and the animal still sleeps in its kennel; The vet is on the weekly round; The animal has had seven days to settle and nobody has taken it; The kennel team is comparing notes after the first full week | f: weight_change_lb:n, kennel_mood_score:s, visitors_so_far:n, playgroup_joined:y
+3 | 2 | 15 days | ev: outcome; departure from centre | cl: the animal leaves the building; the exit papers are signed; the kennel is cleaned for the next one; the animal's stay ends | mo: - | f: exit_papers:n, kennel_nights:n, going_home_pack:y, exit_fee:m
+sus: adopted_before:y; final_vaccine:y; returned_by_finder:n
+yes: new family sent a photo; left with a blue leash and toys; couple came back to sign
+no: van took him to a partner group; owner recognised her picture; too ill, vet made the call
+start: found near the highway; shy with men; limps a little; eats well
+
+## online_shoppers | moments 1,2
+1 | 1 | 0 seconds | ev: session start; landing page loaded | cl: the visitor lands on the site; the opening page loads; the click from outside comes in; the browser first connects | mo: The visitor has landed and clicked nothing; The opening page is still loading; Someone has just come in from outside; The browser has connected this second | f: screen_width_px:n, saved_login:y, days_since_last_visit:d, arrived_from:c(mail/search/ad)
+2 | + | 120 seconds | ev: 120-second mark; two-minute ping | cl: the visitor has been around for a couple of minutes; the site sends its second heartbeat; the chat bubble pops up; the early activity is saved | mo: The visitor has been looking around for a couple of minutes and is still there; The chat bubble has just popped up; A little time has gone by and the visitor keeps clicking; The site has saved the early activity while the visit goes on | f: clicks_so_far:n, filters_tried:n, items_compared:n, chat_opened:y
+3 | 2 | 900 seconds | ev: session end; visit closed | cl: the visitor is gone; the tab is shut; the site wraps up the visit; the last click is in | mo: - | f: scroll_depth_total:p, pages_per_minute:n, exit_page_type:c(T1/T2/T3), survey_shown:y
+sus: bought_last_month:y; final_cart_prev:m; checkout_before:y
+yes: thank-you page shown; parcel number mailed; card accepted at first try
+no: basket left behind; tab shut on the delivery page; asked chat and vanished
+start: came from a newsletter link; language set to English; returning device; dark mode on
+
+## uk_collisions | moments 1,2,3
+1 | 1 | 0 minutes | ev: traffic normal; last sensor reading | cl: the road is still flowing; the roadside sensor sends its reading; drivers are on their way; the road is as usual | mo: Drivers are on their way and nothing has gone wrong; The road is flowing as usual; The roadside sensor has sent its reading and all is well; It is the last quiet second on this road | f: traffic_per_hour:n, lane_width_m:n, camera_nearby:y, road_works_ahead:y
+2 | 2 | 1 minutes | ev: impact; crash time | cl: the vehicles hit; metal meets metal; the crash takes place; the vehicles come to rest | mo: The vehicles have come to rest and no siren can be heard; Metal has just met metal; Drivers are sitting stunned and nobody has rung for help; It has just happened and no one is on the way | f: debris_length_m:n, airbags_fired:n, lanes_blocked:n, skid_marks:y
+3 | 3 | 14 minutes | ev: police attended; first patrol at scene | cl: officers reach the spot; the patrol puts out its cones; the officers take the first details; a patrol car stops at the spot | mo: Officers are putting out cones and nobody has been examined; A patrol car has stopped at the spot; The first details are being taken down at the roadside; Officers have reached the spot and the doctors have not | f: cones_used:n, breath_tests:n, officers_on_spot:n, road_closed:y
+4 | 4 | 300 minutes | ev: injury report filed; hospital feedback | cl: the hospital tells the police how people are; the injuries are graded; the final form goes to the ministry; the doctors have seen everyone | mo: - | f: form_pages:n, witness_calls:n, recovery_cost:m, family_officer_named:y
+sus: fatal_2019:n; injuries_winter:n; final_speed_check:n
+yes: operated on the same night; family told by an officer; ward visit planned
+no: bruises only, went home; exchanged insurance papers; car towed, nobody hurt badly
+start: wet leaves on the bend; school run traffic; sun low in the sky; bus lane ends here
+
+## rail_crossings | moments 1,2
+1 | 1 | 0 minutes | ev: train approaching; approach signal | cl: the train is still some way off; the track circuit picks up the train; the driver nears the tracks; the crossing is clear | mo: The train is still some way off; The tracks are clear and a driver is getting near; The track circuit has picked up the train; Nothing has touched anything | f: daily_trains:n, road_lanes:n, gate_age_years:n, horn_zone:y
+2 | 2 | 1 minutes | ev: collision; impact logged | cl: the train strikes; the locomotive recorder jumps; the two meet on the tracks; the brakes lock at the crossing | mo: The locomotive recorder has just jumped; The two have met on the tracks and nobody has got out; The brakes have locked and the noise has only now stopped; It happened a second ago and no one has checked on anyone | f: braking_distance_ft:n, horn_seconds:n, gate_position:c(up/down/broken), angle_of_hit:n
+3 | 3 | 240 minutes | ev: incident report filed; scene cleared | cl: the railroad sends in its form; the tracks are opened again; the damage is added up; the crews have left | mo: - | f: hours_track_closed:h, report_pages:n, tow_cost:m, media_calls:n
+sus: injured_before:n; killed_2010:n; final_sign_check:y
+yes: helicopter took the driver; line stood still for hours; names passed to the family
+no: driver had jumped clear; car empty, only scrap left; train went on after a check
+start: road climbs to the tracks; trees near the signal; truck route to the mill; lights work, no gates
