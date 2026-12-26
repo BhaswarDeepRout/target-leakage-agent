@@ -72,10 +72,11 @@ After this check, the project owner found six hotel columns that both readers ha
 
 ## Models
 
-None yet.
-
 | Model | Exact revision | Licence | Licence checked on | Use |
 |---|---|---|---|---|
+| [Qwen3-1.7B, GGUF, Q8_0](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF) | `90862c4b9d2787eaed51d12237eafdfe7c5f6077` | Apache 2.0 | 26 December 2026 | untrained rivals 4 and 5 |
+
+It runs on [llama.cpp](https://github.com/ggml-org/llama.cpp) build b13721 (MIT licence). Checksums are in `scripts/run_llm.py`.
 """)
 Path("DATA.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
 print("DATA.md written")
