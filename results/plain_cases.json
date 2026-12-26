@@ -13,26 +13,26 @@
   },
   "share_with_no_leak": 0.28,
   "share_with_an_outcome_column": 0.1,
-  "columns_shown": 1163,
+  "columns_shown": 1133,
   "columns_per_case": {
-   "smallest": 8,
-   "average": 11.6,
+   "smallest": 7,
+   "average": 11.3,
    "largest": 20
   },
-  "leaks_per_case_when_any": 3.3,
-  "different_real_columns": 99,
+  "leaks_per_case_when_any": 2.9,
+  "different_real_columns": 96,
   "most_uses_of_one_column": 20,
-  "average_uses": 11.7,
-  "columns_seen_only_honest": 70,
-  "columns_seen_only_leaking": 25,
+  "average_uses": 11.8,
+  "columns_seen_only_honest": 69,
+  "columns_seen_only_leaking": 23,
   "columns_seen_as_both": 4,
   "flipping_columns": 4,
   "tables_with_flips": 2
  },
  "training": {
-  "cases": 785,
+  "cases": 776,
   "tables": 17,
-  "in_pairs": 288,
+  "in_pairs": 262,
   "cases_by_table": {
    "austin_311": 40,
    "austin_code": 40,
@@ -41,7 +41,7 @@
    "montgomery_housing": 45,
    "nola_calls": 45,
    "norfolk_permits": 40,
-   "open_university": 49,
+   "open_university": 40,
    "school_funding": 56,
    "seattle_events": 40,
    "seattle_police_complaints": 40,
@@ -52,22 +52,22 @@
    "student_dropout": 71,
    "student_performance": 53
   },
-  "share_with_no_leak": 0.294,
-  "share_with_an_outcome_column": 0.069,
-  "columns_shown": 7857,
+  "share_with_no_leak": 0.304,
+  "share_with_an_outcome_column": 0.067,
+  "columns_shown": 7686,
   "columns_per_case": {
    "smallest": 3,
-   "average": 10.0,
+   "average": 9.9,
    "largest": 20
   },
-  "leaks_per_case_when_any": 3.3,
-  "different_real_columns": 231,
+  "leaks_per_case_when_any": 3.1,
+  "different_real_columns": 226,
   "most_uses_of_one_column": 40,
   "average_uses": 34.0,
   "columns_seen_only_honest": 132,
-  "columns_seen_only_leaking": 56,
-  "columns_seen_as_both": 43,
-  "flipping_columns": 43,
-  "tables_with_flips": 12
+  "columns_seen_only_leaking": 53,
+  "columns_seen_as_both": 41,
+  "flipping_columns": 41,
+  "tables_with_flips": 11
  }
 }

@@ -19,14 +19,16 @@ CAP = 40  # how many plain cases of one training set may show the same real colu
 
 
 def note_of(name, column):
-    note = " ".join((_json("configs/column_notes.json")[name]["columns"].get(column) or "").split())
+    """The published description, or nothing if the source has none."""
+    fixed = _json("configs/plain_columns.json")["notes"].get(name, {"columns": {}})["columns"]
+    note = " ".join((fixed.get(column, _json("configs/column_notes.json")[name]["columns"].get(column)) or "").split())
     return note if len(note) <= NOTE else note[: NOTE - 3].rsplit(" ", 1)[0] + "..."
 
 
 def stages(name):
-    """Column -> stage, for the columns that hold enough values to be shown."""
-    frame = table(name)
-    return {c: s for c, s in _json("configs/timeline_cards.json")[name]["stage"].items() if frame[c].notna().sum() >= 5}
+    """Column -> stage, for real columns of the source that hold enough values to be shown."""
+    frame, made_here = table(name), _json("configs/plain_columns.json")["left_out"].get(name, {"columns": []})["columns"]
+    return {c: s for c, s in _json("configs/timeline_cards.json")[name]["stage"].items() if c not in made_here and frame[c].notna().sum() >= 5}
 
 
 def _type(values):

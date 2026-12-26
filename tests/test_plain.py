@@ -18,7 +18,7 @@ from leakagent.plain import CAP, LARGEST, make_plain  # noqa: E402
 from leakagent.tools import Investigation, limit_of  # noqa: E402
 from run_rivals import load  # noqa: E402
 
-NOTES, CARDS = (json.loads((ROOT / f"configs/{f}.json").read_text("utf-8")) for f in ("column_notes", "timeline_cards"))
+NOTES, CARDS, PLAIN = (json.loads((ROOT / f"configs/{f}.json").read_text("utf-8")) for f in ("column_notes", "timeline_cards", "plain_columns"))
 
 
 @pytest.fixture(scope="module")
@@ -42,7 +42,9 @@ def test_plain_cases_show_only_what_the_source_published(plain, training):
     for case in plain + training:
         assert len(case.columns) <= LARGEST and case.moment in {m["text"] for m in CARDS[case.table]["moments"]}
         for c in case.columns:
-            source = " ".join((NOTES[case.table]["columns"].get(c.name) or "").split())
+            fixed = PLAIN["notes"].get(case.table, {"columns": {}})["columns"]
+            source = " ".join((fixed.get(c.name, NOTES[case.table]["columns"].get(c.name)) or "").split())
+            assert c.name not in PLAIN["left_out"].get(case.table, {"columns": []})["columns"]
             assert not c.planted and c.log is None and c.name in table(case.table).columns
             assert c.note == source or source.startswith(c.note.removesuffix("...")) and len(c.note) <= 300
             assert (c.name in case.answer) == (CARDS[case.table]["stage"][c.name] > case.moment_step)

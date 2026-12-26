@@ -1,0 +1,36 @@
+{
+ "original": {
+  "rivals_1_2_3_6": {
+   "1 scan": 0.4588,
+   "2 rules": 0.632,
+   "3 LightGBM": 0.5807,
+   "6 meaning matcher": 0.6723
+  },
+  "untrained_model": {
+   "one-shot": 0.1604,
+   "agent": 0.1883,
+   "agent thinking": 0.2546,
+   "one-shot thinking": 0.2839
+  },
+  "a_cheap_rival_reaches_0.85": false,
+  "the_untrained_model_reaches_0.80": false
+ },
+ "plain": {
+  "rivals_1_2_3_6": {
+   "1 scan": 0.4216,
+   "2 rules": 0.5404,
+   "3 LightGBM": 0.4187,
+   "6 meaning matcher": 0.326
+  },
+  "untrained_model": {
+   "one-shot": 0.2635,
+   "agent": 0.2646,
+   "one-shot thinking": 0.4988,
+   "agent thinking": 0.35
+  },
+  "a_cheap_rival_reaches_0.85": false,
+  "the_untrained_model_reaches_0.80": false,
+  "every_rival_is_below_0.35": false
+ },
+ "stop": false
+}

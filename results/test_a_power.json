@@ -29,9 +29,9 @@
   },
   "agent minus rules": {
    "tables": 5,
-   "mean_gap": -0.449,
-   "spread_between_tables": 0.14,
-   "detectable_lead": 0.131
+   "mean_gap": -0.444,
+   "spread_between_tables": 0.133,
+   "detectable_lead": 0.125
   },
   "agent thinking minus rules": {
    "tables": 5,
@@ -44,6 +44,54 @@
    "mean_gap": -0.435,
    "spread_between_tables": 0.262,
    "detectable_lead": 0.245
+  },
+  "scan minus meaning matcher": {
+   "tables": 22,
+   "mean_gap": -0.219,
+   "spread_between_tables": 0.124,
+   "detectable_lead": 0.116
+  },
+  "rules minus meaning matcher": {
+   "tables": 22,
+   "mean_gap": -0.101,
+   "spread_between_tables": 0.125,
+   "detectable_lead": 0.117
+  },
+  "LightGBM minus meaning matcher": {
+   "tables": 22,
+   "mean_gap": -0.034,
+   "spread_between_tables": 0.086,
+   "detectable_lead": 0.08
+  },
+  "scripted expert minus meaning matcher": {
+   "tables": 22,
+   "mean_gap": 0.306,
+   "spread_between_tables": 0.114,
+   "detectable_lead": 0.107
+  },
+  "one-shot minus meaning matcher": {
+   "tables": 5,
+   "mean_gap": -0.512,
+   "spread_between_tables": 0.186,
+   "detectable_lead": 0.174
+  },
+  "agent minus meaning matcher": {
+   "tables": 5,
+   "mean_gap": -0.484,
+   "spread_between_tables": 0.138,
+   "detectable_lead": 0.129
+  },
+  "agent thinking minus meaning matcher": {
+   "tables": 5,
+   "mean_gap": -0.566,
+   "spread_between_tables": 0.151,
+   "detectable_lead": 0.142
+  },
+  "one-shot thinking minus meaning matcher": {
+   "tables": 5,
+   "mean_gap": -0.484,
+   "spread_between_tables": 0.292,
+   "detectable_lead": 0.274
   }
  },
  "score_by_table": {
@@ -119,6 +167,30 @@
    "student_performance": 0.614,
    "uk_collisions": 0.543
   },
+  "meaning matcher": {
+   "animal_shelter": 0.784,
+   "austin_311": 0.762,
+   "austin_code": 0.833,
+   "cincinnati_lots": 0.665,
+   "garment_teams": 0.591,
+   "insurance_complaints": 0.786,
+   "montgomery_housing": 0.761,
+   "nola_calls": 0.699,
+   "norfolk_permits": 0.763,
+   "online_shoppers": 0.802,
+   "open_university": 0.703,
+   "rail_crossings": 0.575,
+   "school_funding": 0.812,
+   "seattle_events": 0.749,
+   "seattle_police_complaints": 0.503,
+   "sf_inspections": 0.54,
+   "sf_medical_calls": 0.666,
+   "sf_permits": 0.622,
+   "storage_incentives": 0.727,
+   "student_dropout": 0.711,
+   "student_performance": 0.616,
+   "uk_collisions": 0.61
+  },
   "scripted expert": {
    "animal_shelter": 1.0,
    "austin_311": 1.0,
@@ -151,11 +223,11 @@
    "uk_collisions": 0.181
   },
   "agent": {
-   "animal_shelter": 0.167,
-   "garment_teams": 0.209,
-   "online_shoppers": 0.168,
-   "rail_crossings": 0.184,
-   "uk_collisions": 0.187
+   "animal_shelter": 0.183,
+   "garment_teams": 0.201,
+   "online_shoppers": 0.184,
+   "rail_crossings": 0.175,
+   "uk_collisions": 0.198
   },
   "agent thinking": {
    "animal_shelter": 0.349,

@@ -47,22 +47,24 @@ if __name__ == "__main__":
 
     def record(kind, name, make, part):
         """Each score is saved at once, so a stopped run goes on where it left off."""
-        saved = json.loads(path.read_text("utf-8")) if path.exists() else {}
-        if name not in saved.setdefault(kind, {}):
-            saved[kind][name] = held_out(make, part, kind)
-            path.write_text(json.dumps(saved, indent=1) + "\n", encoding="utf-8", newline="\n")
-        print(kind, name, saved[kind][name], f"{time.time() - start:.0f}s", flush=True)
+        read = lambda: json.loads(path.read_text("utf-8")) if path.exists() else {}
+        if name not in read().get(kind, {}):
+            found = held_out(make, part, kind)
+            saved = read()  # again, because another process may have written meanwhile
+            saved.setdefault(kind, {})[name] = found
+            path.write_text(json.dumps({k: dict(sorted(v.items())) for k, v in sorted(saved.items())}, indent=1) + "\n", encoding="utf-8", newline="\n")
+        print(kind, name, read()[kind][name], f"{time.time() - start:.0f}s", flush=True)
 
-    for kind in sys.argv[1:] or ["plain", "original"]:
+    for kind in ("plain", "original"):
         for label, rows in sets[kind].items():
             for name, make in fit_on(kind).items():
                 if name == "3 LightGBM" or label != "both kinds":  # the scan and the rules only have limits, set on the kind they are used on
                     record(kind, f"{name}, {label}", make, both[rows].reset_index(drop=True))
-    for model in MODELS:
+    for model in sys.argv[1:] or MODELS:  # name one model to share the work between two processes
         embed = Embedder(model)
         frame = add_meaning(both, cases, [], embed)[0]
         print(model, "vectors ready", f"{time.time() - start:.0f}s", flush=True)
-        for kind in sys.argv[1:] or ["plain", "original"]:
+        for kind in ("plain", "original"):
             for label, rows in sets[kind].items():
                 part = frame[rows].reset_index(drop=True)
                 if label != "both kinds":

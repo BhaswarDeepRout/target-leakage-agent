@@ -13,10 +13,10 @@ The agent gets a table, a goal and a **prediction moment** ("on the day the loan
 
 ## Status
 
-**The main result is pending: no model has been trained yet.** The real tables are collected, each column has been placed on its timeline from the source documentation, and the training and development cases are built. The systems the agent must beat have been scored on the development cases only. Both locked tests are unopened.
+**The main result is pending: no model has been trained yet.** The real tables are collected, each column has been placed on its timeline from the source documentation, and the training and development cases are built. There are two kinds: cases with planted columns, notes about timing and logs, and **plain cases** with real columns and published notes only, which look like the real test tables. The systems the agent must beat have been scored on the development cases only. Both locked tests are unopened.
 
 - [results/RIVALS.md](results/RIVALS.md): scores with intervals, shortcut checks, and how big a lead locked test A can detect
-- [EXAMPLE_CASES.md](EXAMPLE_CASES.md): three full cases, as the agent sees them
+- [EXAMPLE_CASES.md](EXAMPLE_CASES.md): six full cases, three of each kind
 
 The rules for building cases, the data splits, the systems the agent must beat and the definition of success were written down before any result. They are in [DECISIONS.md](DECISIONS.md).
 

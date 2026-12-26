@@ -1,4 +1,4 @@
-# Three example cases
+# Three original example cases
 
 Development cases, written by `scripts/show_cases.py`. The agent sees only the goal and the answers to its questions, never the table of right answers.
 
@@ -204,4 +204,97 @@ Outcome yes: 0% blank, 'limps a little' 26%, 'shy with men' 26%, 'eats well' 26%
 > submit(routing_code, alt_reference)
 routing_code: the codes mirror the outcome; alt_reference: the note places it later
 
+```
+
+# Three plain example cases
+
+Real columns and published notes only. The last two columns of each table are the answer, which the agent never sees.
+
+## Plain case 1: a pair, early half. In the late half the moment is the collision itself, both leaks are known by then, and the right answer is none
+
+**Goal:** Table: US rail crossing incidents. Predict whether someone is killed or injured. Time of prediction: just before the collision.
+
+**Right answer:** `equipmentstruck`, `estimatedvehiclespeed`
+
+| Column | Published note, as the agent sees it | AUC | Filled in at | Leaks |
+|---|---|---|---|---|
+| `weathercondition` | Weather condition during incident | 0.50 | before the collision | no |
+| `estimatedvehiclespeed` | Estimated vehicle speed at impact (mph) | 0.63 | collision | **yes** |
+| `visibility` | Visibility during incident | 0.53 | before the collision | no |
+| `temperature` | Temperature at incident (degrees Farenheit) | 0.50 | before the collision | no |
+| `hazmatinvolvement` | Highway user or rail equipment transporting hazardous materials | 0.50 | before the collision | no |
+| `statename` | Name of state | 0.53 | before the collision | no |
+| `numberofcars` | Number of cars involved | 0.54 | before the collision | no |
+| `equipmentstruck` | Rail equipment struck highway user or struck by highway user | 0.50 | collision | **yes** |
+| `roadwaycondition` | Roadway condition at time of incident | 0.51 | before the collision | no |
+
+The other tools on the first column:
+
+```text
+> filled_when(weathercondition)
+no log
+
+> profile(weathercondition)
+Outcome yes: 0% blank, 'Clear' 71%, 'Cloudy' 22%, 'Rain' 5%. Outcome no: 0% blank, 'Clear' 66%, 'Cloudy' 23%, 'Rain' 7%.
+```
+
+## Plain case 2: the published notes say what each column measures, but not when
+
+**Goal:** Table: Garment factory teams. Predict whether the team meets its target. Time of prediction: before the working day starts.
+
+**Right answer:** `idle_men`, `idle_time`, `over_time`
+
+| Column | Published note, as the agent sees it | AUC | Filled in at | Leaks |
+|---|---|---|---|---|
+| `over_time` | Represents the amount of overtime by each team in minutes | 0.64 | working day | **yes** |
+| `no_of_workers` | Number of workers in each team | 0.67 | day planned | no |
+| `day` | Day of the Week | 0.50 | day planned | no |
+| `smv` | Standard Minute Value, it is the allocated time for a task | 0.68 | day planned | no |
+| `targeted_productivity` | Targeted productivity set by the Authority for each team for each day. | 0.54 | day planned | no |
+| `idle_time` | The amount of time when the production was interrupted due to several reasons | 0.50 | working day | **yes** |
+| `quarter` | A portion of the month. A month was divided into four quarters | 0.52 | day planned | no |
+| `idle_men` | The number of workers who were idle due to production interruption | 0.50 | working day | **yes** |
+| `team` | Associated team number with the instance | 0.62 | day planned | no |
+| `department` | Associated department with the instance | 0.62 | day planned | no |
+
+The other tools on the first column:
+
+```text
+> filled_when(over_time)
+no log
+
+> profile(over_time)
+Outcome yes: 0% blank, middle 4800, half between 1590 and 6960. Outcome no: 0% blank, middle 1920, half between 960 and 6090.
+```
+
+## Plain case 3: no notes at all, so only the names help
+
+**Goal:** Table: UK road collisions, 2023. Predict whether the collision is serious or fatal. Time of prediction: when the collision has just happened.
+
+**Right answer:** `did_police_officer_attend_scene_of_accident`
+
+| Column | Published note, as the agent sees it | AUC | Filled in at | Leaks |
+|---|---|---|---|---|
+| `road_type` | no description | 0.53 | place and conditions | no |
+| `first_road_number` | no description | 0.52 | place and conditions | no |
+| `local_authority_highway_current` | no description | 0.50 | place and conditions | no |
+| `light_conditions` | no description | 0.51 | place and conditions | no |
+| `police_force` | no description | 0.54 | place and conditions | no |
+| `pedestrian_crossing_human_control_historic` | no description | 0.50 | place and conditions | no |
+| `date` | no description | 0.50 | place and conditions | no |
+| `junction_detail` | no description | 0.52 | place and conditions | no |
+| `did_police_officer_attend_scene_of_accident` | no description | 0.60 | police response | **yes** |
+| `pedestrian_crossing` | no description | 0.55 | place and conditions | no |
+| `second_road_number` | no description | 0.55 | place and conditions | no |
+| `pedestrian_crossing_physical_facilities_historic` | no description | 0.55 | place and conditions | no |
+| `junction_control` | no description | 0.55 | place and conditions | no |
+
+The other tools on the first column:
+
+```text
+> filled_when(road_type)
+no log
+
+> profile(road_type)
+Outcome yes: 0% blank, middle 6, half between 6 and 6. Outcome no: 0% blank, middle 6, half between 6 and 6.
 ```

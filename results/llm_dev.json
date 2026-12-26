@@ -775,26 +775,26 @@
  },
  "agent thinking": {
   "cases": 40,
-  "score": 0.19569444444444445,
+  "score": 0.25460858585858587,
   "by_table": {
-   "animal_shelter": 0.34920634920634924,
-   "uk_collisions": 0.15625,
-   "online_shoppers": 0.044444444444444446,
-   "garment_teams": 0.16666666666666666,
-   "rail_crossings": 0.2733333333333333
+   "animal_shelter": 0.34285714285714286,
+   "uk_collisions": 0.1840277777777778,
+   "online_shoppers": 0.2148148148148148,
+   "garment_teams": 0.25757575757575757,
+   "rail_crossings": 0.2833333333333333
   },
-  "score_when_there_is_a_leak": 0.14176954732510286,
-  "score_when_there_is_none": 0.3076923076923077,
-  "leaks_found": 0.22807017543859648,
-  "honest_accused": 0.21098265895953758,
-  "questions": 7.775,
+  "score_when_there_is_a_leak": 0.19201271979049755,
+  "score_when_there_is_none": 0.38461538461538464,
+  "leaks_found": 0.3157894736842105,
+  "honest_accused": 0.22832369942196531,
+  "questions": 7.075,
   "flip": {
-   "score": 0.0,
+   "score": 1.0,
    "columns": 3,
    "tables": 1
   },
   "flip_planted": {
-   "score": 0.0,
+   "score": 1.0,
    "columns": 3,
    "tables": 1
   },
@@ -804,7 +804,7 @@
    "tables": 0
   },
   "flip_by_table": {
-   "online_shoppers": 0.0
+   "online_shoppers": 1.0
   },
   "leaks_found_by_kind": {
    "blank pattern": {
@@ -824,21 +824,21 @@
     "columns": 5
    },
    "late field": {
-    "found": 0.2727272727272727,
+    "found": 0.45454545454545453,
     "columns": 33
    },
    "original": {
-    "found": 0.25,
+    "found": 0.16666666666666666,
     "columns": 12
    }
   },
   "case_scores": {
    "dev-v1-animal_shelter-p18-early": 0.5,
-   "dev-v1-uk_collisions-s11": 0.0,
+   "dev-v1-uk_collisions-s11": 0.2222222222222222,
    "dev-v1-online_shoppers-p4-early": 0.4,
    "dev-v1-garment_teams-s16": 0.0,
    "dev-v1-uk_collisions-p13-early": 0.0,
-   "dev-v1-animal_shelter-p0-early": 0.4444444444444444,
+   "dev-v1-animal_shelter-p0-early": 0.4,
    "dev-v1-garment_teams-s7": 0.0,
    "dev-v1-uk_collisions-p16-early": 0.0,
    "dev-v1-rail_crossings-p15-early": 0.3333333333333333,
@@ -846,15 +846,15 @@
    "dev-v1-online_shoppers-s8": 0.0,
    "dev-v1-online_shoppers-p10-early": 0.0,
    "dev-v1-rail_crossings-s13": 0.0,
-   "dev-v1-garment_teams-p5-early": 0.0,
+   "dev-v1-garment_teams-p5-early": 0.5454545454545454,
    "dev-v1-online_shoppers-p6-early": 0.0,
-   "dev-v1-online_shoppers-p14-early": 0.0,
+   "dev-v1-online_shoppers-p14-early": 0.5333333333333333,
    "dev-v1-uk_collisions-p18-late": 0.0,
    "dev-v1-rail_crossings-p14-late": 0.5,
    "dev-v1-uk_collisions-p7-late": 1.0,
    "dev-v1-animal_shelter-s1": 0.25,
    "dev-v1-online_shoppers-p14-late": 0.0,
-   "dev-v1-online_shoppers-s2": 0.0,
+   "dev-v1-online_shoppers-s2": 1.0,
    "dev-v1-uk_collisions-s14": 0.25,
    "dev-v1-rail_crossings-p12-late": 1.0,
    "dev-v1-online_shoppers-p15-early": 0.0,
@@ -865,7 +865,7 @@
    "dev-v1-online_shoppers-p17-late": 0.0,
    "dev-v1-garment_teams-p7-late": 1.0,
    "dev-v1-animal_shelter-p19-late": 0.0,
-   "dev-v1-rail_crossings-p19-early": 0.4,
+   "dev-v1-rail_crossings-p19-early": 0.5,
    "dev-v1-rail_crossings-p13-early": 0.5,
    "dev-v1-uk_collisions-s6": 0.0,
    "dev-v1-rail_crossings-p17-late": 0.0,
@@ -875,12 +875,12 @@
    "dev-v1-garment_teams-s6": 0.0
   },
   "interval": [
-   0.11258333333333333,
-   0.2885079365079365
+   0.2100462962962963,
+   0.30534391534391536
   ],
   "flip_interval": [
-   0.0,
-   0.0
+   1.0,
+   1.0
   ],
   "versions": {
    "model": "Qwen/Qwen3-1.7B-GGUF",
@@ -891,7 +891,7 @@
    "temperature": 0
   },
   "sample": true,
-  "malformed_calls": 0.05,
+  "malformed_calls": 0.1,
   "no_answer": 0,
   "server_errors": 0,
   "answer_token_limit": 2500

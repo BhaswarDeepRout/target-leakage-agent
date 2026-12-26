@@ -13,10 +13,10 @@
   "not_done": "training inside development, because too few columns flip there"
  },
  "note style, position and name length": {
-  "trained_on_train": 0.4977,
-  "trained_inside_development": 0.725,
-  "auc": 0.725,
-  "columns": 1163,
+  "trained_on_train": 0.5164,
+  "trained_inside_development": 0.73,
+  "auc": 0.73,
+  "columns": 1133,
   "limit": [
    0.4,
    0.6
@@ -24,26 +24,26 @@
   "passed": false,
   "parts": {
    "position": {
-    "trained_on_train": 0.5783,
-    "trained_inside_development": 0.4793
+    "trained_on_train": 0.5646,
+    "trained_inside_development": 0.4659
    },
    "name length": {
-    "trained_on_train": 0.4862,
-    "trained_inside_development": 0.4932
+    "trained_on_train": 0.439,
+    "trained_inside_development": 0.4377
    },
    "note": {
-    "trained_on_train": 0.4415,
-    "trained_inside_development": 0.7282
+    "trained_on_train": 0.3911,
+    "trained_inside_development": 0.7506
    }
   },
   "average_note_length": {
    "train": {
     "honest": 69.3,
-    "leaking": 57.6
+    "leaking": 57.3
    },
    "development": {
-    "honest": 23.9,
-    "leaking": 51.2
+    "honest": 18.6,
+    "leaking": 119.2
    }
   }
  },

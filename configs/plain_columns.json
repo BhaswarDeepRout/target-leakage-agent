@@ -1,0 +1,58 @@
+{
+ "about": "Corrections that only plain cases use. configs/column_notes.json stays as it is, because the 300 original development cases were built from it.",
+ "notes": {
+  "animal_shelter": {
+   "why": "The source publishes no column descriptions. The notes in column_notes.json were written for this project.",
+   "columns": {
+    "animal_type": "",
+    "intake_type": "",
+    "intake_condition": "",
+    "sex_upon_intake": "",
+    "age_upon_intake": "",
+    "breed": "",
+    "color": "",
+    "outcome_type": "",
+    "outcome_subtype": "",
+    "sex_upon_outcome": "",
+    "age_upon_outcome": ""
+   }
+  },
+  "online_shoppers": {
+   "why": "The source describes these six columns in one sentence. It was paraphrased per column in column_notes.json.",
+   "columns": {
+    "Administrative": "\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories.",
+    "Administrative_Duration": "\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories.",
+    "Informational": "\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories.",
+    "Informational_Duration": "\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories.",
+    "ProductRelated": "\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories.",
+    "ProductRelated_Duration": "\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories."
+   }
+  },
+  "rail_crossings": {
+   "why": "The published description, without the words added in front of it.",
+   "columns": {
+    "equipmentstruck": "Rail equipment struck highway user or struck by highway user"
+   }
+  }
+ },
+ "left_out": {
+  "animal_shelter": {
+   "why": "Computed or renamed for this project, so not columns of the source.",
+   "columns": [
+    "intake_at",
+    "outcome_at",
+    "days_in_shelter"
+   ]
+  },
+  "open_university": {
+   "why": "Computed for this project from other tables of the source.",
+   "columns": [
+    "assessments_submitted",
+    "mean_assessment_score",
+    "clicks_before_start",
+    "clicks_first_30_days",
+    "clicks_whole_course"
+   ]
+  }
+ }
+}
