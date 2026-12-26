@@ -1,0 +1,73 @@
+{
+ "cap": 40,
+ "development": {
+  "cases": 100,
+  "tables": 5,
+  "in_pairs": 20,
+  "cases_by_table": {
+   "animal_shelter": 20,
+   "garment_teams": 20,
+   "online_shoppers": 20,
+   "rail_crossings": 20,
+   "uk_collisions": 20
+  },
+  "share_with_no_leak": 0.28,
+  "share_with_an_outcome_column": 0.1,
+  "columns_shown": 1163,
+  "columns_per_case": {
+   "smallest": 8,
+   "average": 11.6,
+   "largest": 20
+  },
+  "leaks_per_case_when_any": 3.3,
+  "different_real_columns": 99,
+  "most_uses_of_one_column": 20,
+  "average_uses": 11.7,
+  "columns_seen_only_honest": 70,
+  "columns_seen_only_leaking": 25,
+  "columns_seen_as_both": 4,
+  "flipping_columns": 4,
+  "tables_with_flips": 2
+ },
+ "training": {
+  "cases": 785,
+  "tables": 17,
+  "in_pairs": 288,
+  "cases_by_table": {
+   "austin_311": 40,
+   "austin_code": 40,
+   "cincinnati_lots": 40,
+   "insurance_complaints": 40,
+   "montgomery_housing": 45,
+   "nola_calls": 45,
+   "norfolk_permits": 40,
+   "open_university": 49,
+   "school_funding": 56,
+   "seattle_events": 40,
+   "seattle_police_complaints": 40,
+   "sf_inspections": 40,
+   "sf_medical_calls": 46,
+   "sf_permits": 53,
+   "storage_incentives": 47,
+   "student_dropout": 71,
+   "student_performance": 53
+  },
+  "share_with_no_leak": 0.294,
+  "share_with_an_outcome_column": 0.069,
+  "columns_shown": 7857,
+  "columns_per_case": {
+   "smallest": 3,
+   "average": 10.0,
+   "largest": 20
+  },
+  "leaks_per_case_when_any": 3.3,
+  "different_real_columns": 231,
+  "most_uses_of_one_column": 40,
+  "average_uses": 34.0,
+  "columns_seen_only_honest": 132,
+  "columns_seen_only_leaking": 56,
+  "columns_seen_as_both": 43,
+  "flipping_columns": 43,
+  "tables_with_flips": 12
+ }
+}

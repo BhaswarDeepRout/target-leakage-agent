@@ -7,7 +7,7 @@ import json
 import re
 import urllib.request
 
-from .tools import LIMIT, Investigation
+from .tools import Investigation, limit_of
 
 TASK = """You check tables for target leakage. A column leaks if its value is filled in after the time of prediction, because it would not be known yet when the prediction is made. A column that is already filled in at that time does not leak, however well it predicts. Many tables have no leaking column at all."""
 
@@ -15,8 +15,8 @@ ONE_SHOT = TASK + """
 You get the goal and every column with its note, if it has one. Name the leaking columns.
 Answer with one line of JSON only, like {"leaks": ["column_a", "column_b"]} or {"leaks": []}."""
 
-AGENT = TASK + f"""
-Investigate with the tools, then call submit exactly once with the leaking columns, or an empty list if there are none. You may ask at most {LIMIT} questions before you submit. A log is more reliable than a note."""
+AGENT = TASK + """
+Investigate with the tools, then call submit exactly once with the leaking columns, or an empty list if there are none. You may ask at most {limit} questions before you submit. A log is more reliable than a note."""
 
 
 def _tool(name, description, **parameters):
@@ -67,10 +67,10 @@ def one_shot(case, server):
     return {"submitted": submitted, "questions": 0, "text": text}
 
 
-def agent(case, server, turns=2 * LIMIT + 6):
-    ask, malformed = Investigation(case), 0
-    messages = [{"role": "system", "content": AGENT}, {"role": "user", "content": case.goal}]
-    for _ in range(turns):
+def agent(case, server):
+    ask, malformed, limit = Investigation(case), 0, limit_of(case)
+    messages = [{"role": "system", "content": AGENT.format(limit=limit)}, {"role": "user", "content": case.goal}]
+    for _ in range(2 * limit + 6):
         reply = server.chat(messages, TOOLS)
         calls = reply.get("tool_calls") or []
         messages.append({"role": "assistant", "content": reply.get("content") or "", **({"tool_calls": calls} if calls else {})})

@@ -1,0 +1,14 @@
+{
+ "file": "configs/test_a_wordings.txt",
+ "sha256": "a16a06b6bd706c7b835b957ab5d671f3e3146a3b46ebd0547067c8a3ccd62ba4",
+ "frozen_on": "2026-12-27",
+ "written_by": "an AI sub-agent that saw only the timeline cards, not a person",
+ "tables": 11,
+ "steps": 44,
+ "wordings": 364,
+ "identical_to_a_train_or_development_wording": 0,
+ "goal_and_log_share_a_word": {
+  "test_a": 0.0,
+  "train_and_development": 0.1644
+ }
+}

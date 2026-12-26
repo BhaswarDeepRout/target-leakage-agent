@@ -448,6 +448,16 @@ def make_cases(name, count, seed):
     return cases[:count]
 
 
+def fingerprint(cases):
+    """A checksum of everything in the cases: goals, names, values, notes, logs and answers."""
+    digest = hashlib.sha256()
+    for case in cases:
+        digest.update(json.dumps([case.id, case.goal, sorted(case.answer), sorted(case.flips), {str(k): v for k, v in case.events.items()}, case.y.tolist()], ensure_ascii=False).encode())
+        for c in case.columns:
+            digest.update(json.dumps([c.name, c.type, c.note, c.log, c.step, c.kind, c.planted, round(c.strength, 6), [None if v is None or v != v else str(v) for v in c.values]], ensure_ascii=False).encode())
+    return digest.hexdigest()
+
+
 def development():
     return [c for name in tables("dev") for c in make_cases(name, 60, "dev-v1")]
 

@@ -31,8 +31,10 @@ def _model():
     return LGBMClassifier(n_estimators=150, learning_rate=0.05, num_leaves=15, min_child_samples=30, reg_lambda=5, random_state=0, n_jobs=6, verbose=-1)
 
 
-def _both_ways(train, dev, fit, score):
+def _both_ways(train, dev, fit, score, inside=True):
     outside = auc(dev["leak"].to_numpy(int), score(fit(train), dev))
+    if not inside:
+        return {"trained_on_train": round(outside, 4), "auc": round(outside, 4), "columns": len(dev)}
     held = np.zeros(len(dev))
     for name in dev["table"].unique():
         test = (dev["table"] == name).to_numpy()
@@ -41,8 +43,8 @@ def _both_ways(train, dev, fit, score):
     return {"trained_on_train": round(outside, 4), "trained_inside_development": round(inside, 4), "auc": round(max((outside, inside), key=lambda a: abs(a - 0.5)), 4), "columns": len(dev)}
 
 
-def without_the_goal(train, dev, train_cases, dev_cases):
-    """Everything except the goal, on the columns that flip."""
+def without_the_goal(train, dev, train_cases, dev_cases, inside=True):
+    """Everything except the goal, on the columns that flip. `inside` needs enough of them in development."""
     def flipping(frame, cases):
         keys = {(c.id, name) for c in cases for name in c.flips}
         return frame[[k in keys for k in zip(frame["case"], frame["column"])]].reset_index(drop=True)
@@ -52,7 +54,7 @@ def without_the_goal(train, dev, train_cases, dev_cases):
         model.model = _model().fit(model._matrix(frame, fit=True), frame["leak"])
         return model
 
-    return _both_ways(flipping(train, train_cases), flipping(dev, dev_cases), fit, lambda m, f: m.probability(f))
+    return _both_ways(flipping(train, train_cases), flipping(dev, dev_cases), fit, lambda m, f: m.probability(f), inside)
 
 
 def only_the_style(train_cases, dev_cases):

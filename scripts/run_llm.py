@@ -2,6 +2,7 @@
 
     python scripts/run_llm.py one-shot --cases 5
     python scripts/run_llm.py agent
+    python scripts/run_llm.py agent --plain
 
 Each finished case is saved at once to LEAKDATA/llm/runs, so a stopped run goes on
 where it left off. `--thinking` lets the model think before it answers.
@@ -48,13 +49,14 @@ def main():
     options.add_argument("kind", choices=["one-shot", "agent"])
     options.add_argument("--cases", type=int, default=300)
     options.add_argument("--thinking", action="store_true")
+    options.add_argument("--plain", action="store_true", help="the plain slice instead of the 300 original cases")
     options.add_argument("--minutes", type=float, default=1e9, help="stop starting new cases after this long")
     o = options.parse_args()
-    cases, _ = load("dev", 60, "dev-v1")
+    cases, _ = load("dev", 20, "plain-dev-v1") if o.plain else load("dev", 60, "dev-v1")
     order = np.random.default_rng(0).permutation(len(cases))[: o.cases]  # a prefix is a fair sample
     chosen = [cases[i] for i in order]
     name = o.kind + (" thinking" if o.thinking else "")
-    path = FOLDER / "runs" / f"{name.replace(' ', '-')}.jsonl"
+    path = FOLDER / "runs" / f"{'plain-' if o.plain else ''}{name.replace(' ', '-')}.jsonl"
     path.parent.mkdir(exist_ok=True)
     done = {r["id"]: r for r in map(json.loads, path.read_text("utf-8").splitlines())} if path.exists() else {}
     todo = [c for c in chosen if c.id not in done]
@@ -88,7 +90,7 @@ def main():
     print(f"{name}: {len(ready)} cases, score {r['score']:.3f}, flip {r['flip']['score']}, questions {r['questions']:.1f}, no answer {sum(done[c.id]['submitted'] is None for c in ready)}, "
           f"errors {sum('error' in done[c.id] for c in ready)}, answer tokens {np.mean([done[c.id].get('tokens', {}).get('answer', 0) for c in ready]):.0f}")
     if len(ready) >= 40:
-        out = Path("results/llm_dev.json")
+        out = Path("results/llm_plain.json" if o.plain else "results/llm_dev.json")
         saved = json.loads(out.read_text("utf-8")) if out.exists() else {}
         saved[name] = {**r, "versions": VERSIONS, "sample": len(ready) < len(cases), "malformed_calls": float(np.mean([done[c.id].get("malformed", 0) for c in ready])),
                        "no_answer": sum(done[c.id]["submitted"] is None for c in ready),

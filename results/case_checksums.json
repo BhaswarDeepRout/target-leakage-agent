@@ -1,0 +1,16 @@
+{
+ "original development": {
+  "cases": 300,
+  "scored_cases_built": "2026-12-26 21:33",
+  "sha256": "beaecb8181559fa1f590bb7269f5872941f50813ba58b3dc95aa746e4de689b2",
+  "sha256_built_again": "beaecb8181559fa1f590bb7269f5872941f50813ba58b3dc95aa746e4de689b2",
+  "same": true
+ },
+ "plain development": {
+  "cases": 100,
+  "scored_cases_built": "2026-12-27 02:01",
+  "sha256": "8c61b9b0b107c9117ae735ee5a40ad3705246df13a7c7796fb44a990d479ebc6",
+  "sha256_built_again": "8c61b9b0b107c9117ae735ee5a40ad3705246df13a7c7796fb44a990d479ebc6",
+  "same": true
+ }
+}

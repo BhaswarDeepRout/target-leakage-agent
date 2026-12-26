@@ -6,6 +6,7 @@ Skipped when the data folder is not there. Uses train and development tables onl
 import json
 import re
 import sys
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -98,10 +99,12 @@ def test_locked_tables_cannot_be_opened(name):
 
 
 def test_question_limit():
-    ask = Investigation(build.make_single("uk_collisions", "limit")[0])
-    for _ in range(LIMIT):
-        ask.list_columns()
-    assert ask.list_columns().startswith("No questions left") and ask.questions == LIMIT
+    case = build.make_single("uk_collisions", "limit")[0]
+    for columns, limit in ((9, 12), (10, 12), (11, 13), (20, 22)):
+        ask = Investigation(replace(case, columns=(case.columns * 3)[:columns]))
+        for _ in range(limit):
+            ask.list_columns()
+        assert ask.list_columns().startswith("No questions left") and ask.questions == limit
 
 
 def test_goal_and_log_use_different_words():

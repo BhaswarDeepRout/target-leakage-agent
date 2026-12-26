@@ -156,9 +156,13 @@ class Boosted:
             self.tools = {}
         for column, size in self.texts.items():
             text = f[column].str.replace("_", " ")
+            if fit and not text.str.strip().any():  # plain cases have no log
+                continue
             if fit:
                 words = TfidfVectorizer(ngram_range=(1, 2), min_df=5, sublinear_tf=True)
                 self.tools[column] = (words, TruncatedSVD(size, random_state=0).fit(words.fit_transform(text)))
+            if column not in self.tools:
+                continue
             words, svd = self.tools[column]
             parts.append(svd.transform(words.transform(text)))
         return np.hstack(parts)
@@ -167,14 +171,17 @@ class Boosted:
         return LGBMClassifier(n_estimators=250, learning_rate=0.04, num_leaves=15, min_child_samples=40, subsample=0.8, subsample_freq=1,
                               colsample_bytree=0.6, reg_lambda=5, random_state=0, n_jobs=6, verbose=-1)
 
-    def fit(self, train, folds=5):
+    def fit(self, train, folds=5, only=None):
+        """`only` sets the limit on one kind of case, even when the model learns from both."""
         names = sorted(train["table"].unique())
         held_out = np.zeros(len(train))
         for k in range(folds):  # the limit is chosen on tables the model has not seen
             test = train["table"].isin(names[k::folds]).to_numpy()
             model = self._model().fit(self._matrix(train[~test], fit=True), train.loc[~test, "leak"])
             held_out[test] = model.predict_proba(self._matrix(train[test]))[:, 1]
-        self.limit = float(max(np.linspace(0.05, 0.95, 91), key=lambda x: mean_score(train, held_out >= x)))
+        used = np.ones(len(train), bool) if only is None else (train["kind"] == only).to_numpy()
+        scored = train[used].reset_index(drop=True)
+        self.limit = float(max(np.linspace(0.05, 0.95, 91), key=lambda x: mean_score(scored, held_out[used] >= x)))
         self.held_out = held_out
         self.model = self._model().fit(self._matrix(train, fit=True), train["leak"])
         return self

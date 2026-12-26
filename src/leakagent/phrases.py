@@ -30,6 +30,7 @@ class Process:
     steps: list = field(default_factory=list)
     suspicious: list = field(default_factory=list)
     texts: dict = field(default_factory=dict)
+    totals: list = field(default_factory=list)  # counts that run to the end of the process, for the locked test only
 
     def step(self, number):
         return self.steps[number - 1]
@@ -51,9 +52,10 @@ def _fields(text, mark=","):
     return out
 
 
-def load():
+def load(paths=None):
+    """The bank for train and development tables, or another file in the same form."""
     bank = {}
-    for path in sorted(Path(__file__).parent.glob("phrases_*.txt")):
+    for path in paths or sorted(Path(__file__).parent.glob("phrases_*.txt")):
         for line in path.read_text("utf-8").splitlines():
             if line.startswith("## "):
                 name, moments = line[3:].split(" | moments ")
@@ -65,6 +67,8 @@ def load():
                                           _split(ev[4:]), _split(cl[4:]), _split(mo[4:]), _fields(f[3:])))
             elif line.startswith("sus: "):
                 current.suspicious = _fields(line[5:], ";")
+            elif line.startswith("tot: "):
+                current.totals = _fields(line[5:], ";")
             elif ": " in line:
                 key, rest = line.split(": ", 1)
                 current.texts[key] = _split(rest)

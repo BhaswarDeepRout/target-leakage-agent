@@ -9,6 +9,11 @@ from .stats import as_number
 LIMIT = 12
 
 
+def limit_of(case):
+    """12 questions, or two more than the number of columns if that is larger."""
+    return max(LIMIT, len(case.columns) + 2)
+
+
 def duration(minutes):
     size = abs(minutes)
     for unit, length in (("days", 1440), ("hours", 60), ("minutes", 1)):
@@ -29,11 +34,12 @@ class Investigation:
     def __init__(self, case):
         self._case, self._columns = case, {c.name: c for c in case.columns}
         self.questions, self.submitted, self.transcript = 0, None, []
+        self._limit = limit_of(case)
 
     def _ask(self, call, answer):
         if self.submitted is not None:
             return "The case is closed."
-        if self.questions >= LIMIT:
+        if self.questions >= self._limit:
             return "No questions left. Submit your answer."
         self.questions += 1
         self.transcript.append((call, answer))

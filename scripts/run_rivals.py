@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from leakagent.cases import DATA, make_cases, tables  # noqa: E402
 from leakagent.expert import investigate  # noqa: E402
+from leakagent.plain import CAP, make_plain  # noqa: E402
 from leakagent.rivals import Boosted, Rules, Scan, answers_from, frame_of  # noqa: E402
 from leakagent.score import evaluate, interval  # noqa: E402
 
@@ -20,8 +21,9 @@ CACHE = DATA.parent / "cases"
 
 
 def build(job):
+    """Seeds that start with "plain" give plain cases. The cap holds for training sets only."""
     name, count, seed = job
-    cases = make_cases(name, count, seed)
+    cases = make_plain(name, count, seed, CAP if "train" in seed else None) if seed.startswith("plain") else make_cases(name, count, seed)
     return cases, frame_of(cases)
 
 

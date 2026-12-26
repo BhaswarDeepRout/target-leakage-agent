@@ -1,0 +1,54 @@
+{
+ "without the goal, flipping columns": {
+  "trained_on_train": 0.5,
+  "auc": 0.5,
+  "columns": 34,
+  "limit": [
+   0.45,
+   0.55
+  ],
+  "passed": true,
+  "different_columns": 4,
+  "tables": 2,
+  "not_done": "training inside development, because too few columns flip there"
+ },
+ "note style, position and name length": {
+  "trained_on_train": 0.4977,
+  "trained_inside_development": 0.725,
+  "auc": 0.725,
+  "columns": 1163,
+  "limit": [
+   0.4,
+   0.6
+  ],
+  "passed": false,
+  "parts": {
+   "position": {
+    "trained_on_train": 0.5783,
+    "trained_inside_development": 0.4793
+   },
+   "name length": {
+    "trained_on_train": 0.4862,
+    "trained_inside_development": 0.4932
+   },
+   "note": {
+    "trained_on_train": 0.4415,
+    "trained_inside_development": 0.7282
+   }
+  },
+  "average_note_length": {
+   "train": {
+    "honest": 69.3,
+    "leaking": 57.6
+   },
+   "development": {
+    "honest": 23.9,
+    "leaking": 51.2
+   }
+  }
+ },
+ "planted or real": {
+  "applies": false,
+  "why": "nothing is planted in a plain case, so every column is real"
+ }
+}
