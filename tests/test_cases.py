@@ -137,3 +137,11 @@ def test_shortcut_planted_or_real(shortcuts):
 
 def test_saved_shortcut_checks_all_passed():
     assert all(r["passed"] for r in json.loads((ROOT / "results/shortcut_checks.json").read_text("utf-8")).values())
+
+
+def test_a_flip_needs_both_halves_of_the_pair():
+    early, late = build.make_pair("uk_collisions", "dev-v1-uk_collisions-p17")
+    right = {c.id: (sorted(c.answer), 0) for c in (early, late)}
+    both, half = evaluate([early, late], right), evaluate([early], right)
+    assert both["flip"] == {"score": 1.0, "columns": len(early.flips), "tables": 1}
+    assert half["flip"] == {"score": None, "columns": 0, "tables": 0}

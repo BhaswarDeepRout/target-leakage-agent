@@ -35,7 +35,7 @@ def evaluate(cases, answers):
             planted = next(c.planted for c in case.columns if c.name == name)
             right = submitted is not None and (name in given) == (name in case.answer)
             pairs[case.table, case.pair, name, planted][case.half] = right
-    flips = {k: all(v.values()) for k, v in pairs.items()}
+    flips = {k: all(v.values()) for k, v in pairs.items() if len(v) == 2}  # a sample can hold only one half
 
     def share(planted=None):
         chosen = [v for k, v in flips.items() if planted is None or k[3] == planted]

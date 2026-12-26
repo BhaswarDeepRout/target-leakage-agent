@@ -91,7 +91,8 @@ def main():
         out = Path("results/llm_dev.json")
         saved = json.loads(out.read_text("utf-8")) if out.exists() else {}
         saved[name] = {**r, "versions": VERSIONS, "sample": len(ready) < len(cases), "malformed_calls": float(np.mean([done[c.id].get("malformed", 0) for c in ready])),
-                       "no_answer": sum(done[c.id]["submitted"] is None for c in ready)}
+                       "no_answer": sum(done[c.id]["submitted"] is None for c in ready),
+                       "server_errors": sum("error" in done[c.id] for c in ready), "answer_token_limit": 2500 if o.thinking else 300}
         out.write_text(json.dumps(saved, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 

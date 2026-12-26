@@ -20,6 +20,30 @@
    "mean_gap": 0.406,
    "spread_between_tables": 0.126,
    "detectable_lead": 0.118
+  },
+  "one-shot minus rules": {
+   "tables": 5,
+   "mean_gap": -0.472,
+   "spread_between_tables": 0.18,
+   "detectable_lead": 0.169
+  },
+  "agent minus rules": {
+   "tables": 5,
+   "mean_gap": -0.449,
+   "spread_between_tables": 0.14,
+   "detectable_lead": 0.131
+  },
+  "agent thinking minus rules": {
+   "tables": 5,
+   "mean_gap": -0.517,
+   "spread_between_tables": 0.118,
+   "detectable_lead": 0.11
+  },
+  "one-shot thinking minus rules": {
+   "tables": 5,
+   "mean_gap": -0.435,
+   "spread_between_tables": 0.262,
+   "detectable_lead": 0.245
   }
  },
  "score_by_table": {
@@ -118,6 +142,34 @@
    "student_dropout": 1.0,
    "student_performance": 1.0,
    "uk_collisions": 1.0
+  },
+  "one-shot": {
+   "animal_shelter": 0.161,
+   "garment_teams": 0.213,
+   "online_shoppers": 0.051,
+   "rail_crossings": 0.196,
+   "uk_collisions": 0.181
+  },
+  "agent": {
+   "animal_shelter": 0.167,
+   "garment_teams": 0.209,
+   "online_shoppers": 0.168,
+   "rail_crossings": 0.184,
+   "uk_collisions": 0.187
+  },
+  "agent thinking": {
+   "animal_shelter": 0.349,
+   "garment_teams": 0.167,
+   "online_shoppers": 0.044,
+   "rail_crossings": 0.273,
+   "uk_collisions": 0.156
+  },
+  "one-shot thinking": {
+   "animal_shelter": 0.162,
+   "garment_teams": 0.189,
+   "online_shoppers": 0.378,
+   "rail_crossings": 0.167,
+   "uk_collisions": 0.503
   }
  }
 }
