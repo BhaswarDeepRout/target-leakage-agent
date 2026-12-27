@@ -122,3 +122,14 @@ def test_saved_models_gave_identical_answers_in_a_new_session():
 
 def test_no_stop_condition_was_met():
     assert json.loads((ROOT / "results/stop_conditions.json").read_text("utf-8"))["stop"] is False
+
+
+def test_the_laptop_loop_plays_a_case(plain):
+    from leakagent.play import play
+
+    case = pack(next(c for c in plain if c.answer))
+    call = lambda name, **a: f'<tool_call>\n{json.dumps({"name": name, "arguments": a})}\n</tool_call>'
+    replies = iter([call("list_columns"), "Next.\n" + call("profile", wrong="x"), "<tool_call>\nnot json\n</tool_call>", call("submit", columns=case["answer"], reasons="")])
+    done = play(case, lambda messages: next(replies))
+    assert done["score"] == 1 and done["questions"] == 1 and len(done["said"]) == 4
+    assert play(case, lambda messages: "I am not sure.")["submitted"] is None

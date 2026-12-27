@@ -1,0 +1,16 @@
+{
+ "cases_needed": 40,
+ "cases_scored_both_ways": 20,
+ "average_kaggle": 0.2652,
+ "average_laptop": 0.2652,
+ "difference": 0.0,
+ "same_submitted_answer": 20,
+ "cases_where_kaggle_named_a_column": 3,
+ "same_words_throughout": 17,
+ "laptop_average_on_all_40": 0.2723,
+ "seconds_per_case_laptop": 14.5,
+ "laptop_runs_at_once": 4,
+ "model_sha256": "66147b7e4fc6db5c0122625d67453f1f1126c0dd880e4f0250326f42ba0cc167",
+ "different": [],
+ "passed": null
+}
