@@ -75,11 +75,13 @@ After this check, the project owner found six hotel columns that both readers ha
 | Model | Exact revision | Licence | Licence checked on | Use |
 |---|---|---|---|---|
 | [Qwen3-1.7B, GGUF, Q8_0](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF) | `90862c4b9d2787eaed51d12237eafdfe7c5f6077` | Apache 2.0 | 26 December 2026 | untrained rivals 4 and 5 |
+| [Qwen3-4B, GGUF, Q4_K_M](https://huggingface.co/Qwen/Qwen3-4B-GGUF) | `bc640142c66e1fdd12af0bd68f40445458f3869b` | Apache 2.0 | 27 December 2026 | larger untrained model, for reference only, development cases |
+| [Qwen3-8B, GGUF, Q4_K_M](https://huggingface.co/Qwen/Qwen3-8B-GGUF) | `7c41481f57cb95916b40956ab2f0b139b296d974` | Apache 2.0 | 27 December 2026 | larger untrained model, for reference only, development cases |
 | [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e` | Apache 2.0 | 27 December 2026 | the model that is trained |
 | [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | `1110a243fdf4706b3f48f1d95db1a4f5529b4d41` | Apache 2.0 | 27 December 2026 | sentence vectors, a candidate for rival 6 |
 | [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5) | `5c38ec7c405ec4b44b94cc5a9bb96e735b38267a` | MIT | 27 December 2026 | sentence vectors, a candidate for rival 6 |
 
-The GGUF version runs on [llama.cpp](https://github.com/ggml-org/llama.cpp) build b13721 (MIT licence). Checksums are in `scripts/run_llm.py`.
+The GGUF versions run on [llama.cpp](https://github.com/ggml-org/llama.cpp) build b13721 (MIT licence). Checksums are in `scripts/run_llm.py`.
 """)
 Path("DATA.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
 print("DATA.md written")

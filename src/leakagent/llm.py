@@ -47,7 +47,7 @@ class Server:
         if tools:
             body["tools"] = tools
         request = urllib.request.Request(self.url + "/v1/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"})
-        with urllib.request.urlopen(request, timeout=900) as r:
+        with urllib.request.urlopen(request, timeout=7200) as r:
             reply = json.load(r)
         self.tokens["prompt"] += reply["usage"]["prompt_tokens"]
         self.tokens["answer"] += reply["usage"]["completion_tokens"]
