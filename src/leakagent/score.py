@@ -63,3 +63,15 @@ def interval(by_table, draws=10_000, seed=20261226):
     picks = np.random.default_rng(seed).integers(0, len(values), (draws, len(values)))
     low, high = np.quantile(values[picks].mean(axis=1), [0.025, 0.975])
     return float(low), float(high)
+
+
+def table_of(id_):
+    return id_.split("-v1-")[1].rsplit("-", 2 if id_.endswith(("early", "late")) else 1)[0]
+
+
+def gap(a, b):
+    """Difference on the same cases, with a 95% interval that resamples tables."""
+    shared, tables = [k for k in a["case_scores"] if k in b["case_scores"]], {}
+    for k in shared:
+        tables.setdefault(table_of(k), []).append(a["case_scores"][k] - b["case_scores"][k])
+    return float(np.mean([a["case_scores"][k] - b["case_scores"][k] for k in shared])), interval({t: float(np.mean(v)) for t, v in tables.items()})

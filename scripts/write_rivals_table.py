@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from leakagent.score import interval
+from leakagent.score import gap
 
 percent = lambda x: "-" if x is None else f"{x:.0%}"
 MODELS = (("4 Untrained model, one shot", "one-shot"), ("4 with thinking", "one-shot thinking"), ("5 Untrained model, agent", "agent"), ("5 with thinking", "agent thinking"))
@@ -21,18 +21,6 @@ def read(name):
 
 def flip(r, kind):
     return "-" if r.get("sample") else percent(r[kind]["score"])  # a sample holds almost no complete pairs
-
-
-def table_of(id_):
-    return id_.split("-v1-")[1].rsplit("-", 2 if id_.endswith(("early", "late")) else 1)[0]
-
-
-def gap(a, b):
-    """Difference on the same cases, with a 95% interval that resamples tables."""
-    shared, tables = [k for k in a["case_scores"] if k in b["case_scores"]], {}
-    for k in shared:
-        tables.setdefault(table_of(k), []).append(a["case_scores"][k] - b["case_scores"][k])
-    return float(np.mean([a["case_scores"][k] - b["case_scores"][k] for k in shared])), interval({t: float(np.mean(v)) for t, v in tables.items()})
 
 
 def part(title, about, saved, llm):
