@@ -35,7 +35,7 @@ def main():
     larger = read("llm_larger.json")
     out = ["# Larger untrained models on the development cases", "",
            "Written by `scripts/write_larger_table.py`. For reference only: these models do not have to be beaten. Differences are on the same cases. Intervals are 95% and resample whole tables, so with 5 tables they are rough. "
-           "A case with no answer scores 0. That happens when the answer limit cuts it off (300 tokens, 2,500 with thinking), when it cannot be read, or when the server returns an error, for example for a conversation longer than the context. "
+           "A case with no answer scores 0. That happens when the answer limit cuts it off (300 tokens, 2,500 with thinking), when it cannot be read, when an agent breaks the tool format three times, or when the server returns an error. "
            "Qwen3-1.7B ran in 8-bit and the larger models in 4-bit, so a gap between models mixes size and number format. The agent with thinking was not run for the larger models.", ""]
     out += part("Original cases", "original", read("rivals_dev.json"), read("llm_dev.json"), larger)
     out += part("Plain cases", "plain", read("rivals_plain.json"), read("llm_plain.json"), larger)
