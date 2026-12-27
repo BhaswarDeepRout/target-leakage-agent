@@ -9,16 +9,23 @@ Each finished case is saved at once to LEAKDATA/llm/runs, so a stopped run goes 
 where it left off. `--thinking` lets the model think before it answers. `--model` picks a
 larger model, for reference only: its scores go to results/llm_larger.json. The time each
 run took is added to LEAKDATA/llm/runs/timing.jsonl.
+
+On battery power no new case starts at 25% or below, and everything stops at 20% with exit
+code 3. Run the same command again to go on. If the laptop slept or hibernated, the cases
+that were running are run again with a fresh server.
 """
 
 import argparse
+import http.client
 import json
+import os
 import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import numpy as np
@@ -26,6 +33,7 @@ import numpy as np
 from run_rivals import load, summary
 from leakagent.cases import DATA
 from leakagent.llm import Server, agent, one_shot
+from leakagent.power import Guard
 
 FOLDER = DATA.parent / "llm"
 MODELS = {
@@ -59,6 +67,63 @@ def start(model):
     raise RuntimeError("the server did not start")
 
 
+def read_runs(path):
+    """The finished cases. A last line that was cut off, for example by a power loss, is dropped."""
+    if not path.exists():
+        return {}
+    raw = path.read_bytes()
+    whole = raw[: raw.rfind(b"\n") + 1]
+    if whole != raw:
+        path.write_bytes(whole)
+    return {r["id"]: r for r in map(json.loads, whole.decode("utf-8").splitlines())}
+
+
+def run_cases(todo, play, launch, path, may_go_on=lambda: True, new_guard=Guard):
+    """Play the cases and save each one to disk as soon as it is finished.
+
+    `play(case)` returns a result, `launch()` starts the server. Returns the finished cases
+    and whether the laptop slept, ran out of battery or was unplugged on the way."""
+    done, info = {}, {"slept": 0, "paused": False, "power": set()}
+    while True:
+        left = [c for c in todo if c.id not in done]
+        first = new_guard()
+        if not left or not first.may_start():
+            info["paused"] |= bool(left)
+            info["power"] |= first.power
+            break
+        process = launch()
+        with new_guard(on_stop=process.kill) as guard:
+            def work(case):
+                if not guard.may_start() or not may_go_on():
+                    return None
+                try:
+                    result = play(case)
+                except urllib.error.HTTPError as error:  # the server answered with an error, for example a conversation longer than the context
+                    result = {"submitted": None, "questions": 0, "error": repr(error)[:200]}
+                except (OSError, http.client.HTTPException):  # the server is gone, so the case is run again next time
+                    return None
+                return {"id": case.id, **result} if guard.check() else None
+
+            try:
+                with ThreadPoolExecutor(SLOTS) as pool, open(path, "a", encoding="utf-8", newline="\n") as f:
+                    for finished in as_completed([pool.submit(work, c) for c in left]):
+                        if r := finished.result():
+                            done[r["id"]] = r
+                            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+                            f.flush()
+                            os.fsync(f.fileno())
+            finally:
+                process.terminate()
+                process.wait()
+        info["power"] |= guard.power
+        info["slept"] += guard.slept
+        if not (guard.slept or guard.was_low):
+            break
+        if guard.slept:
+            print("the laptop slept: running the interrupted cases again", flush=True)
+    return done, info
+
+
 def main():
     options = argparse.ArgumentParser()
     options.add_argument("kind", choices=["one-shot", "agent"])
@@ -75,36 +140,26 @@ def main():
     larger = o.model != "1.7b"
     path = FOLDER / "runs" / (o.model if larger else "") / f"{'plain-' if o.plain else ''}{name.replace(' ', '-')}.jsonl"
     path.parent.mkdir(parents=True, exist_ok=True)
-    done = {r["id"]: r for r in map(json.loads, path.read_text("utf-8").splitlines())} if path.exists() else {}
+    done = read_runs(path)
     todo = [c for c in chosen if c.id not in done]
-    process, begun = start(MODELS[o.model]["file"]), time.time()
-    try:
-        def work(case):
-            if time.time() - begun > 60 * o.minutes or free() < KEEP_FREE:
-                return None
-            server, t = Server(f"http://127.0.0.1:{PORT}", o.thinking, 2500 if o.thinking else 300), time.time()
-            try:
-                result = (agent if o.kind == "agent" else one_shot)(case, server)
-            except (ConnectionError, TimeoutError):  # the server was stopped, so the case is run again next time
-                return None
-            except OSError as error:  # for example, a conversation longer than the context
-                result = {"submitted": None, "questions": 0, "error": repr(error)[:200]}
-            return {"id": case.id, **result, "seconds": round(time.time() - t, 1), "tokens": server.tokens}
+    begun = time.time()
 
-        with ThreadPoolExecutor(SLOTS) as pool, open(path, "a", encoding="utf-8", newline="\n") as f:
-            for r in pool.map(work, todo):
-                if r:
-                    done[r["id"]] = r
-                    f.write(json.dumps(r, ensure_ascii=False) + "\n")
-                    f.flush()
-    finally:
-        process.terminate()
+    def play(case):
+        server, t = Server(f"http://127.0.0.1:{PORT}", o.thinking, 2500 if o.thinking else 300), time.time()
+        result = (agent if o.kind == "agent" else one_shot)(case, server)
+        return {**result, "seconds": round(time.time() - t, 1), "tokens": server.tokens}
+
+    found, info = run_cases(todo, play, lambda: start(MODELS[o.model]["file"]), path, lambda: time.time() - begun <= 60 * o.minutes and free() >= KEEP_FREE)
+    done |= found
     took, new = time.time() - begun, sum(c.id in done for c in todo)
     ready = [c for c in chosen if c.id in done]
+    if not ready:
+        print("no case finished")
+        sys.exit(3 if info["paused"] else 1)
     r = summary(ready, {c.id: (done[c.id]["submitted"], done[c.id]["questions"]) for c in ready})
     if new:
         with open(FOLDER / "runs" / "timing.jsonl", "a", encoding="utf-8", newline="\n") as f:
-            f.write(json.dumps({"model": o.model, "setting": name, "plain": o.plain, "cases": new, "seconds": round(took, 1), "at_once": SLOTS, "disk_free_gb": round(free() / 2**30, 2)}) + "\n")
+            f.write(json.dumps({"model": o.model, "setting": name, "plain": o.plain, "cases": new, "seconds": round(took, 1), "at_once": SLOTS, "power": sorted(info["power"]), "slept": info["slept"], "paused": info["paused"], "disk_free_gb": round(free() / 2**30, 2)}) + "\n")
         print(f"{new} cases in {took:.0f} s, {took / new:.1f} s each; 300 cases would take {300 * took / new / 60:.0f} minutes")
     print(f"{name}: {len(ready)} cases, score {r['score']:.3f}, flip {r['flip']['score']}, questions {r['questions']:.1f}, no answer {sum(done[c.id]['submitted'] is None for c in ready)}, "
           f"errors {sum('error' in done[c.id] for c in ready)}, answer tokens {np.mean([done[c.id].get('tokens', {}).get('answer', 0) for c in ready]):.0f}")
@@ -116,6 +171,9 @@ def main():
                        "no_answer": sum(done[c.id]["submitted"] is None for c in ready),
                        "server_errors": sum("error" in done[c.id] for c in ready), "answer_token_limit": 2500 if o.thinking else 300}
         out.write_text(json.dumps(saved, indent=1) + "\n", encoding="utf-8", newline="\n")
+    if info["paused"]:
+        print(f"paused for the battery with {len(ready)} of {len(chosen)} cases saved. Plug in and run the same command again")
+        sys.exit(3)
 
 
 if __name__ == "__main__":
