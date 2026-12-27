@@ -1,0 +1,298 @@
+{
+ "cases_timed_per_setting": 5,
+ "unit": "hours",
+ "models": {
+  "4b": {
+   "one-shot": {
+    "cases": 5,
+    "clock_seconds": 22.7,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 24.72,
+    "seconds_inside_each_case": [
+     9.3,
+     10.3,
+     11.2,
+     11.2,
+     2.5
+    ],
+    "answer_tokens_per_case": 23,
+    "server_errors": 0,
+    "no_answer": 0,
+    "typical_correction": 0.56,
+    "300_original_cases": [
+     0.1,
+     0.38
+    ],
+    "100_plain_cases": [
+     0.03,
+     0.12
+    ],
+    "40_original_cases": [
+     0.01,
+     0.05
+    ],
+    "40_plain_cases": [
+     0.01,
+     0.05
+    ]
+   },
+   "one-shot thinking": {
+    "cases": 5,
+    "clock_seconds": 271.8,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 24.2,
+    "seconds_inside_each_case": [
+     59.9,
+     147.3,
+     182.7,
+     266.6,
+     266.6
+    ],
+    "answer_tokens_per_case": 1731,
+    "server_errors": 0,
+    "no_answer": 2,
+    "typical_correction": 1.01,
+    "300_original_cases": [
+     3.85,
+     4.56
+    ],
+    "100_plain_cases": [
+     1.36,
+     1.62
+    ],
+    "40_original_cases": [
+     0.51,
+     0.61
+    ],
+    "40_plain_cases": [
+     0.55,
+     0.65
+    ]
+   },
+   "agent": {
+    "cases": 5,
+    "clock_seconds": 144.0,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 24.63,
+    "seconds_inside_each_case": [
+     56.0,
+     66.1,
+     70.6,
+     62.0,
+     138.7
+    ],
+    "answer_tokens_per_case": 406,
+    "server_errors": 0,
+    "no_answer": 0,
+    "typical_correction": 0.82,
+    "300_original_cases": [
+     1.35,
+     2.4
+    ],
+    "100_plain_cases": [
+     0.43,
+     0.77
+    ],
+    "40_original_cases": [
+     0.18,
+     0.32
+    ],
+    "40_plain_cases": [
+     0.17,
+     0.31
+    ]
+   },
+   "agent thinking": {
+    "cases": 5,
+    "clock_seconds": 855.7,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 22.78,
+    "seconds_inside_each_case": [
+     335.9,
+     564.4,
+     358.8,
+     766.0,
+     848.2
+    ],
+    "answer_tokens_per_case": 4942,
+    "server_errors": 0,
+    "no_answer": 0,
+    "typical_correction": 1.16,
+    "300_original_cases": [
+     11.97,
+     16.54
+    ],
+    "100_plain_cases": [
+     3.18,
+     4.4
+    ],
+    "40_original_cases": [
+     1.6,
+     2.21
+    ],
+    "40_plain_cases": [
+     1.27,
+     1.76
+    ]
+   }
+  },
+  "8b": {
+   "one-shot": {
+    "cases": 5,
+    "clock_seconds": 29.0,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 17.26,
+    "seconds_inside_each_case": [
+     11.4,
+     14.5,
+     14.9,
+     15.8,
+     5.8
+    ],
+    "answer_tokens_per_case": 31,
+    "server_errors": 0,
+    "no_answer": 0,
+    "typical_correction": 0.56,
+    "300_original_cases": [
+     0.15,
+     0.48
+    ],
+    "100_plain_cases": [
+     0.05,
+     0.15
+    ],
+    "40_original_cases": [
+     0.02,
+     0.06
+    ],
+    "40_plain_cases": [
+     0.02,
+     0.06
+    ]
+   },
+   "one-shot thinking": {
+    "cases": 5,
+    "clock_seconds": 736.9,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 17.21,
+    "seconds_inside_each_case": [
+     219.2,
+     219.8,
+     297.2,
+     685.3,
+     510.9
+    ],
+    "answer_tokens_per_case": 1517,
+    "server_errors": 0,
+    "no_answer": 1,
+    "typical_correction": 1.01,
+    "300_original_cases": [
+     8.05,
+     12.37
+    ],
+    "100_plain_cases": [
+     2.86,
+     4.39
+    ],
+    "40_original_cases": [
+     1.07,
+     1.65
+    ],
+    "40_plain_cases": [
+     1.14,
+     1.76
+    ]
+   },
+   "agent": {
+    "cases": 5,
+    "clock_seconds": 204.0,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 17.11,
+    "seconds_inside_each_case": [
+     128.7,
+     134.3,
+     140.7,
+     145.0,
+     67.5
+    ],
+    "answer_tokens_per_case": 368,
+    "server_errors": 0,
+    "no_answer": 0,
+    "typical_correction": 0.82,
+    "300_original_cases": [
+     2.11,
+     3.4
+    ],
+    "100_plain_cases": [
+     0.67,
+     1.09
+    ],
+    "40_original_cases": [
+     0.28,
+     0.45
+    ],
+    "40_plain_cases": [
+     0.27,
+     0.43
+    ]
+   },
+   "agent thinking": {
+    "cases": 5,
+    "clock_seconds": 2432.2,
+    "at_once": 4,
+    "power": [
+     "mains"
+    ],
+    "disk_free_gb": 17.22,
+    "seconds_inside_each_case": [
+     863.2,
+     1179.7,
+     1295.4,
+     2143.2,
+     1558.4
+    ],
+    "answer_tokens_per_case": 5013,
+    "server_errors": 0,
+    "no_answer": 0,
+    "typical_correction": 1.16,
+    "300_original_cases": [
+     29.33,
+     47.03
+    ],
+    "100_plain_cases": [
+     7.8,
+     12.5
+    ],
+    "40_original_cases": [
+     3.91,
+     6.27
+    ],
+    "40_plain_cases": [
+     3.12,
+     5.0
+    ]
+   }
+  }
+ }
+}
