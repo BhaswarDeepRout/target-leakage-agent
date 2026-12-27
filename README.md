@@ -17,6 +17,7 @@ The agent gets a table, a goal and a **prediction moment** ("on the day the loan
 
 - [results/RIVALS.md](results/RIVALS.md): scores with intervals, shortcut checks, and how big a lead locked test A can detect
 - [EXAMPLE_CASES.md](EXAMPLE_CASES.md): six full cases, three of each kind
+- [results/GPU_BUDGET.md](results/GPU_BUDGET.md): the training test on a Kaggle T4, and the time it says the training will need
 
 The rules for building cases, the data splits, the systems the agent must beat and the definition of success were written down before any result. They are in [DECISIONS.md](DECISIONS.md).
 

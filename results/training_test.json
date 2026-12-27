@@ -1,0 +1,185 @@
+{
+ "train": {
+  "mode": "train",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "gpu": "Tesla T4",
+  "gpu_memory_gb": 14.6,
+  "versions": {
+   "torch": "2.11.0+cu130",
+   "trl": "1.17.1",
+   "transformers": "5.27.1",
+   "peft": "0.22.0",
+   "accelerate": "1.16.0",
+   "datasets": "5.2.0"
+  },
+  "setup_seconds": 62,
+  "worked_examples": {
+   "steps": 30,
+   "batch": 4,
+   "seconds_per_step": 8.27,
+   "examples_per_minute": 29.0,
+   "peak_memory_gb": 6.55,
+   "losses": [
+    1.2721,
+    0.6818,
+    0.4842,
+    0.3584,
+    0.2624,
+    0.298,
+    0.2028,
+    0.1234,
+    0.176,
+    0.2096,
+    0.1606,
+    0.1486,
+    0.1397,
+    0.1102,
+    0.1,
+    0.1497,
+    0.0893,
+    0.1158,
+    0.0803,
+    0.1071,
+    0.0657,
+    0.0853,
+    0.0776,
+    0.0698,
+    0.0592,
+    0.0799,
+    0.0567,
+    0.0786,
+    0.0797,
+    0.0551
+   ],
+   "all_weights_finite": true
+  },
+  "total_seconds": 1987,
+  "score_sft": {
+   "cases": 20,
+   "seconds": 281,
+   "seconds_per_case": 14.0,
+   "tokens_written": 7461,
+   "score_original": 0.2833,
+   "score_plain": 0.2,
+   "no_answer": 0,
+   "sha256": "1ef2ee3700a60e0561cade65f97077dbc13457542cf9ec33fed40d7f6cf8314e"
+  },
+  "reinforcement": {
+   "steps": 4,
+   "cases_per_step": 2,
+   "tries_per_case": 4,
+   "seconds_of_each_step": [
+    146.53,
+    143.42,
+    139.95,
+    628.3
+   ],
+   "peak_memory_gb": 11.61,
+   "logs": [
+    {
+     "loss": -0.1616,
+     "grad_norm": 0.2217,
+     "completions/mean_length": 370.25,
+     "tools/call_frequency": 10.625,
+     "tools/failure_frequency": 0.0,
+     "rewards/reward/mean": 0.3475,
+     "reward": 0.3475,
+     "entropy": 0.1072
+    },
+    {
+     "loss": -0.0621,
+     "grad_norm": 0.3101,
+     "completions/mean_length": 358.875,
+     "tools/call_frequency": 12.0,
+     "tools/failure_frequency": 0.0,
+     "rewards/reward/mean": 0.0654,
+     "reward": 0.0654,
+     "entropy": 0.1827
+    },
+    {
+     "loss": -0.0043,
+     "grad_norm": 0.1388,
+     "completions/mean_length": 360.5,
+     "tools/call_frequency": 11.625,
+     "tools/failure_frequency": 0.0,
+     "rewards/reward/mean": 0.7775,
+     "reward": 0.7775,
+     "entropy": 0.0842
+    },
+    {
+     "loss": 0.2068,
+     "grad_norm": 0.1435,
+     "completions/mean_length": 729.625,
+     "tools/call_frequency": 12.125,
+     "tools/failure_frequency": 0.0,
+     "rewards/reward/mean": 0.42,
+     "reward": 0.42,
+     "entropy": 0.1032
+    }
+   ],
+   "all_weights_finite": true
+  },
+  "score_grpo": {
+   "cases": 20,
+   "seconds": 277,
+   "seconds_per_case": 13.9,
+   "tokens_written": 7688,
+   "score_original": 0.3305,
+   "score_plain": 0.2,
+   "no_answer": 0,
+   "sha256": "d5d8f6c9510f9013eaa8ae955c7ebfdfe53a33d7f7d969e9ffe72e12e7c1e5b9"
+  }
+ },
+ "reload": {
+  "mode": "reload",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "gpu": "Tesla T4",
+  "gpu_memory_gb": 14.6,
+  "versions": {
+   "torch": "2.11.0+cu130",
+   "trl": "1.17.1",
+   "transformers": "5.27.1",
+   "peft": "0.22.0",
+   "accelerate": "1.16.0",
+   "datasets": "5.2.0"
+  },
+  "setup_seconds": 61,
+  "score_sft": {
+   "cases": 20,
+   "seconds": 271,
+   "seconds_per_case": 13.5,
+   "tokens_written": 7461,
+   "score_original": 0.2833,
+   "score_plain": 0.2,
+   "no_answer": 0,
+   "sha256": "1ef2ee3700a60e0561cade65f97077dbc13457542cf9ec33fed40d7f6cf8314e"
+  },
+  "total_seconds": 638,
+  "score_grpo": {
+   "cases": 20,
+   "seconds": 271,
+   "seconds_per_case": 13.5,
+   "tokens_written": 7688,
+   "score_original": 0.3305,
+   "score_plain": 0.2,
+   "no_answer": 0,
+   "sha256": "d5d8f6c9510f9013eaa8ae955c7ebfdfe53a33d7f7d969e9ffe72e12e7c1e5b9"
+  }
+ },
+ "reload_check": {
+  "sft": {
+   "cases": 20,
+   "cases_with_identical_words": 20,
+   "cases_with_the_same_answer": 20,
+   "identical": true
+  },
+  "grpo": {
+   "cases": 20,
+   "cases_with_identical_words": 20,
+   "cases_with_the_same_answer": 20,
+   "identical": true
+  }
+ }
+}

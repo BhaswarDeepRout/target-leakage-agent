@@ -111,3 +111,14 @@ def test_worked_examples_reach_the_right_answer(plain):
         messages = example(case, pack(case))
         last = [t["function"] for m in messages for t in m.get("tool_calls", [])][-1]
         assert last["name"] == "submit" and set(last["arguments"]["columns"]) == case.answer
+
+
+def test_saved_models_gave_identical_answers_in_a_new_session():
+    saved = json.loads((ROOT / "results/training_test.json").read_text("utf-8"))
+    for name in ("sft", "grpo"):
+        assert saved["reload_check"][name]["identical"] and saved["train"][f"score_{name}"]["sha256"] == saved["reload"][f"score_{name}"]["sha256"]
+    assert saved["train"]["score_sft"]["sha256"] != saved["train"]["score_grpo"]["sha256"]
+
+
+def test_no_stop_condition_was_met():
+    assert json.loads((ROOT / "results/stop_conditions.json").read_text("utf-8"))["stop"] is False
