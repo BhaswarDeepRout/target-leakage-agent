@@ -16,6 +16,7 @@ Best rival: **meaning matcher**, 0.672 (0.59 to 0.76). Flagging nothing scores 0
 | agent | Qwen3-8B (4-bit) | 300 | 0.331 | 0.29 to 0.38 | 2.0% (6) | -0.341 (-0.43 to -0.25) | +0.143 (+0.11 to +0.18) |
 | one-shot thinking | Qwen3-1.7B (8-bit) | 40 | 0.284 | 0.17 to 0.41 | 10.0% (4) | -0.464 (-0.70 to -0.26) | - |
 | one-shot thinking | Qwen3-4B (4-bit) | 40 | 0.380 | 0.25 to 0.51 | 15.0% (6) | -0.368 (-0.56 to -0.17) | +0.096 (+0.02 to +0.19) |
+| one-shot thinking | Qwen3-8B (4-bit) | 40 | 0.335 | 0.18 to 0.46 | 17.5% (7) | -0.413 (-0.65 to -0.20) | +0.051 (-0.05 to +0.14) |
 
 ### Score by table
 
@@ -29,6 +30,7 @@ Best rival: **meaning matcher**, 0.672 (0.59 to 0.76). Flagging nothing scores 0
 | agent | Qwen3-8B (4-bit) | 0.35 | 0.33 | 0.31 | 0.25 | 0.41 |
 | one-shot thinking | Qwen3-1.7B (8-bit) | 0.16 | 0.19 | 0.38 | 0.17 | 0.50 |
 | one-shot thinking | Qwen3-4B (4-bit) | 0.40 | 0.34 | 0.54 | 0.12 | 0.53 |
+| one-shot thinking | Qwen3-8B (4-bit) | 0.39 | 0.08 | 0.36 | 0.25 | 0.55 |
 | rival | meaning matcher | 0.78 | 0.59 | 0.80 | 0.57 | 0.61 |
 | rival | flag nothing | 0.32 | 0.28 | 0.27 | 0.30 | 0.28 |
 
@@ -44,6 +46,7 @@ Best rival: **meaning matcher**, 0.672 (0.59 to 0.76). Flagging nothing scores 0
 | agent | Qwen3-8B (4-bit) | 0.14 | 0.79 | 16% | 6% | 5% | 11.2 | 4 |
 | one-shot thinking | Qwen3-1.7B (8-bit) | 0.42 | 0.00 | 46% | 16% | - | 0.0 | 0 |
 | one-shot thinking | Qwen3-4B (4-bit) | 0.45 | 0.23 | 47% | 15% | - | 0.0 | 0 |
+| one-shot thinking | Qwen3-8B (4-bit) | 0.50 | 0.00 | 54% | 15% | - | 0.0 | 0 |
 
 ## Plain cases
 
@@ -59,6 +62,7 @@ Best rival: **rules**, 0.540 (0.35 to 0.78). Flagging nothing scores 0.280.
 | agent | Qwen3-8B (4-bit) | 100 | 0.280 | 0.21 to 0.36 | 0.0% (0) | -0.260 (-0.54 to -0.03) | +0.015 (-0.02 to +0.06) |
 | one-shot thinking | Qwen3-1.7B (8-bit) | 100 | 0.499 | 0.35 to 0.68 | 7.0% (7) | -0.042 (-0.12 to +0.05) | - |
 | one-shot thinking | Qwen3-4B (4-bit) | 100 | 0.657 | 0.42 to 0.89 | 20.0% (20) | +0.117 (-0.01 to +0.28) | +0.158 (+0.02 to +0.35) |
+| one-shot thinking | Qwen3-8B (4-bit) | 100 | 0.777 | 0.62 to 0.94 | 7.0% (7) | +0.237 (+0.08 to +0.40) | +0.279 (+0.15 to +0.42) |
 
 ### Score by table
 
@@ -72,6 +76,7 @@ Best rival: **rules**, 0.540 (0.35 to 0.78). Flagging nothing scores 0.280.
 | agent | Qwen3-8B (4-bit) | 0.25 | 0.15 | 0.25 | 0.35 | 0.40 |
 | one-shot thinking | Qwen3-1.7B (8-bit) | 0.83 | 0.49 | 0.28 | 0.49 | 0.40 |
 | one-shot thinking | Qwen3-4B (4-bit) | 1.00 | 1.00 | 0.39 | 0.45 | 0.45 |
+| one-shot thinking | Qwen3-8B (4-bit) | 1.00 | 1.00 | 0.70 | 0.65 | 0.54 |
 | rival | rules | 1.00 | 0.57 | 0.28 | 0.35 | 0.50 |
 | rival | flag nothing | 0.25 | 0.15 | 0.25 | 0.35 | 0.40 |
 
@@ -87,3 +92,4 @@ Best rival: **rules**, 0.540 (0.35 to 0.78). Flagging nothing scores 0.280.
 | agent | Qwen3-8B (4-bit) | 0.00 | 1.00 | 0% | 0% | 0% | 11.7 | 0 |
 | one-shot thinking | Qwen3-1.7B (8-bit) | 0.30 | 1.00 | 26% | 1% | 0% | 0.0 | 0 |
 | one-shot thinking | Qwen3-4B (4-bit) | 0.62 | 0.75 | 55% | 4% | 41% | 0.0 | 0 |
+| one-shot thinking | Qwen3-8B (4-bit) | 0.72 | 0.93 | 70% | 1% | 24% | 0.0 | 0 |

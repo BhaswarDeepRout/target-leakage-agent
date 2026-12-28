@@ -2181,6 +2181,129 @@
     "no_answer": 6,
     "server_errors": 4,
     "answer_token_limit": 300
+   },
+   "one-shot thinking": {
+    "cases": 40,
+    "score": 0.3352380952380952,
+    "by_table": {
+     "animal_shelter": 0.39319727891156464,
+     "uk_collisions": 0.5499999999999999,
+     "online_shoppers": 0.3592592592592593,
+     "garment_teams": 0.08333333333333333,
+     "rail_crossings": 0.2523809523809524
+    },
+    "score_when_there_is_a_leak": 0.49664902998236327,
+    "score_when_there_is_none": 0.0,
+    "leaks_found": 0.543859649122807,
+    "honest_accused": 0.1531791907514451,
+    "questions": 0.0,
+    "flip": {
+     "score": 0.0,
+     "columns": 3,
+     "tables": 1
+    },
+    "flip_planted": {
+     "score": 0.0,
+     "columns": 3,
+     "tables": 1
+    },
+    "flip_original": {
+     "score": null,
+     "columns": 0,
+     "tables": 0
+    },
+    "flip_by_table": {
+     "online_shoppers": 0.0
+    },
+    "leaks_found_by_kind": {
+     "blank pattern": {
+      "found": 0.5,
+      "columns": 4
+     },
+     "copy": {
+      "found": 0.0,
+      "columns": 2
+     },
+     "hindsight wording": {
+      "found": 0.0,
+      "columns": 1
+     },
+     "id order": {
+      "found": 0.0,
+      "columns": 5
+     },
+     "late field": {
+      "found": 0.6363636363636364,
+      "columns": 33
+     },
+     "original": {
+      "found": 0.6666666666666666,
+      "columns": 12
+     }
+    },
+    "case_scores": {
+     "dev-v1-animal_shelter-p18-early": 0.2857142857142857,
+     "dev-v1-uk_collisions-s11": 0.6666666666666666,
+     "dev-v1-online_shoppers-p4-early": 0.0,
+     "dev-v1-garment_teams-s16": 0.5,
+     "dev-v1-uk_collisions-p13-early": 0.6666666666666666,
+     "dev-v1-animal_shelter-p0-early": 0.6666666666666666,
+     "dev-v1-garment_teams-s7": 0.0,
+     "dev-v1-uk_collisions-p16-early": 1.0,
+     "dev-v1-rail_crossings-p15-early": 0.8571428571428571,
+     "dev-v1-animal_shelter-p2-late": 0.0,
+     "dev-v1-online_shoppers-s8": 1.0,
+     "dev-v1-online_shoppers-p10-early": 0.6666666666666666,
+     "dev-v1-rail_crossings-s13": 0.0,
+     "dev-v1-garment_teams-p5-early": 0.0,
+     "dev-v1-online_shoppers-p6-early": 0.5,
+     "dev-v1-online_shoppers-p14-early": 0.6666666666666666,
+     "dev-v1-uk_collisions-p18-late": 0.0,
+     "dev-v1-rail_crossings-p14-late": 0.3333333333333333,
+     "dev-v1-uk_collisions-p7-late": 0.0,
+     "dev-v1-animal_shelter-s1": 0.8,
+     "dev-v1-online_shoppers-p14-late": 0.0,
+     "dev-v1-online_shoppers-s2": 0.0,
+     "dev-v1-uk_collisions-s14": 1.0,
+     "dev-v1-rail_crossings-p12-late": 0.0,
+     "dev-v1-online_shoppers-p15-early": 0.4,
+     "dev-v1-rail_crossings-s9": 0.6666666666666666,
+     "dev-v1-animal_shelter-p15-late": 1.0,
+     "dev-v1-rail_crossings-p2-late": 0.0,
+     "dev-v1-uk_collisions-s2": 0.4,
+     "dev-v1-online_shoppers-p17-late": 0.0,
+     "dev-v1-garment_teams-p7-late": 0.0,
+     "dev-v1-animal_shelter-p19-late": 0.0,
+     "dev-v1-rail_crossings-p19-early": 0.6666666666666666,
+     "dev-v1-rail_crossings-p13-early": 0.0,
+     "dev-v1-uk_collisions-s6": 0.6666666666666666,
+     "dev-v1-rail_crossings-p17-late": 0.0,
+     "dev-v1-rail_crossings-p7-late": 0.0,
+     "dev-v1-animal_shelter-s7": 0.0,
+     "dev-v1-garment_teams-s19": 0.0,
+     "dev-v1-garment_teams-s6": 0.0
+    },
+    "interval": [
+     0.18476190476190474,
+     0.4591156462585033
+    ],
+    "flip_interval": [
+     0.0,
+     0.0
+    ],
+    "versions": {
+     "model": "Qwen/Qwen3-8B-GGUF",
+     "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+     "file": "Qwen3-8B-Q4_K_M.gguf",
+     "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+     "llama.cpp": "b13721 (Vulkan)",
+     "temperature": 0
+    },
+    "sample": true,
+    "malformed_calls": 0.0,
+    "no_answer": 7,
+    "server_errors": 0,
+    "answer_token_limit": 2500
    }
   },
   "plain": {
@@ -2519,6 +2642,174 @@
     "no_answer": 0,
     "server_errors": 0,
     "answer_token_limit": 300
+   },
+   "one-shot thinking": {
+    "cases": 100,
+    "score": 0.7773131313131313,
+    "by_table": {
+     "uk_collisions": 0.5416666666666666,
+     "garment_teams": 1.0,
+     "animal_shelter": 1.0,
+     "online_shoppers": 0.6954545454545455,
+     "rail_crossings": 0.6494444444444445
+    },
+    "score_when_there_is_a_leak": 0.7184904601571268,
+    "score_when_there_is_none": 0.9285714285714286,
+    "leaks_found": 0.6985645933014354,
+    "honest_accused": 0.005411255411255411,
+    "questions": 0.0,
+    "flip": {
+     "score": 0.23529411764705882,
+     "columns": 17,
+     "tables": 2
+    },
+    "flip_planted": {
+     "score": null,
+     "columns": 0,
+     "tables": 0
+    },
+    "flip_original": {
+     "score": 0.23529411764705882,
+     "columns": 17,
+     "tables": 2
+    },
+    "flip_by_table": {
+     "uk_collisions": 0.5,
+     "rail_crossings": 0.0
+    },
+    "leaks_found_by_kind": {
+     "original": {
+      "found": 0.7085427135678392,
+      "columns": 199
+     },
+     "outcome column": {
+      "found": 0.5,
+      "columns": 10
+     }
+    },
+    "case_scores": {
+     "plain-dev-v1-uk_collisions-s1": 0.0,
+     "plain-dev-v1-garment_teams-s16": 1.0,
+     "plain-dev-v1-garment_teams-s0": 1.0,
+     "plain-dev-v1-animal_shelter-s5": 1.0,
+     "plain-dev-v1-uk_collisions-p9-late": 0.0,
+     "plain-dev-v1-animal_shelter-s16": 1.0,
+     "plain-dev-v1-uk_collisions-s10": 0.0,
+     "plain-dev-v1-online_shoppers-s12": 0.0,
+     "plain-dev-v1-rail_crossings-p9-early": 0.0,
+     "plain-dev-v1-uk_collisions-s7": 1.0,
+     "plain-dev-v1-uk_collisions-s2": 1.0,
+     "plain-dev-v1-animal_shelter-s13": 1.0,
+     "plain-dev-v1-uk_collisions-p0-late": 1.0,
+     "plain-dev-v1-garment_teams-s17": 1.0,
+     "plain-dev-v1-animal_shelter-s11": 1.0,
+     "plain-dev-v1-animal_shelter-s10": 1.0,
+     "plain-dev-v1-rail_crossings-s11": 0.8,
+     "plain-dev-v1-animal_shelter-s8": 1.0,
+     "plain-dev-v1-garment_teams-s7": 1.0,
+     "plain-dev-v1-animal_shelter-s9": 1.0,
+     "plain-dev-v1-uk_collisions-p12-late": 1.0,
+     "plain-dev-v1-garment_teams-s3": 1.0,
+     "plain-dev-v1-garment_teams-s2": 1.0,
+     "plain-dev-v1-animal_shelter-s19": 1.0,
+     "plain-dev-v1-online_shoppers-s10": 1.0,
+     "plain-dev-v1-uk_collisions-s13": 1.0,
+     "plain-dev-v1-uk_collisions-p3-late": 1.0,
+     "plain-dev-v1-online_shoppers-s4": 1.0,
+     "plain-dev-v1-rail_crossings-s8": 1.0,
+     "plain-dev-v1-animal_shelter-s4": 1.0,
+     "plain-dev-v1-garment_teams-s5": 1.0,
+     "plain-dev-v1-rail_crossings-s7": 0.8,
+     "plain-dev-v1-garment_teams-s14": 1.0,
+     "plain-dev-v1-garment_teams-s19": 1.0,
+     "plain-dev-v1-rail_crossings-p3-early": 0.0,
+     "plain-dev-v1-online_shoppers-s17": 1.0,
+     "plain-dev-v1-rail_crossings-p3-late": 1.0,
+     "plain-dev-v1-online_shoppers-s2": 0.0,
+     "plain-dev-v1-rail_crossings-s4": 1.0,
+     "plain-dev-v1-animal_shelter-s15": 1.0,
+     "plain-dev-v1-garment_teams-s10": 1.0,
+     "plain-dev-v1-animal_shelter-s2": 1.0,
+     "plain-dev-v1-garment_teams-s15": 1.0,
+     "plain-dev-v1-uk_collisions-s4": 0.0,
+     "plain-dev-v1-online_shoppers-s3": 1.0,
+     "plain-dev-v1-animal_shelter-s17": 1.0,
+     "plain-dev-v1-rail_crossings-s10": 0.8888888888888888,
+     "plain-dev-v1-garment_teams-s8": 1.0,
+     "plain-dev-v1-uk_collisions-s5": 0.6666666666666666,
+     "plain-dev-v1-animal_shelter-s18": 1.0,
+     "plain-dev-v1-uk_collisions-p0-early": 0.0,
+     "plain-dev-v1-animal_shelter-s3": 1.0,
+     "plain-dev-v1-animal_shelter-s1": 1.0,
+     "plain-dev-v1-online_shoppers-s15": 1.0,
+     "plain-dev-v1-online_shoppers-s13": 0.0,
+     "plain-dev-v1-garment_teams-s4": 1.0,
+     "plain-dev-v1-rail_crossings-p6-early": 0.0,
+     "plain-dev-v1-garment_teams-s1": 1.0,
+     "plain-dev-v1-online_shoppers-s7": 0.0,
+     "plain-dev-v1-animal_shelter-s0": 1.0,
+     "plain-dev-v1-rail_crossings-p0-early": 0.6666666666666666,
+     "plain-dev-v1-animal_shelter-s6": 1.0,
+     "plain-dev-v1-rail_crossings-s1": 1.0,
+     "plain-dev-v1-rail_crossings-s5": 1.0,
+     "plain-dev-v1-online_shoppers-s5": 0.0,
+     "plain-dev-v1-uk_collisions-p3-early": 0.5,
+     "plain-dev-v1-garment_teams-s6": 1.0,
+     "plain-dev-v1-online_shoppers-s11": 1.0,
+     "plain-dev-v1-online_shoppers-s9": 1.0,
+     "plain-dev-v1-uk_collisions-s8": 0.0,
+     "plain-dev-v1-uk_collisions-p9-early": 1.0,
+     "plain-dev-v1-uk_collisions-s14": 1.0,
+     "plain-dev-v1-online_shoppers-s0": 0.9090909090909091,
+     "plain-dev-v1-rail_crossings-p0-late": 0.6666666666666666,
+     "plain-dev-v1-animal_shelter-s12": 1.0,
+     "plain-dev-v1-garment_teams-s12": 1.0,
+     "plain-dev-v1-uk_collisions-p12-early": 0.6666666666666666,
+     "plain-dev-v1-online_shoppers-s6": 1.0,
+     "plain-dev-v1-online_shoppers-s18": 1.0,
+     "plain-dev-v1-animal_shelter-s14": 1.0,
+     "plain-dev-v1-rail_crossings-p9-late": 1.0,
+     "plain-dev-v1-garment_teams-s18": 1.0,
+     "plain-dev-v1-uk_collisions-p6-early": 0.0,
+     "plain-dev-v1-garment_teams-s11": 1.0,
+     "plain-dev-v1-uk_collisions-p6-late": 1.0,
+     "plain-dev-v1-online_shoppers-s8": 1.0,
+     "plain-dev-v1-rail_crossings-p12-late": 1.0,
+     "plain-dev-v1-rail_crossings-p12-early": 0.0,
+     "plain-dev-v1-animal_shelter-s7": 1.0,
+     "plain-dev-v1-rail_crossings-s2": 0.6666666666666666,
+     "plain-dev-v1-rail_crossings-p6-late": 1.0,
+     "plain-dev-v1-rail_crossings-s13": 0.0,
+     "plain-dev-v1-online_shoppers-s19": 1.0,
+     "plain-dev-v1-online_shoppers-s14": 0.0,
+     "plain-dev-v1-garment_teams-s9": 1.0,
+     "plain-dev-v1-online_shoppers-s1": 1.0,
+     "plain-dev-v1-online_shoppers-s16": 1.0,
+     "plain-dev-v1-garment_teams-s13": 1.0,
+     "plain-dev-v1-rail_crossings-s14": 0.5,
+     "plain-dev-v1-uk_collisions-s11": 0.0
+    },
+    "interval": [
+     0.6155353535353536,
+     0.9390909090909091
+    ],
+    "flip_interval": [
+     0.0,
+     0.5
+    ],
+    "versions": {
+     "model": "Qwen/Qwen3-8B-GGUF",
+     "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+     "file": "Qwen3-8B-Q4_K_M.gguf",
+     "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+     "llama.cpp": "b13721 (Vulkan)",
+     "temperature": 0
+    },
+    "sample": false,
+    "malformed_calls": 0.0,
+    "no_answer": 7,
+    "server_errors": 0,
+    "answer_token_limit": 2500
    }
   }
  }
