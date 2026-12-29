@@ -117,3 +117,31 @@ The other 60 plain cases, on 3 tables. With so few tables the intervals say litt
 | rival | rules | 0.376 | 0.28 to 0.50 | - | -0.020 (-0.03 to +0.00) |
 | rival | scan | 0.396 | 0.31 to 0.53 | +0.020 (+0.00 to +0.03) | - |
 | rival | flag nothing | 0.333 | 0.25 to 0.40 | -0.043 (-0.10 to +0.00) | -0.063 (-0.12 to +0.00) |
+
+## Diagnosis: one shot with all evidence
+
+The model gets the goal and what five tools answer for every column, with thinking on, on 40 original cases. This setting was added after the results above were seen. It is for diagnosis only. On these cases meaning matcher scores 0.748 and flagging nothing scores 0.325.
+
+| Model | Evidence | Score | 95% interval | No answer | Honest accused | Difference from the best rival | Difference from names and notes only |
+|---|---|---|---|---|---|---|---|
+| Qwen3-4B (4-bit) | names and notes | 0.380 | 0.25 to 0.51 | 15.0% (6) | 15% | -0.368 (-0.56 to -0.17) | - |
+| Qwen3-4B (4-bit) | all evidence | 0.350 | 0.26 to 0.47 | 37.5% (15) | 9% | -0.398 (-0.48 to -0.32) | -0.030 (-0.17 to +0.10) |
+
+### Leaks found by kind
+
+| Kind | Columns | Qwen3-4B, names and notes | Qwen3-4B, all evidence |
+|---|---|---|---|
+| blank pattern | 4 | 25% | 0% |
+| copy | 2 | 0% | 0% |
+| hindsight wording | 1 | 100% | 100% |
+| id order | 5 | 0% | 0% |
+| late field | 33 | 58% | 70% |
+| original | 12 | 50% | 25% |
+| **all** | 57 | 47% | 47% |
+
+### Score by table
+
+| Model | Evidence | animal_shelter | garment_teams | online_shoppers | rail_crossings | uk_collisions |
+|---|---|---|---|---|---|---|
+| Qwen3-4B (4-bit) | names and notes | 0.40 | 0.34 | 0.54 | 0.12 | 0.53 |
+| Qwen3-4B (4-bit) | all evidence | 0.55 | 0.39 | 0.41 | 0.20 | 0.26 |
