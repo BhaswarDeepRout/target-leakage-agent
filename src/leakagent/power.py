@@ -1,4 +1,7 @@
-"""Stop long laptop work before the battery runs out, and notice when the laptop slept."""
+"""Stop long laptop work before the battery runs out, and notice when the laptop slept.
+
+The limits hold on mains too: a weak charger can lose more than it gains while the graphics
+chip works, so being plugged in does not mean that the battery is safe."""
 
 import ctypes
 import threading
@@ -39,9 +42,9 @@ class Guard:
             self.last = now
             unplugged, self.percent = self.read()
             self.power.add("battery" if unplugged else "mains")
-            self.low = unplugged and self.percent <= WIND_DOWN_AT
+            self.low = self.percent <= WIND_DOWN_AT
             self.was_low |= self.low
-            self.empty |= unplugged and self.percent <= STOP_AT
+            self.empty |= self.percent <= STOP_AT
             if self.stopped and not before:
                 self.on_stop()
             return not self.stopped

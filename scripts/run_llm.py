@@ -11,8 +11,8 @@ where it left off. `--thinking` lets the model think before it answers. `--model
 larger model, for reference only: its scores go to results/llm_larger.json. The time each
 run took is added to LEAKDATA/llm/runs/timing.jsonl.
 
-On battery power no new case starts at 25% or below, and everything stops at 20% with exit
-code 3. Run the same command again to go on. If the laptop slept or hibernated, the cases
+No new case starts at 25% battery or below, and everything stops at 20% with exit code 3,
+also when plugged in. Run the same command again to go on. If the laptop slept or hibernated, the cases
 that were running are run again with a fresh server.
 """
 
@@ -173,7 +173,7 @@ def main():
                        "server_errors": sum("error" in done[c.id] for c in ready), "answer_token_limit": 2500 if o.thinking else 300}
         out.write_text(json.dumps(saved, indent=1) + "\n", encoding="utf-8", newline="\n")
     if info["paused"]:
-        print(f"paused for the battery with {len(ready)} of {len(chosen)} cases saved. Plug in and run the same command again")
+        print(f"paused for the battery with {len(ready)} of {len(chosen)} cases saved. Charge above 25% and run the same command again")
         sys.exit(3)
 
 

@@ -21,9 +21,9 @@ SAFE = 32 * 2**20  # written to disk for certain every 32 MiB; at most this much
 
 
 def pause():
-    unplugged, percent = battery()
-    if unplugged and percent <= STOP_AT:
-        print(f"paused: battery at {percent}%. Plug in and run this again")
+    _, percent = battery()
+    if percent <= STOP_AT:
+        print(f"paused: battery at {percent}%. Charge it and run this again")
         sys.exit(3)
     if free() < KEEP_FREE + SAFE:
         print("stopped: free disk is close to 5 GiB")

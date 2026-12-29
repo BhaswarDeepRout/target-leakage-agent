@@ -45,7 +45,7 @@ def test_windows_reports_the_battery():
     assert isinstance(unplugged, bool) and 0 <= percent <= 100
 
 
-@pytest.mark.parametrize("unplugged, percent, starts, goes_on", [(True, 26, True, True), (True, 25, False, True), (True, 21, False, True), (True, 20, False, False), (False, 10, True, True)])
+@pytest.mark.parametrize("unplugged, percent, starts, goes_on", [(True, 26, True, True), (True, 25, False, True), (True, 21, False, True), (True, 20, False, False), (False, 26, True, True), (False, 25, False, True), (False, 20, False, False)])
 def test_limits(unplugged, percent, starts, goes_on):
     guard = Laptop(unplugged, percent).guard()
     assert (guard.may_start(), guard.check()) == (starts, goes_on)
@@ -72,6 +72,17 @@ def test_at_20_percent_the_server_stops_and_the_rest_runs_later(tmp_path):
     assert info["paused"] and not laptop.servers[-1].alive and "5" not in done
     assert set(read_runs(path)) == set(done)
     assert all("error" not in r for r in done.values())
+
+
+def test_a_weak_charger_does_not_switch_the_limit_off(tmp_path):
+    laptop = Laptop(False, 60)
+
+    def play(case):
+        laptop.percent -= 10
+        return answer(case)
+
+    done, info = laptop.run(play, tmp_path / "a.jsonl")
+    assert info["paused"] and 0 < len(done) < 12 and info["power"] == {"mains"}
 
 
 def test_nothing_starts_on_a_low_battery(tmp_path):
@@ -110,14 +121,14 @@ def test_a_line_cut_off_by_a_power_loss_is_dropped(tmp_path):
     assert path.read_text("utf-8").endswith("}\n")
 
 
-def test_plugging_in_during_the_wind_down_goes_on_with_the_rest(tmp_path):
+def test_charging_during_the_wind_down_goes_on_with_the_rest(tmp_path):
     laptop, skipped = Laptop(True, 60), threading.Event()
 
     def play(case):
         if case.id == "0":
             laptop.percent = 24
             skipped.wait(0.3)  # the others are turned away meanwhile
-            laptop.unplugged = False
+            laptop.unplugged, laptop.percent = False, 40
         return answer(case)
 
     done, info = laptop.run(play, tmp_path / "a.jsonl")
