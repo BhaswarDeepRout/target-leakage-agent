@@ -126,18 +126,20 @@ The model gets the goal and what five tools answer for every column, with thinki
 |---|---|---|---|---|---|---|---|
 | Qwen3-4B (4-bit) | names and notes | 0.380 | 0.25 to 0.51 | 15.0% (6) | 15% | -0.368 (-0.56 to -0.17) | - |
 | Qwen3-4B (4-bit) | all evidence | 0.350 | 0.26 to 0.47 | 37.5% (15) | 9% | -0.398 (-0.48 to -0.32) | -0.030 (-0.17 to +0.10) |
+| Qwen3-8B (4-bit) | names and notes | 0.335 | 0.18 to 0.46 | 17.5% (7) | 15% | -0.413 (-0.65 to -0.20) | - |
+| Qwen3-8B (4-bit) | all evidence | 0.416 | 0.28 to 0.55 | 27.5% (11) | 8% | -0.332 (-0.56 to -0.14) | +0.080 (-0.04 to +0.21) |
 
 ### Leaks found by kind
 
-| Kind | Columns | Qwen3-4B, names and notes | Qwen3-4B, all evidence |
-|---|---|---|---|
-| blank pattern | 4 | 25% | 0% |
-| copy | 2 | 0% | 0% |
-| hindsight wording | 1 | 100% | 100% |
-| id order | 5 | 0% | 0% |
-| late field | 33 | 58% | 70% |
-| original | 12 | 50% | 25% |
-| **all** | 57 | 47% | 47% |
+| Kind | Columns | Qwen3-4B, names and notes | Qwen3-4B, all evidence | Qwen3-8B, names and notes | Qwen3-8B, all evidence |
+|---|---|---|---|---|---|
+| blank pattern | 4 | 25% | 0% | 50% | 25% |
+| copy | 2 | 0% | 0% | 0% | 0% |
+| hindsight wording | 1 | 100% | 100% | 0% | 0% |
+| id order | 5 | 0% | 0% | 0% | 0% |
+| late field | 33 | 58% | 70% | 64% | 64% |
+| original | 12 | 50% | 25% | 67% | 58% |
+| **all** | 57 | 47% | 47% | 54% | 51% |
 
 ### Score by table
 
@@ -145,3 +147,5 @@ The model gets the goal and what five tools answer for every column, with thinki
 |---|---|---|---|---|---|---|
 | Qwen3-4B (4-bit) | names and notes | 0.40 | 0.34 | 0.54 | 0.12 | 0.53 |
 | Qwen3-4B (4-bit) | all evidence | 0.55 | 0.39 | 0.41 | 0.20 | 0.26 |
+| Qwen3-8B (4-bit) | names and notes | 0.39 | 0.08 | 0.36 | 0.25 | 0.55 |
+| Qwen3-8B (4-bit) | all evidence | 0.43 | 0.22 | 0.69 | 0.27 | 0.43 |

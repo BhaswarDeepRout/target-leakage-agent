@@ -2427,6 +2427,129 @@
     "no_answer": 7,
     "server_errors": 0,
     "answer_token_limit": 2500
+   },
+   "all-evidence thinking": {
+    "cases": 40,
+    "score": 0.41571428571428565,
+    "by_table": {
+     "animal_shelter": 0.42857142857142855,
+     "uk_collisions": 0.4297619047619048,
+     "online_shoppers": 0.6878306878306878,
+     "garment_teams": 0.2222222222222222,
+     "rail_crossings": 0.26666666666666666
+    },
+    "score_when_there_is_a_leak": 0.5047619047619049,
+    "score_when_there_is_none": 0.23076923076923078,
+    "leaks_found": 0.5087719298245614,
+    "honest_accused": 0.0838150289017341,
+    "questions": 0.0,
+    "flip": {
+     "score": 0.6666666666666666,
+     "columns": 3,
+     "tables": 1
+    },
+    "flip_planted": {
+     "score": 0.6666666666666666,
+     "columns": 3,
+     "tables": 1
+    },
+    "flip_original": {
+     "score": null,
+     "columns": 0,
+     "tables": 0
+    },
+    "flip_by_table": {
+     "online_shoppers": 0.6666666666666666
+    },
+    "leaks_found_by_kind": {
+     "blank pattern": {
+      "found": 0.25,
+      "columns": 4
+     },
+     "copy": {
+      "found": 0.0,
+      "columns": 2
+     },
+     "hindsight wording": {
+      "found": 0.0,
+      "columns": 1
+     },
+     "id order": {
+      "found": 0.0,
+      "columns": 5
+     },
+     "late field": {
+      "found": 0.6363636363636364,
+      "columns": 33
+     },
+     "original": {
+      "found": 0.5833333333333334,
+      "columns": 12
+     }
+    },
+    "case_scores": {
+     "dev-v1-animal_shelter-p18-early": 1.0,
+     "dev-v1-uk_collisions-s11": 0.5714285714285714,
+     "dev-v1-online_shoppers-p4-early": 1.0,
+     "dev-v1-garment_teams-s16": 0.3333333333333333,
+     "dev-v1-uk_collisions-p13-early": 0.6666666666666666,
+     "dev-v1-animal_shelter-p0-early": 1.0,
+     "dev-v1-garment_teams-s7": 0.0,
+     "dev-v1-uk_collisions-p16-early": 1.0,
+     "dev-v1-rail_crossings-p15-early": 0.0,
+     "dev-v1-animal_shelter-p2-late": 0.0,
+     "dev-v1-online_shoppers-s8": 1.0,
+     "dev-v1-online_shoppers-p10-early": 1.0,
+     "dev-v1-rail_crossings-s13": 0.0,
+     "dev-v1-garment_teams-p5-early": 0.0,
+     "dev-v1-online_shoppers-p6-early": 0.0,
+     "dev-v1-online_shoppers-p14-early": 0.8571428571428571,
+     "dev-v1-uk_collisions-p18-late": 0.0,
+     "dev-v1-rail_crossings-p14-late": 0.0,
+     "dev-v1-uk_collisions-p7-late": 0.0,
+     "dev-v1-animal_shelter-s1": 0.0,
+     "dev-v1-online_shoppers-p14-late": 0.6666666666666666,
+     "dev-v1-online_shoppers-s2": 0.0,
+     "dev-v1-uk_collisions-s14": 0.0,
+     "dev-v1-rail_crossings-p12-late": 0.0,
+     "dev-v1-online_shoppers-p15-early": 0.6666666666666666,
+     "dev-v1-rail_crossings-s9": 0.6666666666666666,
+     "dev-v1-animal_shelter-p15-late": 1.0,
+     "dev-v1-rail_crossings-p2-late": 0.0,
+     "dev-v1-uk_collisions-s2": 0.8,
+     "dev-v1-online_shoppers-p17-late": 1.0,
+     "dev-v1-garment_teams-p7-late": 1.0,
+     "dev-v1-animal_shelter-p19-late": 0.0,
+     "dev-v1-rail_crossings-p19-early": 0.0,
+     "dev-v1-rail_crossings-p13-early": 1.0,
+     "dev-v1-uk_collisions-s6": 0.4,
+     "dev-v1-rail_crossings-p17-late": 0.0,
+     "dev-v1-rail_crossings-p7-late": 1.0,
+     "dev-v1-animal_shelter-s7": 0.0,
+     "dev-v1-garment_teams-s19": 0.0,
+     "dev-v1-garment_teams-s6": 0.0
+    },
+    "interval": [
+     0.2812698412698412,
+     0.551984126984127
+    ],
+    "flip_interval": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "versions": {
+     "model": "Qwen/Qwen3-8B-GGUF",
+     "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+     "file": "Qwen3-8B-Q4_K_M.gguf",
+     "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+     "llama.cpp": "b13721 (Vulkan)",
+     "temperature": 0
+    },
+    "sample": true,
+    "malformed_calls": 0.0,
+    "no_answer": 11,
+    "server_errors": 0,
+    "answer_token_limit": 2500
    }
   },
   "plain": {
