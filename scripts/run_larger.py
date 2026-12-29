@@ -3,9 +3,11 @@
     python scripts/run_larger.py 1     no thinking: one shot and agent, Qwen3-4B then Qwen3-8B
     python scripts/run_larger.py 2     Qwen3-4B, one shot with thinking
     python scripts/run_larger.py 3     Qwen3-8B, one shot with thinking
+    python scripts/run_larger.py 4     both models, one shot with all evidence and thinking (diagnosis only)
 
 Start the same command again after a stop: finished cases are kept. Exit code 3 means it
-paused for the battery, 4 means a model reached 0.80 on a slice, so the work stops.
+paused for the battery, 4 means a model reached 0.80 on a slice, so the work stops. Run 4 only
+reports such a score.
 """
 
 import json
@@ -16,7 +18,8 @@ from pathlib import Path
 STOP_SCORE = 0.80
 SETTINGS = {"1": [(m, k, plain, n) for m in ("4b", "8b") for k in ("one-shot", "agent") for plain, n in ((False, 300), (True, 100))],
             "2": [("4b", "one-shot thinking", False, 40), ("4b", "one-shot thinking", True, 100)],
-            "3": [("8b", "one-shot thinking", False, 40), ("8b", "one-shot thinking", True, 100)]}
+            "3": [("8b", "one-shot thinking", False, 40), ("8b", "one-shot thinking", True, 100)],
+            "4": [("4b", "all-evidence thinking", False, 40), ("8b", "all-evidence thinking", False, 40)]}
 
 
 def saved(model, setting, plain):
@@ -40,8 +43,9 @@ def main(number):
         if r.get("cases") != count:
             sys.exit(f"only {r.get('cases', 0)} of {count} cases finished")
         if r["score"] >= STOP_SCORE:
-            print(f"STOP: {model} {setting} scores {r['score']:.3f}")
-            sys.exit(4)
+            print(f"{model} {setting} scores {r['score']:.3f}, which is {STOP_SCORE} or more")
+            if number != "4":
+                sys.exit(4)
     print("finished")
 
 

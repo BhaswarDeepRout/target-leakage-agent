@@ -15,6 +15,12 @@ ONE_SHOT = TASK + """
 You get the goal and every column with its note, if it has one. Name the leaking columns.
 Answer with one line of JSON only, like {"leaks": ["column_a", "column_b"]} or {"leaks": []}."""
 
+ALL_EVIDENCE = TASK + """
+You get the goal and, for every column, the answers of these tools:
+{tools}
+A log is more reliable than a note. Name the leaking columns.
+Answer with one line of JSON only, like {{"leaks": ["column_a", "column_b"]}} or {{"leaks": []}}."""
+
 AGENT = TASK + """
 Investigate with the tools, then call submit exactly once with the leaking columns, or an empty list if there are none. You may ask at most {limit} questions before you submit. A log is more reliable than a note."""
 
@@ -54,9 +60,26 @@ class Server:
         return reply["choices"][0]["message"]
 
 
-def one_shot(case, server):
+EVIDENCE = ("list_columns", "column_note", "filled_when", "profile", "strength")
+
+
+def one_shot_prompt(case):
     lines = [f"- {c.name}: {c.note or 'no description'}" for c in case.columns]
-    text = server.chat([{"role": "system", "content": ONE_SHOT}, {"role": "user", "content": case.goal + "\nColumns:\n" + "\n".join(lines)}])["content"] or ""
+    return [{"role": "system", "content": ONE_SHOT}, {"role": "user", "content": case.goal + "\nColumns:\n" + "\n".join(lines)}]
+
+
+def all_evidence_prompt(case):
+    """The goal and what five tools answer for every column, word for word."""
+    ask = Investigation(case)
+    ask._ask = lambda call, answer: answer  # no question limit, as for the rivals
+    listed = dict(line.split(": ", 1) for line in ask.list_columns().splitlines())
+    about = {t["function"]["name"]: t["function"]["description"] for t in TOOLS}
+    lines = [f"- {c.name}\n  list_columns: {listed[c.name]}\n" + "\n".join(f"  {tool}: {getattr(ask, tool)(c.name)}" for tool in EVIDENCE[1:]) for c in case.columns]
+    return [{"role": "system", "content": ALL_EVIDENCE.format(tools="\n".join(f"- {t}: {about[t]}" for t in EVIDENCE))}, {"role": "user", "content": case.goal + "\nColumns:\n" + "\n".join(lines)}]
+
+
+def one_shot(case, server, prompt=one_shot_prompt):
+    text = server.chat(prompt(case))["content"] or ""
     names = {c.name for c in case.columns}
     found = re.findall(r"\{[^{}]*\}", text)
     try:

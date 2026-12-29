@@ -11,6 +11,13 @@
    "rail_crossings": 20,
    "uk_collisions": 20
   },
+  "different_goals_by_table": {
+   "animal_shelter": 1,
+   "garment_teams": 1,
+   "online_shoppers": 1,
+   "rail_crossings": 2,
+   "uk_collisions": 3
+  },
   "share_with_no_leak": 0.28,
   "share_with_an_outcome_column": 0.1,
   "columns_shown": 1133,
@@ -51,6 +58,25 @@
    "storage_incentives": 47,
    "student_dropout": 71,
    "student_performance": 53
+  },
+  "different_goals_by_table": {
+   "austin_311": 1,
+   "austin_code": 1,
+   "cincinnati_lots": 3,
+   "insurance_complaints": 1,
+   "montgomery_housing": 3,
+   "nola_calls": 3,
+   "norfolk_permits": 2,
+   "open_university": 3,
+   "school_funding": 1,
+   "seattle_events": 1,
+   "seattle_police_complaints": 2,
+   "sf_inspections": 2,
+   "sf_medical_calls": 3,
+   "sf_permits": 3,
+   "storage_incentives": 3,
+   "student_dropout": 3,
+   "student_performance": 3
   },
   "share_with_no_leak": 0.304,
   "share_with_an_outcome_column": 0.067,

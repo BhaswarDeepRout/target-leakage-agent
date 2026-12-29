@@ -20,6 +20,7 @@ def describe(cases):
     sizes, flips = [len(c.columns) for c in cases], {(c.table, f) for c in cases for f in c.flips}
     return {
         "cases": len(cases), "tables": len({c.table for c in cases}), "in_pairs": sum(bool(c.half) for c in cases), "cases_by_table": dict(Counter(c.table for c in cases)),
+        "different_goals_by_table": {t: len({c.goal for c in cases if c.table == t}) for t in dict.fromkeys(c.table for c in cases)},
         "share_with_no_leak": round(float(np.mean([not c.answer for c in cases])), 3), "share_with_an_outcome_column": round(float(np.mean([any(x.name in LOUD.get(c.table, []) for x in c.columns) for c in cases])), 3),
         "columns_shown": sum(sizes), "columns_per_case": {"smallest": min(sizes), "average": round(float(np.mean(sizes)), 1), "largest": max(sizes)},
         "leaks_per_case_when_any": round(float(np.mean([len(c.answer) for c in cases if c.answer])), 1),

@@ -4,6 +4,7 @@
     python scripts/run_llm.py agent
     python scripts/run_llm.py agent --plain
     python scripts/run_llm.py agent --model 8b --cases 5
+    python scripts/run_llm.py all-evidence --thinking --model 8b --cases 40
 
 Each finished case is saved at once to LEAKDATA/llm/runs, so a stopped run goes on
 where it left off. `--thinking` lets the model think before it answers. `--model` picks a
@@ -32,7 +33,7 @@ import numpy as np
 
 from run_rivals import load, summary
 from leakagent.cases import DATA
-from leakagent.llm import Server, agent, one_shot
+from leakagent.llm import Server, agent, all_evidence_prompt, one_shot
 from leakagent.power import Guard
 
 FOLDER = DATA.parent / "llm"
@@ -126,7 +127,7 @@ def run_cases(todo, play, launch, path, may_go_on=lambda: True, new_guard=Guard)
 
 def main():
     options = argparse.ArgumentParser()
-    options.add_argument("kind", choices=["one-shot", "agent"])
+    options.add_argument("kind", choices=["one-shot", "agent", "all-evidence"])
     options.add_argument("--cases", type=int, default=300)
     options.add_argument("--thinking", action="store_true")
     options.add_argument("--plain", action="store_true", help="the plain slice instead of the 300 original cases")
@@ -146,7 +147,7 @@ def main():
 
     def play(case):
         server, t = Server(f"http://127.0.0.1:{PORT}", o.thinking, 2500 if o.thinking else 300), time.time()
-        result = (agent if o.kind == "agent" else one_shot)(case, server)
+        result = agent(case, server) if o.kind == "agent" else one_shot(case, server, all_evidence_prompt) if o.kind == "all-evidence" else one_shot(case, server)
         return {**result, "seconds": round(time.time() - t, 1), "tokens": server.tokens}
 
     found, info = run_cases(todo, play, lambda: start(MODELS[o.model]["file"]), path, lambda: time.time() - begun <= 60 * o.minutes and free() >= KEEP_FREE)

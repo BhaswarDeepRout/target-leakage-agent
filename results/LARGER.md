@@ -2,6 +2,11 @@
 
 Written by `scripts/write_larger_table.py`. For reference only: these models do not have to be beaten. Differences are on the same cases. Intervals are 95% and resample whole tables, so with 5 tables they are rough. A case with no answer scores 0. That happens when the answer limit cuts it off (300 tokens, 2,500 with thinking), when it cannot be read, when an agent breaks the tool format three times, or when the server returns an error. Qwen3-1.7B ran in 8-bit and the larger models in 4-bit, so a gap between models mixes size and number format. The agent with thinking was not run for the larger models.
 
+## Limits
+
+- **Few different questions on the plain slice.** Its 8 different goals are spread over 5 tables. Animal shelter, garment teams and online shoppers have one goal each, so their cases are close to the same question asked many times.
+- **One shot sees less than the best rivals.** The model sees only the goal, names and notes, never logs or value patterns. Rivals 1, 2, 3 and 6 can use the answers of `list_columns`, `column_note`, `filled_when`, `profile` and `strength` for every column. So one shot against a rival compares both the method and the evidence.
+
 ## Original cases
 
 Best rival: **meaning matcher**, 0.672 (0.59 to 0.76). Flagging nothing scores 0.290.
@@ -93,3 +98,22 @@ Best rival: **rules**, 0.540 (0.35 to 0.78). Flagging nothing scores 0.280.
 | one-shot thinking | Qwen3-1.7B (8-bit) | 0.30 | 1.00 | 26% | 1% | 0% | 0.0 | 0 |
 | one-shot thinking | Qwen3-4B (4-bit) | 0.62 | 0.75 | 55% | 4% | 41% | 0.0 | 0 |
 | one-shot thinking | Qwen3-8B (4-bit) | 0.72 | 0.93 | 70% | 1% | 24% | 0.0 | 0 |
+
+### Without animal shelter and garment teams
+
+The other 60 plain cases, on 3 tables. With so few tables the intervals say little.
+
+| Setting | Model | Score | 95% interval | Difference from rules (best on all plain cases) | Difference from scan (best on these) |
+|---|---|---|---|---|---|
+| one-shot | Qwen3-1.7B (8-bit) | 0.250 | 0.15 to 0.35 | -0.126 (-0.20 to -0.03) | -0.146 (-0.20 to -0.06) |
+| one-shot | Qwen3-4B (4-bit) | 0.180 | 0.06 to 0.35 | -0.197 (-0.22 to -0.15) | -0.216 (-0.25 to -0.17) |
+| one-shot | Qwen3-8B (4-bit) | 0.366 | 0.25 to 0.50 | -0.010 (-0.03 to +0.00) | -0.030 (-0.06 to -0.00) |
+| agent | Qwen3-1.7B (8-bit) | 0.314 | 0.15 to 0.41 | -0.062 (-0.13 to +0.03) | -0.082 (-0.17 to +0.03) |
+| agent | Qwen3-4B (4-bit) | 0.308 | 0.23 to 0.35 | -0.068 (-0.15 to +0.00) | -0.088 (-0.17 to +0.00) |
+| agent | Qwen3-8B (4-bit) | 0.333 | 0.25 to 0.40 | -0.043 (-0.10 to +0.00) | -0.063 (-0.12 to +0.00) |
+| one-shot thinking | Qwen3-1.7B (8-bit) | 0.391 | 0.28 to 0.49 | +0.015 (-0.10 to +0.14) | -0.005 (-0.12 to +0.14) |
+| one-shot thinking | Qwen3-4B (4-bit) | 0.428 | 0.39 to 0.45 | +0.052 (-0.05 to +0.11) | +0.032 (-0.08 to +0.10) |
+| one-shot thinking | Qwen3-8B (4-bit) | 0.629 | 0.54 to 0.70 | +0.253 (+0.04 to +0.42) | +0.233 (+0.02 to +0.38) |
+| rival | rules | 0.376 | 0.28 to 0.50 | - | -0.020 (-0.03 to +0.00) |
+| rival | scan | 0.396 | 0.31 to 0.53 | +0.020 (+0.00 to +0.03) | - |
+| rival | flag nothing | 0.333 | 0.25 to 0.40 | -0.043 (-0.10 to +0.00) | -0.063 (-0.12 to +0.00) |
