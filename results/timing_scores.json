@@ -1,0 +1,2647 @@
+{
+ "session_hours": [
+  2.7705555555555557
+ ],
+ "cards": [
+  "Tesla T4, 580.178.04",
+  "Tesla T4, 580.178.04"
+ ],
+ "binary_sha256": "57d478c89affaecd4eafaf946927a5a13b89e78896dea09e221a6a182640f589",
+ "commit": "9835ebd03ce75497e8c6ab04397d1ef4a5c47ebe",
+ "problems": [],
+ "models": {
+  "1.7b": {
+   "6480": {
+    "both_halves": 0.44089105339105344,
+    "interval": [
+     0.3107138347763348,
+     0.5759988275613275
+    ],
+    "early_half": 0.5136183261183261,
+    "late_half": 0.895959595959596,
+    "honest_accused": 0.09023066485753053,
+    "case_score": 0.49595679684249205,
+    "case_interval": [
+     0.4296586850927593,
+     0.568032431583568
+    ],
+    "no_answer": 1,
+    "by_table": {
+     "both": {
+      "cincinnati_lots": 0.26111111111111107,
+      "montgomery_housing": 0.3095238095238095,
+      "nola_calls": 0.7166666666666667,
+      "norfolk_permits": 0.875,
+      "seattle_police_complaints": 0.625,
+      "sf_inspections": 0.4375,
+      "sf_medical_calls": 0.4305555555555556,
+      "sf_permits": 0.5444444444444444,
+      "storage_incentives": 0.39999999999999997,
+      "student_dropout": 0.16666666666666666,
+      "student_performance": 0.08333333333333333
+     },
+     "early": {
+      "cincinnati_lots": 0.29444444444444445,
+      "montgomery_housing": 0.3095238095238095,
+      "nola_calls": 0.9166666666666667,
+      "norfolk_permits": 0.875,
+      "seattle_police_complaints": 0.625,
+      "sf_inspections": 0.4375,
+      "sf_medical_calls": 0.5750000000000001,
+      "sf_permits": 0.8333333333333334,
+      "storage_incentives": 0.5333333333333333,
+      "student_dropout": 0.16666666666666666,
+      "student_performance": 0.08333333333333333
+     },
+     "late": {
+      "cincinnati_lots": 0.8722222222222222,
+      "montgomery_housing": 1.0,
+      "nola_calls": 0.8,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 1.0,
+      "sf_inspections": 1.0,
+      "sf_medical_calls": 0.8222222222222223,
+      "sf_permits": 0.7111111111111111,
+      "storage_incentives": 0.7333333333333334,
+      "student_dropout": 1.0,
+      "student_performance": 0.9166666666666667
+     }
+    },
+    "by_column": [
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_recd_date",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaning_costs",
+      "pairs": 5,
+      "both": 0.2,
+      "early": 0.2,
+      "late": 0.8
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaned_date",
+      "pairs": 5,
+      "both": 0.2,
+      "early": 0.4,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_assigned_date",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_owner_invoiced_date",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 0.6,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_contrctr_costrecd_date",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "condition",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "item",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "action",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "date_assigned",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "location_description",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "inspection_date",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "code_reference",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timearrive",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timedispatch",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 1.0,
+      "late": 0.6
+     },
+     {
+      "table": "norfolk_permits",
+      "column": "permit_issue_date",
+      "pairs": 8,
+      "both": 0.875,
+      "early": 0.875,
+      "late": 1.0
+     },
+     {
+      "table": "seattle_police_complaints",
+      "column": "investigation_begin_date",
+      "pairs": 8,
+      "both": 0.625,
+      "early": 0.625,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_date",
+      "pairs": 8,
+      "both": 0.625,
+      "early": 0.625,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_amount",
+      "pairs": 8,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "unit_type",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "response_dttm",
+      "pairs": 6,
+      "both": 0.3333333333333333,
+      "early": 1.0,
+      "late": 0.3333333333333333
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "dispatch_dttm",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 0.8
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "entry_dttm",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 0.8,
+      "late": 0.8
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "als_unit",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "on_scene_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "issued_date",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "revised_cost",
+      "pairs": 6,
+      "both": 0.3333333333333333,
+      "early": 1.0,
+      "late": 0.3333333333333333
+     },
+     {
+      "table": "sf_permits",
+      "column": "approved_date",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 1.0,
+      "late": 0.8
+     },
+     {
+      "table": "storage_incentives",
+      "column": "incentive_step",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "approval_date",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "energize_date",
+      "pairs": 5,
+      "both": 0.2,
+      "early": 0.6,
+      "late": 0.2
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (without evaluations)",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (without evaluations)",
+      "pairs": 3,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (evaluations)",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (grade)",
+      "pairs": 3,
+      "both": 0.3333333333333333,
+      "early": 0.3333333333333333,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (grade)",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (approved)",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (approved)",
+      "pairs": 3,
+      "both": 0.3333333333333333,
+      "early": 0.3333333333333333,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (evaluations)",
+      "pairs": 3,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G1",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "student_performance",
+      "column": "G2",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     }
+    ],
+    "cut_off": 1,
+    "unreadable": 0
+   },
+   "2500": {
+    "both_halves": 0.3703643578643579,
+    "interval": [
+     0.2391765873015873,
+     0.5069805194805196
+    ],
+    "early_half": 0.44940476190476186,
+    "late_half": 0.8515151515151514,
+    "honest_accused": 0.07937584803256445,
+    "case_score": 0.4533393763841625,
+    "case_interval": [
+     0.3809313291432275,
+     0.5261636628652838
+    ],
+    "no_answer": 19,
+    "by_table": {
+     "both": {
+      "cincinnati_lots": 0.12777777777777777,
+      "montgomery_housing": 0.21428571428571427,
+      "nola_calls": 0.7166666666666667,
+      "norfolk_permits": 0.75,
+      "seattle_police_complaints": 0.375,
+      "sf_inspections": 0.4375,
+      "sf_medical_calls": 0.3416666666666666,
+      "sf_permits": 0.5444444444444444,
+      "storage_incentives": 0.39999999999999997,
+      "student_dropout": 0.16666666666666666,
+      "student_performance": 0.0
+     },
+     "early": {
+      "cincinnati_lots": 0.16111111111111112,
+      "montgomery_housing": 0.21428571428571427,
+      "nola_calls": 0.9166666666666667,
+      "norfolk_permits": 0.75,
+      "seattle_police_complaints": 0.5,
+      "sf_inspections": 0.4375,
+      "sf_medical_calls": 0.4305555555555555,
+      "sf_permits": 0.8333333333333334,
+      "storage_incentives": 0.5333333333333333,
+      "student_dropout": 0.16666666666666666,
+      "student_performance": 0.0
+     },
+     "late": {
+      "cincinnati_lots": 0.7444444444444445,
+      "montgomery_housing": 1.0,
+      "nola_calls": 0.8,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.75,
+      "sf_inspections": 1.0,
+      "sf_medical_calls": 0.8222222222222223,
+      "sf_permits": 0.7111111111111111,
+      "storage_incentives": 0.6222222222222222,
+      "student_dropout": 1.0,
+      "student_performance": 0.9166666666666667
+     }
+    },
+    "by_column": [
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_recd_date",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaning_costs",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaned_date",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.2,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_assigned_date",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_owner_invoiced_date",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 0.8
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_contrctr_costrecd_date",
+      "pairs": 5,
+      "both": 0.2,
+      "early": 0.2,
+      "late": 0.8
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "condition",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "item",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "action",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "date_assigned",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "location_description",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "inspection_date",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "code_reference",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timearrive",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timedispatch",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 1.0,
+      "late": 0.6
+     },
+     {
+      "table": "norfolk_permits",
+      "column": "permit_issue_date",
+      "pairs": 8,
+      "both": 0.75,
+      "early": 0.75,
+      "late": 1.0
+     },
+     {
+      "table": "seattle_police_complaints",
+      "column": "investigation_begin_date",
+      "pairs": 8,
+      "both": 0.375,
+      "early": 0.5,
+      "late": 0.75
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_date",
+      "pairs": 8,
+      "both": 0.625,
+      "early": 0.625,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_amount",
+      "pairs": 8,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "unit_type",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "response_dttm",
+      "pairs": 6,
+      "both": 0.3333333333333333,
+      "early": 0.6666666666666666,
+      "late": 0.3333333333333333
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "dispatch_dttm",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 0.8
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "entry_dttm",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.6,
+      "late": 0.8
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "als_unit",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "on_scene_dttm",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "issued_date",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "revised_cost",
+      "pairs": 6,
+      "both": 0.3333333333333333,
+      "early": 1.0,
+      "late": 0.3333333333333333
+     },
+     {
+      "table": "sf_permits",
+      "column": "approved_date",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 1.0,
+      "late": 0.8
+     },
+     {
+      "table": "storage_incentives",
+      "column": "incentive_step",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.16666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "storage_incentives",
+      "column": "approval_date",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "storage_incentives",
+      "column": "energize_date",
+      "pairs": 5,
+      "both": 0.2,
+      "early": 0.6,
+      "late": 0.2
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (without evaluations)",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (without evaluations)",
+      "pairs": 3,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (evaluations)",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (grade)",
+      "pairs": 3,
+      "both": 0.3333333333333333,
+      "early": 0.3333333333333333,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (grade)",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (approved)",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (approved)",
+      "pairs": 3,
+      "both": 0.3333333333333333,
+      "early": 0.3333333333333333,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (evaluations)",
+      "pairs": 3,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G1",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "student_performance",
+      "column": "G2",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     }
+    ],
+    "cut_off": 19,
+    "unreadable": 0
+   },
+   "less_room_than_the_limit": 0
+  },
+  "4b": {
+   "6480": {
+    "both_halves": 0.6394300144300145,
+    "interval": [
+     0.45693858225108225,
+     0.8130082070707071
+    ],
+    "early_half": 0.7019300144300143,
+    "late_half": 0.9002525252525253,
+    "honest_accused": 0.027137042062415198,
+    "case_score": 0.7334528161232705,
+    "case_interval": [
+     0.609819769088235,
+     0.8405942092944935
+    ],
+    "no_answer": 8,
+    "by_table": {
+     "both": {
+      "cincinnati_lots": 0.5166666666666667,
+      "montgomery_housing": 0.21428571428571427,
+      "nola_calls": 1.0,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.625,
+      "sf_inspections": 0.0625,
+      "sf_medical_calls": 0.7555555555555555,
+      "sf_permits": 0.4222222222222222,
+      "storage_incentives": 0.8333333333333334,
+      "student_dropout": 0.9791666666666667,
+      "student_performance": 0.625
+     },
+     "early": {
+      "cincinnati_lots": 0.5777777777777778,
+      "montgomery_housing": 0.21428571428571427,
+      "nola_calls": 1.0,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.625,
+      "sf_inspections": 0.125,
+      "sf_medical_calls": 0.7555555555555555,
+      "sf_permits": 0.7777777777777778,
+      "storage_incentives": 0.8333333333333334,
+      "student_dropout": 0.9791666666666667,
+      "student_performance": 0.8333333333333333
+     },
+     "late": {
+      "cincinnati_lots": 0.938888888888889,
+      "montgomery_housing": 1.0,
+      "nola_calls": 1.0,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 1.0,
+      "sf_inspections": 0.75,
+      "sf_medical_calls": 1.0,
+      "sf_permits": 0.5055555555555555,
+      "storage_incentives": 1.0,
+      "student_dropout": 1.0,
+      "student_performance": 0.7083333333333333
+     }
+    },
+    "by_column": [
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_recd_date",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaning_costs",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaned_date",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 0.8,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_assigned_date",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_owner_invoiced_date",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 0.8,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_contrctr_costrecd_date",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 0.8,
+      "late": 0.8
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "condition",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "item",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "action",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "date_assigned",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "location_description",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "inspection_date",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "code_reference",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timearrive",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timedispatch",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "norfolk_permits",
+      "column": "permit_issue_date",
+      "pairs": 8,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "seattle_police_complaints",
+      "column": "investigation_begin_date",
+      "pairs": 8,
+      "both": 0.625,
+      "early": 0.625,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_date",
+      "pairs": 8,
+      "both": 0.125,
+      "early": 0.25,
+      "late": 0.75
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_amount",
+      "pairs": 8,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.75
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "unit_type",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "response_dttm",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "dispatch_dttm",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "entry_dttm",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 0.8,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "als_unit",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "on_scene_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "issued_date",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 0.75
+     },
+     {
+      "table": "sf_permits",
+      "column": "revised_cost",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.8333333333333334,
+      "late": 0.16666666666666666
+     },
+     {
+      "table": "sf_permits",
+      "column": "approved_date",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 1.0,
+      "late": 0.6
+     },
+     {
+      "table": "storage_incentives",
+      "column": "incentive_step",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "approval_date",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "energize_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (without evaluations)",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (without evaluations)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (evaluations)",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (grade)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (grade)",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (approved)",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (approved)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (evaluations)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G1",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.6666666666666666
+     },
+     {
+      "table": "student_performance",
+      "column": "G2",
+      "pairs": 4,
+      "both": 0.75,
+      "early": 1.0,
+      "late": 0.75
+     }
+    ],
+    "cut_off": 8,
+    "unreadable": 0
+   },
+   "2500": {
+    "both_halves": 0.5796897546897547,
+    "interval": [
+     0.3904401154401155,
+     0.7678242243867244
+    ],
+    "early_half": 0.6553391053391052,
+    "late_half": 0.8224747474747475,
+    "honest_accused": 0.021709633649932156,
+    "case_score": 0.6817023569864479,
+    "case_interval": [
+     0.5275403384494294,
+     0.8167010877380193
+    ],
+    "no_answer": 25,
+    "by_table": {
+     "both": {
+      "cincinnati_lots": 0.2833333333333334,
+      "montgomery_housing": 0.19047619047619047,
+      "nola_calls": 1.0,
+      "norfolk_permits": 0.875,
+      "seattle_police_complaints": 0.5,
+      "sf_inspections": 0.0625,
+      "sf_medical_calls": 0.7555555555555555,
+      "sf_permits": 0.2722222222222222,
+      "storage_incentives": 0.8333333333333334,
+      "student_dropout": 0.9791666666666667,
+      "student_performance": 0.625
+     },
+     "early": {
+      "cincinnati_lots": 0.4444444444444445,
+      "montgomery_housing": 0.21428571428571427,
+      "nola_calls": 1.0,
+      "norfolk_permits": 0.875,
+      "seattle_police_complaints": 0.5,
+      "sf_inspections": 0.0625,
+      "sf_medical_calls": 0.7555555555555555,
+      "sf_permits": 0.7111111111111112,
+      "storage_incentives": 0.8333333333333334,
+      "student_dropout": 0.9791666666666667,
+      "student_performance": 0.8333333333333333
+     },
+     "late": {
+      "cincinnati_lots": 0.65,
+      "montgomery_housing": 0.8333333333333333,
+      "nola_calls": 1.0,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 1.0,
+      "sf_inspections": 0.5,
+      "sf_medical_calls": 1.0,
+      "sf_permits": 0.35555555555555557,
+      "storage_incentives": 1.0,
+      "student_dropout": 1.0,
+      "student_performance": 0.7083333333333333
+     }
+    },
+    "by_column": [
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_recd_date",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.6666666666666666
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaning_costs",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.2,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaned_date",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.6,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_assigned_date",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_owner_invoiced_date",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.6,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_contrctr_costrecd_date",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.6,
+      "late": 0.6
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "condition",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "item",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "action",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.75
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "date_assigned",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "location_description",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.75
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "inspection_date",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.8333333333333334,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "code_reference",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "nola_calls",
+      "column": "timearrive",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timedispatch",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "norfolk_permits",
+      "column": "permit_issue_date",
+      "pairs": 8,
+      "both": 0.875,
+      "early": 0.875,
+      "late": 1.0
+     },
+     {
+      "table": "seattle_police_complaints",
+      "column": "investigation_begin_date",
+      "pairs": 8,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_date",
+      "pairs": 8,
+      "both": 0.125,
+      "early": 0.125,
+      "late": 0.5
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_amount",
+      "pairs": 8,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 0.5
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "unit_type",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.4,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "response_dttm",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "dispatch_dttm",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "entry_dttm",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 0.8,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "als_unit",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "on_scene_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "issued_date",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.5,
+      "late": 0.5
+     },
+     {
+      "table": "sf_permits",
+      "column": "revised_cost",
+      "pairs": 6,
+      "both": 0.16666666666666666,
+      "early": 0.8333333333333334,
+      "late": 0.16666666666666666
+     },
+     {
+      "table": "sf_permits",
+      "column": "approved_date",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.8,
+      "late": 0.4
+     },
+     {
+      "table": "storage_incentives",
+      "column": "incentive_step",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "approval_date",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "energize_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (without evaluations)",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (without evaluations)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (evaluations)",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (grade)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (grade)",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (approved)",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (approved)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (evaluations)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G1",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.6666666666666666
+     },
+     {
+      "table": "student_performance",
+      "column": "G2",
+      "pairs": 4,
+      "both": 0.75,
+      "early": 1.0,
+      "late": 0.75
+     }
+    ],
+    "cut_off": 25,
+    "unreadable": 0
+   },
+   "less_room_than_the_limit": 0
+  },
+  "8b": {
+   "6480": {
+    "both_halves": 0.6891323953823952,
+    "interval": [
+     0.5231935425685424,
+     0.831439393939394
+    ],
+    "early_half": 0.7601280663780663,
+    "late_half": 0.929004329004329,
+    "honest_accused": 0.022388059701492536,
+    "case_score": 0.7795107354766444,
+    "case_interval": [
+     0.6978923262659058,
+     0.8567859366012774
+    ],
+    "no_answer": 3,
+    "by_table": {
+     "both": {
+      "cincinnati_lots": 0.5277777777777778,
+      "montgomery_housing": 0.23809523809523808,
+      "nola_calls": 0.8166666666666667,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.875,
+      "sf_inspections": 0.125,
+      "sf_medical_calls": 0.7166666666666667,
+      "sf_permits": 0.75,
+      "storage_incentives": 0.8333333333333334,
+      "student_dropout": 0.8645833333333333,
+      "student_performance": 0.8333333333333333
+     },
+     "early": {
+      "cincinnati_lots": 0.8555555555555555,
+      "montgomery_housing": 0.2857142857142857,
+      "nola_calls": 1.0,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.875,
+      "sf_inspections": 0.125,
+      "sf_medical_calls": 0.7166666666666667,
+      "sf_permits": 0.9166666666666666,
+      "storage_incentives": 0.8888888888888888,
+      "student_dropout": 0.8645833333333333,
+      "student_performance": 0.8333333333333333
+     },
+     "late": {
+      "cincinnati_lots": 0.6722222222222222,
+      "montgomery_housing": 0.9523809523809523,
+      "nola_calls": 0.8166666666666667,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 1.0,
+      "sf_inspections": 1.0,
+      "sf_medical_calls": 1.0,
+      "sf_permits": 0.8333333333333334,
+      "storage_incentives": 0.9444444444444445,
+      "student_dropout": 1.0,
+      "student_performance": 1.0
+     }
+    },
+    "by_column": [
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_recd_date",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaning_costs",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.8,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaned_date",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 1.0,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_assigned_date",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_owner_invoiced_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_contrctr_costrecd_date",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 1.0,
+      "late": 0.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "condition",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "item",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "action",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "date_assigned",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 1.0,
+      "late": 0.6666666666666666
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "location_description",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "inspection_date",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "code_reference",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timearrive",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 1.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "nola_calls",
+      "column": "timedispatch",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 1.0,
+      "late": 0.8
+     },
+     {
+      "table": "norfolk_permits",
+      "column": "permit_issue_date",
+      "pairs": 8,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "seattle_police_complaints",
+      "column": "investigation_begin_date",
+      "pairs": 8,
+      "both": 0.875,
+      "early": 0.875,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_date",
+      "pairs": 8,
+      "both": 0.125,
+      "early": 0.125,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_amount",
+      "pairs": 8,
+      "both": 0.125,
+      "early": 0.125,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "unit_type",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "response_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "dispatch_dttm",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "entry_dttm",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 0.8,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "als_unit",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "on_scene_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "issued_date",
+      "pairs": 4,
+      "both": 0.75,
+      "early": 0.75,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "revised_cost",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 1.0,
+      "late": 0.5
+     },
+     {
+      "table": "sf_permits",
+      "column": "approved_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "incentive_step",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "storage_incentives",
+      "column": "approval_date",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "energize_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (without evaluations)",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (without evaluations)",
+      "pairs": 3,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (evaluations)",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (grade)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (grade)",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (approved)",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (approved)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (evaluations)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G1",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G2",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     }
+    ],
+    "cut_off": 3,
+    "unreadable": 0
+   },
+   "2500": {
+    "both_halves": 0.6653950216450215,
+    "interval": [
+     0.5048604347041847,
+     0.8063147095959596
+    ],
+    "early_half": 0.7464917027417027,
+    "late_half": 0.9075396825396825,
+    "honest_accused": 0.021709633649932156,
+    "case_score": 0.7598568098568098,
+    "case_interval": [
+     0.6766153496125087,
+     0.8385547217933581
+    ],
+    "no_answer": 8,
+    "by_table": {
+     "both": {
+      "cincinnati_lots": 0.5277777777777778,
+      "montgomery_housing": 0.23809523809523808,
+      "nola_calls": 0.8166666666666667,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.875,
+      "sf_inspections": 0.125,
+      "sf_medical_calls": 0.65,
+      "sf_permits": 0.6944444444444443,
+      "storage_incentives": 0.7777777777777778,
+      "student_dropout": 0.78125,
+      "student_performance": 0.8333333333333333
+     },
+     "early": {
+      "cincinnati_lots": 0.8555555555555555,
+      "montgomery_housing": 0.2857142857142857,
+      "nola_calls": 1.0,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 0.875,
+      "sf_inspections": 0.125,
+      "sf_medical_calls": 0.65,
+      "sf_permits": 0.9166666666666666,
+      "storage_incentives": 0.8888888888888888,
+      "student_dropout": 0.78125,
+      "student_performance": 0.8333333333333333
+     },
+     "late": {
+      "cincinnati_lots": 0.6722222222222222,
+      "montgomery_housing": 0.9523809523809523,
+      "nola_calls": 0.8166666666666667,
+      "norfolk_permits": 1.0,
+      "seattle_police_complaints": 1.0,
+      "sf_inspections": 0.875,
+      "sf_medical_calls": 1.0,
+      "sf_permits": 0.7777777777777777,
+      "storage_incentives": 0.888888888888889,
+      "student_dropout": 1.0,
+      "student_performance": 1.0
+     }
+    },
+    "by_column": [
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_recd_date",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaning_costs",
+      "pairs": 5,
+      "both": 0.4,
+      "early": 0.8,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_cleaned_date",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 1.0,
+      "late": 0.6
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_assigned_date",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_owner_invoiced_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "cincinnati_lots",
+      "column": "clean_contrctr_costrecd_date",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 1.0,
+      "late": 0.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "condition",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "item",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "action",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "date_assigned",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 1.0,
+      "late": 0.6666666666666666
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "location_description",
+      "pairs": 4,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "inspection_date",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "montgomery_housing",
+      "column": "code_reference",
+      "pairs": 6,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "nola_calls",
+      "column": "timearrive",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 1.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "nola_calls",
+      "column": "timedispatch",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 1.0,
+      "late": 0.8
+     },
+     {
+      "table": "norfolk_permits",
+      "column": "permit_issue_date",
+      "pairs": 8,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "seattle_police_complaints",
+      "column": "investigation_begin_date",
+      "pairs": 8,
+      "both": 0.875,
+      "early": 0.875,
+      "late": 1.0
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_date",
+      "pairs": 8,
+      "both": 0.125,
+      "early": 0.125,
+      "late": 0.875
+     },
+     {
+      "table": "sf_inspections",
+      "column": "invoice_amount",
+      "pairs": 8,
+      "both": 0.125,
+      "early": 0.125,
+      "late": 0.875
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "unit_type",
+      "pairs": 5,
+      "both": 0.0,
+      "early": 0.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "response_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "dispatch_dttm",
+      "pairs": 5,
+      "both": 0.8,
+      "early": 0.8,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "entry_dttm",
+      "pairs": 5,
+      "both": 0.6,
+      "early": 0.6,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "als_unit",
+      "pairs": 4,
+      "both": 0.5,
+      "early": 0.5,
+      "late": 1.0
+     },
+     {
+      "table": "sf_medical_calls",
+      "column": "on_scene_dttm",
+      "pairs": 6,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "issued_date",
+      "pairs": 4,
+      "both": 0.75,
+      "early": 0.75,
+      "late": 1.0
+     },
+     {
+      "table": "sf_permits",
+      "column": "revised_cost",
+      "pairs": 6,
+      "both": 0.3333333333333333,
+      "early": 1.0,
+      "late": 0.3333333333333333
+     },
+     {
+      "table": "sf_permits",
+      "column": "approved_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "storage_incentives",
+      "column": "incentive_step",
+      "pairs": 6,
+      "both": 0.5,
+      "early": 0.6666666666666666,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "storage_incentives",
+      "column": "approval_date",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 1.0,
+      "late": 0.8333333333333334
+     },
+     {
+      "table": "storage_incentives",
+      "column": "energize_date",
+      "pairs": 5,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (without evaluations)",
+      "pairs": 4,
+      "both": 0.25,
+      "early": 0.25,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (without evaluations)",
+      "pairs": 3,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (evaluations)",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (grade)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (grade)",
+      "pairs": 6,
+      "both": 0.8333333333333334,
+      "early": 0.8333333333333334,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 1st sem (approved)",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (approved)",
+      "pairs": 3,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     },
+     {
+      "table": "student_dropout",
+      "column": "Curricular units 2nd sem (evaluations)",
+      "pairs": 3,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G1",
+      "pairs": 6,
+      "both": 0.6666666666666666,
+      "early": 0.6666666666666666,
+      "late": 1.0
+     },
+     {
+      "table": "student_performance",
+      "column": "G2",
+      "pairs": 4,
+      "both": 1.0,
+      "early": 1.0,
+      "late": 1.0
+     }
+    ],
+    "cut_off": 8,
+    "unreadable": 0
+   },
+   "less_room_than_the_limit": 0
+  }
+ },
+ "4B minus 8B": {
+  "6480": {
+   "difference": -0.049702380952380935,
+   "interval": [
+    -0.14048836580086577,
+    0.03636589105339108
+   ],
+   "by_table": {
+    "cincinnati_lots": -0.011111111111111072,
+    "montgomery_housing": -0.023809523809523808,
+    "nola_calls": 0.18333333333333335,
+    "norfolk_permits": 0.0,
+    "seattle_police_complaints": -0.25,
+    "sf_inspections": -0.0625,
+    "sf_medical_calls": 0.03888888888888886,
+    "sf_permits": -0.3277777777777778,
+    "storage_incentives": 0.0,
+    "student_dropout": 0.11458333333333348,
+    "student_performance": -0.20833333333333326
+   }
+  },
+  "2500": {
+   "difference": -0.08570526695526694,
+   "interval": [
+    -0.20891504329004323,
+    0.03339714105339105
+   ],
+   "by_table": {
+    "cincinnati_lots": -0.2444444444444444,
+    "montgomery_housing": -0.047619047619047616,
+    "nola_calls": 0.18333333333333335,
+    "norfolk_permits": -0.125,
+    "seattle_police_complaints": -0.375,
+    "sf_inspections": -0.0625,
+    "sf_medical_calls": 0.10555555555555551,
+    "sf_permits": -0.4222222222222221,
+    "storage_incentives": 0.05555555555555558,
+    "student_dropout": 0.19791666666666674,
+    "student_performance": -0.20833333333333326
+   }
+  }
+ },
+ "minus_each_rival": {
+  "1.7b": {
+   "1 scan": {
+    "difference": 0.44089105339105344,
+    "interval": [
+     0.3107138347763348,
+     0.5759988275613275
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.26111111111111107,
+     "montgomery_housing": 0.3095238095238095,
+     "nola_calls": 0.7166666666666667,
+     "norfolk_permits": 0.875,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.4375,
+     "sf_medical_calls": 0.4305555555555556,
+     "sf_permits": 0.5444444444444444,
+     "storage_incentives": 0.39999999999999997,
+     "student_dropout": 0.16666666666666666,
+     "student_performance": 0.08333333333333333
+    }
+   },
+   "2 rules": {
+    "difference": 0.44089105339105344,
+    "interval": [
+     0.3107138347763348,
+     0.5759988275613275
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.26111111111111107,
+     "montgomery_housing": 0.3095238095238095,
+     "nola_calls": 0.7166666666666667,
+     "norfolk_permits": 0.875,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.4375,
+     "sf_medical_calls": 0.4305555555555556,
+     "sf_permits": 0.5444444444444444,
+     "storage_incentives": 0.39999999999999997,
+     "student_dropout": 0.16666666666666666,
+     "student_performance": 0.08333333333333333
+    }
+   },
+   "3 LightGBM": {
+    "difference": 0.2950036075036075,
+    "interval": [
+     0.10605248917748918,
+     0.4925550144300143
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.26111111111111107,
+     "montgomery_housing": 0.23809523809523805,
+     "nola_calls": 0.7166666666666667,
+     "norfolk_permits": 0.875,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.4375,
+     "sf_medical_calls": -0.06944444444444442,
+     "sf_permits": 0.21111111111111108,
+     "storage_incentives": -0.3000000000000001,
+     "student_dropout": 0.16666666666666666,
+     "student_performance": 0.08333333333333333
+    }
+   },
+   "6 meaning matcher": {
+    "difference": 0.3047438672438672,
+    "interval": [
+     0.09433576839826836,
+     0.5120707070707071
+    ],
+    "by_table": {
+     "cincinnati_lots": -0.18888888888888894,
+     "montgomery_housing": 0.0952380952380952,
+     "nola_calls": 0.7166666666666667,
+     "norfolk_permits": 0.875,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.4375,
+     "sf_medical_calls": 0.26388888888888895,
+     "sf_permits": 0.5444444444444444,
+     "storage_incentives": -0.26666666666666666,
+     "student_dropout": 0.16666666666666666,
+     "student_performance": 0.08333333333333333
+    }
+   }
+  },
+  "4b": {
+   "1 scan": {
+    "difference": 0.6394300144300145,
+    "interval": [
+     0.45693858225108225,
+     0.8130082070707071
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.5166666666666667,
+     "montgomery_housing": 0.21428571428571427,
+     "nola_calls": 1.0,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.0625,
+     "sf_medical_calls": 0.7555555555555555,
+     "sf_permits": 0.4222222222222222,
+     "storage_incentives": 0.8333333333333334,
+     "student_dropout": 0.9791666666666667,
+     "student_performance": 0.625
+    }
+   },
+   "2 rules": {
+    "difference": 0.6394300144300145,
+    "interval": [
+     0.45693858225108225,
+     0.8130082070707071
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.5166666666666667,
+     "montgomery_housing": 0.21428571428571427,
+     "nola_calls": 1.0,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.0625,
+     "sf_medical_calls": 0.7555555555555555,
+     "sf_permits": 0.4222222222222222,
+     "storage_incentives": 0.8333333333333334,
+     "student_dropout": 0.9791666666666667,
+     "student_performance": 0.625
+    }
+   },
+   "3 LightGBM": {
+    "difference": 0.4935425685425686,
+    "interval": [
+     0.28542568542568547,
+     0.7081926406926407
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.5166666666666667,
+     "montgomery_housing": 0.14285714285714285,
+     "nola_calls": 1.0,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.0625,
+     "sf_medical_calls": 0.25555555555555554,
+     "sf_permits": 0.0888888888888889,
+     "storage_incentives": 0.1333333333333333,
+     "student_dropout": 0.9791666666666667,
+     "student_performance": 0.625
+    }
+   },
+   "6 meaning matcher": {
+    "difference": 0.5032828282828283,
+    "interval": [
+     0.2844665404040404,
+     0.7224747474747475
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.06666666666666671,
+     "montgomery_housing": 0.0,
+     "nola_calls": 1.0,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.625,
+     "sf_inspections": 0.0625,
+     "sf_medical_calls": 0.5888888888888889,
+     "sf_permits": 0.4222222222222222,
+     "storage_incentives": 0.16666666666666674,
+     "student_dropout": 0.9791666666666667,
+     "student_performance": 0.625
+    }
+   }
+  },
+  "8b": {
+   "1 scan": {
+    "difference": 0.6891323953823952,
+    "interval": [
+     0.5231935425685424,
+     0.831439393939394
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.5277777777777778,
+     "montgomery_housing": 0.23809523809523808,
+     "nola_calls": 0.8166666666666667,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.875,
+     "sf_inspections": 0.125,
+     "sf_medical_calls": 0.7166666666666667,
+     "sf_permits": 0.75,
+     "storage_incentives": 0.8333333333333334,
+     "student_dropout": 0.8645833333333333,
+     "student_performance": 0.8333333333333333
+    }
+   },
+   "2 rules": {
+    "difference": 0.6891323953823952,
+    "interval": [
+     0.5231935425685424,
+     0.831439393939394
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.5277777777777778,
+     "montgomery_housing": 0.23809523809523808,
+     "nola_calls": 0.8166666666666667,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.875,
+     "sf_inspections": 0.125,
+     "sf_medical_calls": 0.7166666666666667,
+     "sf_permits": 0.75,
+     "storage_incentives": 0.8333333333333334,
+     "student_dropout": 0.8645833333333333,
+     "student_performance": 0.8333333333333333
+    }
+   },
+   "3 LightGBM": {
+    "difference": 0.5432449494949494,
+    "interval": [
+     0.3512578914141413,
+     0.7362373737373737
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.5277777777777778,
+     "montgomery_housing": 0.16666666666666666,
+     "nola_calls": 0.8166666666666667,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.875,
+     "sf_inspections": 0.125,
+     "sf_medical_calls": 0.21666666666666667,
+     "sf_permits": 0.4166666666666667,
+     "storage_incentives": 0.1333333333333333,
+     "student_dropout": 0.8645833333333333,
+     "student_performance": 0.8333333333333333
+    }
+   },
+   "6 meaning matcher": {
+    "difference": 0.5529852092352092,
+    "interval": [
+     0.33589466089466097,
+     0.7610802218614716
+    ],
+    "by_table": {
+     "cincinnati_lots": 0.07777777777777778,
+     "montgomery_housing": 0.023809523809523808,
+     "nola_calls": 0.8166666666666667,
+     "norfolk_permits": 1.0,
+     "seattle_police_complaints": 0.875,
+     "sf_inspections": 0.125,
+     "sf_medical_calls": 0.55,
+     "sf_permits": 0.75,
+     "storage_incentives": 0.16666666666666674,
+     "student_dropout": 0.8645833333333333,
+     "student_performance": 0.8333333333333333
+    }
+   }
+  }
+ }
+}

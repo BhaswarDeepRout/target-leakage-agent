@@ -1,0 +1,128 @@
+{
+ "wrong_pairs": {
+  "4b": 41,
+  "8b": 39
+ },
+ "pairs": [
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-montgomery_housing-p5",
+   "cause": "misread when the column is filled in",
+   "what": "Took the inspector's findings (code, condition, item, action, location) for part of the complaint."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-sf_inspections-p4",
+   "cause": "unsure, so left the leak out",
+   "what": "The columns have no notes. It said the invoice may come after the inspection, then answered that nothing leaks."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-sf_permits-p4",
+   "cause": "misread when the column is filled in",
+   "what": "Decided the cost is revised after the permit is issued. It is revised during the review, before that."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-sf_medical_calls-p4",
+   "cause": "misread when the column is filled in",
+   "what": "Said the type of unit is known when the call comes in. A unit is only chosen later, at dispatch."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-seattle_police_complaints-p16",
+   "cause": "ran out of room",
+   "what": "Went round in circles over the note \"Data does not exist prior to 2019\"."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-cincinnati_lots-p10",
+   "cause": "unsure, so left the leak out",
+   "what": "The columns have no notes. It said the cleaning and invoice dates may come later, then answered that nothing leaks."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-storage_incentives-p1",
+   "cause": "misread when the column is filled in",
+   "what": "Decided the incentive step is awarded when the application is submitted, not when it is approved."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-student_dropout-p4",
+   "cause": "skipped a column",
+   "what": "Named five of the six semester columns and never discussed the sixth, the number of evaluations."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-student_performance-p4",
+   "cause": "ran out of room",
+   "what": "Had already said that both grades are honest, then repeated the same paragraph until it was cut off."
+  },
+  {
+   "model": "4b",
+   "pair": "plain-timing-v1-montgomery_housing-p1",
+   "cause": "misread when the column is filled in",
+   "what": "Took the inspector's findings (code, condition, item, location) for part of the complaint."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-storage_incentives-p6",
+   "cause": "unsure, so left the leak out",
+   "what": "Called the incentive step a likely leak several times, then named only the approval date as the safe answer."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-sf_inspections-p9",
+   "cause": "unsure, so left the leak out",
+   "what": "The columns have no notes. It listed the invoice columns as leaks more than once, then dropped them."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-sf_medical_calls-p1",
+   "cause": "misread when the column is filled in",
+   "what": "Said the type of unit is known when the call comes in, but named the paramedic column, which is set at the same time."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-cincinnati_lots-p4",
+   "cause": "misread when the column is filled in",
+   "what": "The columns have no notes. In the late half it put the cleaning after the invoice. In the early half it also left out the assignment date."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-montgomery_housing-p28",
+   "cause": "misread when the column is filled in",
+   "what": "Took the inspector's findings (code, condition, item, action, location) for part of the complaint."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-nola_calls-p4",
+   "cause": "ran out of room",
+   "what": "Had already said that nothing leaks, which is right, then repeated the same sentences until it was cut off."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-seattle_police_complaints-p16",
+   "cause": "unsure, so left the leak out",
+   "what": "Said the start of the investigation could be a leak, then kept only the columns it was sure of."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-student_dropout-p3",
+   "cause": "skipped a column",
+   "what": "Named the other semester columns and never discussed the units without evaluations."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-student_performance-p3",
+   "cause": "ran out of room",
+   "what": "Had already said that both grades leak, which is right, then repeated itself until it was cut off."
+  },
+  {
+   "model": "8b",
+   "pair": "plain-timing-v1-sf_permits-p3",
+   "cause": "misread when the column is filled in",
+   "what": "Decided the cost is revised after the approval. It is revised during the review, before that."
+  }
+ ]
+}
