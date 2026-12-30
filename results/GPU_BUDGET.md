@@ -32,10 +32,11 @@ Kaggle counts the hours of a session, which has two T4 cards.
 | Milestone | Hours | How |
 |---|---|---|
 | 3: training test | 0.7 (used) | two sessions |
+| Untrained models, 500 thinking cases | 3.0 (used) | failed start 0.02 h, all cases 2.33 h, pilot 0.66 h. Approved apart, up to 10 h |
 | 4: worked examples | 5.4 | 2 settings, each 1,940 examples x 3 passes (1.9 h) and 400 development cases (0.9 h) |
 | 5: reinforcement learning | up to 10 | about 3,615 investigations at the usual speed, 1,960 if slow steps stay as common as in the test |
 | 6: locked tests | 2.4 or more | 548 cases for the final model and the Milestone 4 model. Qwen3-8B is not measured and comes on top. The untrained rivals can run on the laptop |
-| **Total** | **about 19 or more** | the hard cap is 20 |
+| **Total** | **about 22 or more** | the hard cap is 20. Without the 3.0 h for the untrained models: about 19 |
 
 ## Assumed, not measured
 

@@ -16,6 +16,7 @@ from run_rivals import summary
 from leakagent.llm import read_answer
 
 CARDS, CAP = 2, 10  # hours of Kaggle sessions, pilot included
+FAILED_START = 0.02  # hours: the first pilot stopped after a minute, because the build did not find the driver library
 
 
 def rows_of(folder, pattern):
@@ -50,7 +51,7 @@ def score(folder):
     first = {(r["model"], r["id"]): r for r in rows_of(folder, "pilot-card0.jsonl")}
     reports = [json.loads(p.read_text("utf-8")) for p in sorted(Path(folder).rglob("report_*.json"))]
     out = {"versions": {"llama.cpp": "b13721 (CUDA), " + reports[0]["commit"], "cards": reports[0].get("cards"), "models": MODELS, "temperature": 0, "seed": 0, "context": 8192, "at_once_per_card": 1},
-           "session_hours": {r["mode"]: r["session_seconds"] / 3600 for r in reports}, "pilot_cases_repeated_word_for_word": sum((r["thinking"], r["text"]) == (runs[k]["thinking"], runs[k]["text"]) for k, r in first.items()), "models": {}}
+           "session_hours": {"failed start": FAILED_START, **{{"pilot": "pilot", "all": "all cases"}[r["mode"]]: r["session_seconds"] / 3600 for r in reports}}, "pilot_cases_repeated_word_for_word": sum((r["thinking"], r["text"]) == (runs[k]["thinking"], runs[k]["text"]) for k, r in first.items()), "models": {}}
     for model in MODELS:
         for (setting, slice_, _), (cut, finished) in zip([s for s in SETTINGS if model in s[2]], jobs(model)):
             chosen = cut + finished
@@ -65,6 +66,8 @@ def score(folder):
                 cut_off = sum(runs[model, j.id]["tokens"]["answer"] > limit or runs[model, j.id]["finish"] == "length" for j in chosen)
                 none = sum(a is None for a, _ in answers.values())
                 part[str(limit)] = {**summary([j.case for j in chosen], answers), "cut_off": cut_off, "no_answer": none, "unreadable": none - cut_off}
+            whole_run, long = part[str(NEW)], [j.case.id for j in chosen if runs[model, j.id]["tokens"]["answer"] > OLD]
+            whole_run["long_score"] = sum(whole_run["case_scores"][i] for i in long) / len(long) if long else None
     Path("results/llm_kaggle.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8", newline="\n")
     for model, slices in out["models"].items():
         for slice_, settings in slices.items():

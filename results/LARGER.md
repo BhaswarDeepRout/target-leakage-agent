@@ -2,6 +2,8 @@
 
 Written by `scripts/write_larger_table.py`. For reference only: these models do not have to be beaten. Differences are on the same cases. Intervals are 95% and resample whole tables, so with 5 tables they are rough. A case with no answer scores 0. That happens when the answer limit cuts it off (300 tokens, 2,500 with thinking), when it cannot be read, when an agent breaks the tool format three times, or when the server returns an error. Qwen3-1.7B ran in 8-bit and the larger models in 4-bit, so a gap between models mixes size and number format. The agent with thinking was not run for the larger models.
 
+**All model scores here: 4 at once, laptop.** Run that way, the same case does not always get the same answer, and the intervals do not show it. Final model scores come only from Kaggle: see [KAGGLE.md](KAGGLE.md). The two are never mixed.
+
 ## Limits
 
 - **Few different questions on the plain slice.** Its 8 different goals are spread over 5 tables. Animal shelter, garment teams and online shoppers have one goal each, so their cases are close to the same question asked many times.

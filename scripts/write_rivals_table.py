@@ -76,7 +76,8 @@ def checks(found):
 
 stats, plain_checks, power, choices = read("plain_cases.json"), read("shortcut_checks_plain.json"), read("test_a_power.json"), read("rival_choices.json")
 out = ["# Rivals on the development cases", "", "Written by `scripts/write_rivals_table.py`. The two kinds of case are scored apart and never averaged. Intervals are 95% and resample whole tables, so with 5 tables they are rough. "
-       "The cases were read by an AI model, not by a person.", ""]
+       "The cases were read by an AI model, not by a person.", "",
+       "**Scores of the untrained model here: 4 at once, laptop.** Run that way, the same case does not always get the same answer. Final model scores come only from Kaggle: see [KAGGLE.md](KAGGLE.md).", ""]
 out += part("Original cases", "300 cases on 5 tables, with planted columns, notes about timing and logs.", read("rivals_dev.json"), read("llm_dev.json"))
 if stats:
     dev, train = stats["development"], stats["training"]

@@ -2,6 +2,8 @@
 
 Written by `scripts/write_rivals_table.py`. The two kinds of case are scored apart and never averaged. Intervals are 95% and resample whole tables, so with 5 tables they are rough. The cases were read by an AI model, not by a person.
 
+**Scores of the untrained model here: 4 at once, laptop.** Run that way, the same case does not always get the same answer. Final model scores come only from Kaggle: see [KAGGLE.md](KAGGLE.md).
+
 ## Original cases
 
 300 cases on 5 tables, with planted columns, notes about timing and logs.

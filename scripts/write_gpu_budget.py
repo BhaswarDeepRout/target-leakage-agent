@@ -35,6 +35,7 @@ dev_hours = 400 * each / 3600 / CARDS
 parts = sum(len(p) for p in json.loads(Path("configs/test_b_parts.json").read_text("utf-8")).values() if isinstance(p, list))
 exam = 11 * 36 + 11 * 10 + 2 * parts
 exam_hours = exam * each / 3600 / CARDS
+scoring = json.loads(Path("results/llm_kaggle.json").read_text("utf-8"))["session_hours"] if Path("results/llm_kaggle.json").exists() else {}
 used = (train["total_seconds"] + reload["total_seconds"]) / 3600
 m4 = SETTINGS * (learn + dev_hours)
 m6 = 2 * exam_hours
@@ -50,13 +51,14 @@ out = ["# Training test and GPU budget", "", "Written by `scripts/write_gpu_budg
        f"Scoring takes {each:.0f} s per case. The {train['score_sft']['cases']} development cases scored {train['score_sft']['score_original']:.2f} on original and {train['score_sft']['score_plain']:.2f} on plain cases after {sft['steps']} steps. That only shows that the machinery works. It is not a result.", "",
        "## Save, reload and score in a new session", "", "| Model | Cases | Every word identical | Same answer |", "|---|---|---|---|"]
 out += [row({"sft": "after worked examples", "grpo": "after reinforcement learning"}[k], v["cases"], v["cases_with_identical_words"], v["cases_with_the_same_answer"]) for k, v in check.items()]
-total = lambda rl_hours: used + m4 + rl_hours + m6
+total = lambda rl_hours: used + sum(scoring.values()) + m4 + rl_hours + m6
 out += ["", "## New GPU budget", "", "Kaggle counts the hours of a session, which has two T4 cards.", "", "| Milestone | Hours | How |", "|---|---|---|",
         row("3: training test", f"{used:.1f} (used)", "two sessions"),
+        *([row("Untrained models, 500 thinking cases", f"{sum(scoring.values()):.1f} (used)", ", ".join(f"{k} {v:.2f} h" for k, v in scoring.items()) + ". Approved apart, up to 10 h")] if scoring else []),
         row("4: worked examples", f"{m4:.1f}", f"{SETTINGS} settings, each {examples:,} examples x {EPOCHS} passes ({learn:.1f} h) and 400 development cases ({dev_hours:.1f} h)"),
         row("5: reinforcement learning", f"up to {RL_CAP}", f"about {RL_CAP * 3600 / usual * CARDS * tries:,.0f} investigations at the usual speed, {RL_CAP * 3600 / average * CARDS * tries:,.0f} if slow steps stay as common as in the test"),
         row("6: locked tests", f"{m6:.1f} or more", f"{exam} cases for the final model and the Milestone 4 model. Qwen3-8B is not measured and comes on top. The untrained rivals can run on the laptop"),
-        row("**Total**", f"**about {total(RL_CAP):.0f} or more**", f"the hard cap is {HARD_CAP}"), "",
+        row("**Total**", f"**about {total(RL_CAP):.0f} or more**", f"the hard cap is {HARD_CAP}" + (f". Without the {sum(scoring.values()):.1f} h for the untrained models: about {total(RL_CAP) - sum(scoring.values()):.0f}" if scoring else "")), "",
         "## Assumed, not measured", "", f"- Two cards do the work of {CARDS}. The test used one.", f"- {EPOCHS} passes over the worked examples and {SETTINGS} settings.",
         f"- {examples:,} worked examples: the cap allows {plain} plain ones, and they should be about 40%.", "- The time Kaggle needs to start a session and install packages is not included."]
 Path("results/GPU_BUDGET.md").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
