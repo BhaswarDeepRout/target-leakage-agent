@@ -1,0 +1,131 @@
+{
+ "cards_agree": true,
+ "word_for_word": {
+  "8b one-shot thinking/original/dev-v1-animal_shelter-p18-early": true,
+  "8b one-shot thinking/plain/plain-dev-v1-uk_collisions-s1": true,
+  "8b all-evidence thinking/original/dev-v1-animal_shelter-p18-early": true,
+  "4b one-shot thinking/original/dev-v1-uk_collisions-s11": true,
+  "4b one-shot thinking/plain/plain-dev-v1-uk_collisions-s1": true,
+  "4b all-evidence thinking/original/dev-v1-animal_shelter-p18-early": true,
+  "1.7b one-shot thinking/original/dev-v1-animal_shelter-p18-early": true,
+  "1.7b one-shot thinking/original/dev-v1-uk_collisions-s11": true,
+  "1.7b one-shot thinking/plain/plain-dev-v1-uk_collisions-s1": true
+ },
+ "tokens_per_second": {
+  "1.7b": 93.81553605820672,
+  "4b": 49.84493452791179,
+  "8b": 34.04485540035412
+ },
+ "pilot_hours": 0.6636111111111112,
+ "setup_hours_at_most": 0.608111111111111,
+ "parts": [
+  {
+   "model": "1.7b",
+   "setting": "one-shot thinking",
+   "slice": "original",
+   "cases": 40,
+   "session_hours": {
+    "low": 0.08557721417528386,
+    "middle": 0.09736156889953365,
+    "high": 0.10914592362378346
+   }
+  },
+  {
+   "model": "1.7b",
+   "setting": "one-shot thinking",
+   "slice": "plain",
+   "cases": 100,
+   "session_hours": {
+    "low": 0.18198241458840228,
+    "middle": 0.2026050353558394,
+    "high": 0.22322765612327658
+   }
+  },
+  {
+   "model": "4b",
+   "setting": "one-shot thinking",
+   "slice": "original",
+   "cases": 40,
+   "session_hours": {
+    "low": 0.15418929984253177,
+    "middle": 0.18745914659907054,
+    "high": 0.2207289933556093
+   }
+  },
+  {
+   "model": "4b",
+   "setting": "one-shot thinking",
+   "slice": "plain",
+   "cases": 100,
+   "session_hours": {
+    "low": 0.36828382878211774,
+    "middle": 0.4791833179705803,
+    "high": 0.5900828071590428
+   }
+  },
+  {
+   "model": "4b",
+   "setting": "all-evidence thinking",
+   "slice": "original",
+   "cases": 40,
+   "session_hours": {
+    "low": 0.22423430886814916,
+    "middle": 0.3074089257594961,
+    "high": 0.39058354265084305
+   }
+  },
+  {
+   "model": "8b",
+   "setting": "one-shot thinking",
+   "slice": "original",
+   "cases": 40,
+   "session_hours": {
+    "low": 0.2515472246300042,
+    "middle": 0.3083758467366528,
+    "high": 0.3652044688433015
+   }
+  },
+  {
+   "model": "8b",
+   "setting": "one-shot thinking",
+   "slice": "plain",
+   "cases": 100,
+   "session_hours": {
+    "low": 0.44037490609650387,
+    "middle": 0.49720352820315256,
+    "high": 0.5540321503098012
+   }
+  },
+  {
+   "model": "8b",
+   "setting": "all-evidence thinking",
+   "slice": "original",
+   "cases": 40,
+   "session_hours": {
+    "low": 0.29167810443352915,
+    "middle": 0.38098022488683425,
+    "high": 0.4702823453401393
+   }
+  }
+ ],
+ "total_hours_with_pilot": {
+  "low": 3.269589523638744,
+  "middle": 3.7322998166333816,
+  "high": 4.1950101096280195
+ },
+ "go_ahead": true,
+ "cards": [
+  "Tesla T4, 580.178.04",
+  "Tesla T4, 580.178.04"
+ ],
+ "cuda": [
+  "Cuda compilation tools, release 13.0, V13.0.88",
+  "Build cuda_13.0.r13.0/compiler.36424714_0"
+ ],
+ "binary_version": [
+  "version: 1.2.0-dev (build 13721, commit 9835ebd)",
+  "built with GNU 13.3.0 for Linux x86_64"
+ ],
+ "binary_sha256": "57d478c89affaecd4eafaf946927a5a13b89e78896dea09e221a6a182640f589",
+ "problems": []
+}
