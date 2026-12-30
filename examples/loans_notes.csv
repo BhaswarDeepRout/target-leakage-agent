@@ -1,0 +1,14 @@
+column,note
+loan_id,Number of the loan
+application_date,Date the customer applied
+loan_amount,Amount of the loan
+term_months,Length of the loan in months
+yearly_income,Yearly income stated in the application
+years_in_job,Years in the current job
+credit_score,Score from the credit bureau
+purpose,What the loan is for
+approval_date,Date the loan was approved
+interest_rate,Yearly interest rate in the contract
+payout_date,Date the money was paid to the customer
+payments_missed,Number of monthly payments missed
+recovery_fee,Fee charged by the collection agency

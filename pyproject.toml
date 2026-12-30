@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leakagent"
+version = "0.1.0"
+description = "Check a table for target leakage with a small local language model"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]

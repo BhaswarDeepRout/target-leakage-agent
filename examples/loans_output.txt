@@ -1,0 +1,31 @@
+$ python -m leakagent audit examples/loans.csv --target defaulted --moment "the day the loan is approved" --notes examples/loans_notes.csv
+(30 December 2026. The table is made up. This is a demonstration, not a result.)
+
+Asking the model about 13 columns. This usually takes a few minutes.
+
+Table: loans. Predict whether the column defaulted is yes. Time of prediction: the day the loan is
+approved.
+13 columns checked by name and note, 0 of them without a note.
+
+Suspect columns: 3
+
+  payout_date
+    Model's reason: payout_date: The date the money was paid. This is after approval, so yes, leak.
+
+  payments_missed
+    Model's reason: payments_missed: The number of payments missed. Since the loan is approved, the
+    payments are made over time. So this is not known at the time of prediction.
+
+  recovery_fee
+    Model's reason: recovery_fee: Only applicable if the loan defaults, which is the target. So this
+    is a leak because it's determined after the prediction.
+
+The reasons are sentences picked from the model's own thinking. They may be wrong, and so may the
+choice of columns.
+
+A clean report does not prove that the table is clean. On our timing set this model missed real
+leaks more often than it accused honest columns, so check every column that is filled in late
+yourself. The model sees only names and notes, never the values.
+
+Untrained Qwen3-8B (4-bit), on this laptop only. Loading took 14 s and the answer 210 s (286 tokens
+read, 1,345 written).
