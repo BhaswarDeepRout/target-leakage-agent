@@ -69,6 +69,15 @@ def fetch(model):
     say(name, "has the pinned checksum")
 
 
+def driver_library():
+    """The NVIDIA driver library. Kaggle keeps it where CMake does not look."""
+    places = ["/usr/local/nvidia/lib64", "/usr/lib64-nvidia", "/usr/lib/x86_64-linux-gnu", "/usr/local/cuda/lib64/stubs", "/usr/local/cuda/targets/x86_64-linux/lib/stubs"]
+    found = [str(f) for place in places for f in sorted(Path(place).glob("libcuda.so*"))]
+    listed = [line.split("=> ")[1] for line in subprocess.run(["ldconfig", "-p"], capture_output=True, text=True).stdout.splitlines() if "libcuda.so" in line]
+    say("driver library:", found + listed)
+    return (found + listed)[0]
+
+
 def binary():
     """The server: from an earlier session if there is one, else built now."""
     if REHEARSAL:
@@ -81,7 +90,7 @@ def binary():
         source, build = TMP / "llama.cpp", TMP / "build"
         run(["git", "clone", "-q", "--depth", "1", "--branch", f"b{BUILD}", "https://github.com/ggml-org/llama.cpp", str(source)], "build.log")
         assert subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"], text=True).strip() == COMMIT
-        run(["cmake", "-S", str(source), "-B", str(build), "-DCMAKE_BUILD_TYPE=Release", "-DGGML_CUDA=ON", "-DCMAKE_CUDA_ARCHITECTURES=75", "-DGGML_NATIVE=OFF", "-DBUILD_SHARED_LIBS=OFF",
+        run(["cmake", "-S", str(source), "-B", str(build), "-DCMAKE_BUILD_TYPE=Release", "-DGGML_CUDA=ON", f"-DCUDA_cuda_driver_LIBRARY={driver_library()}", "-DCMAKE_CUDA_ARCHITECTURES=75", "-DGGML_NATIVE=OFF", "-DBUILD_SHARED_LIBS=OFF",
              "-DLLAMA_BUILD_TESTS=OFF", "-DLLAMA_BUILD_EXAMPLES=OFF", "-DLLAMA_BUILD_APP=OFF", "-DLLAMA_USE_PREBUILT_UI=OFF", "-DLLAMA_OPENSSL=OFF", f"-DLLAMA_BUILD_NUMBER={BUILD}"], "build.log")
         run(["cmake", "--build", str(build), "--target", "llama-server", "-j", str(os.cpu_count())], "build.log")
         shutil.copy(build / "bin" / "llama-server", target)
