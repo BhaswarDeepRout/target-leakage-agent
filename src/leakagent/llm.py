@@ -78,16 +78,19 @@ def all_evidence_prompt(case):
     return [{"role": "system", "content": ALL_EVIDENCE.format(tools="\n".join(f"- {t}: {about[t]}" for t in EVIDENCE))}, {"role": "user", "content": case.goal + "\nColumns:\n" + "\n".join(lines)}]
 
 
-def one_shot(case, server, prompt=one_shot_prompt):
-    text = server.chat(prompt(case))["content"] or ""
+def read_answer(case, text):
+    """The submitted columns, or None if the text holds no readable answer."""
     names = {c.name for c in case.columns}
     found = re.findall(r"\{[^{}]*\}", text)
     try:
-        leaks = json.loads(found[-1])["leaks"]
-        submitted = [x for x in leaks if x in names]
+        return [x for x in json.loads(found[-1])["leaks"] if x in names]
     except (IndexError, KeyError, TypeError, ValueError):
-        submitted = None
-    return {"submitted": submitted, "questions": 0, "text": text}
+        return None
+
+
+def one_shot(case, server, prompt=one_shot_prompt):
+    text = server.chat(prompt(case))["content"] or ""
+    return {"submitted": read_answer(case, text), "questions": 0, "text": text}
 
 
 def agent(case, server):
