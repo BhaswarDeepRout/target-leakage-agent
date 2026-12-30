@@ -12,7 +12,7 @@ from leakagent.score import gap
 
 read = lambda path: json.loads(Path(path).read_text("utf-8"))
 NAMES = {"8b": "Qwen3-8B (4-bit)", "4b": "Qwen3-4B (4-bit)", "1.7b": "Qwen3-1.7B (8-bit)"}
-RIVALS = {"3 LightGBM": "LightGBM", "6 meaning matcher": "meaning matcher", "2 rules": "simple rules", "1 scan": "correlation scan"}
+RIVALS = {"3 LightGBM": "LightGBM", "6 meaning matcher": "meaning matcher", "2 rules": "simple rules", "1 scan": "single-column scan"}
 START, END = "<!-- results: written by scripts/write_readme.py -->", "<!-- end of results -->"
 row = lambda *cells: "| " + " | ".join(map(str, cells)) + " |"
 rule = lambda n: "|" + "---|" * n

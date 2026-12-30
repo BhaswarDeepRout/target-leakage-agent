@@ -32,7 +32,7 @@ The name and note are the same both times. Only the moment changes. This is one 
 | LightGBM | 15% | 2% to 30% |
 | meaning matcher | 14% | 2% to 28% |
 | simple rules | 0% | 0% to 0% |
-| correlation scan | 0% | 0% to 0% |
+| single-column scan | 0% | 0% to 0% |
 
 There is no clear winner between the two larger models: 4B minus 8B is -5 points (-14 to +4). The usual mistake is a missed leak. Qwen3-8B missed 24% of the flipping columns when they were leaks and accused 7% of them when they were honest.
 
