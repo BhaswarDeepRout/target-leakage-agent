@@ -1,0 +1,202 @@
+{
+ "seed": "plain-timing-v1",
+ "cases": 176,
+ "pairs": 88,
+ "tables": 11,
+ "different_flipping_columns": 41,
+ "flips_scored": 218,
+ "columns_shown_in_one_pair_only": 0,
+ "late_halves_without_a_leak": 56,
+ "same_columns_order_and_moment_as_a_training_case": 0,
+ "sha256": "084c3be3363e5e422d320a14ba9e33ef011b9b65f62565286b9a7065bf4ad9a6",
+ "sha256_built_again": "084c3be3363e5e422d320a14ba9e33ef011b9b65f62565286b9a7065bf4ad9a6",
+ "by_table": {
+  "cincinnati_lots": {
+   "pairs": 8,
+   "different_sets": 6,
+   "columns_per_case": [
+    5,
+    10
+   ],
+   "can_flip": 6,
+   "flipping_columns": {
+    "clean_recd_date": 6,
+    "clean_assigned_date": 6,
+    "clean_cleaning_costs": 5,
+    "clean_cleaned_date": 5,
+    "clean_owner_invoiced_date": 5,
+    "clean_contrctr_costrecd_date": 5
+   }
+  },
+  "montgomery_housing": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    5,
+    13
+   ],
+   "can_flip": 7,
+   "flipping_columns": {
+    "condition": 6,
+    "item": 6,
+    "date_assigned": 6,
+    "inspection_date": 6,
+    "code_reference": 6,
+    "action": 4,
+    "location_description": 4
+   }
+  },
+  "nola_calls": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    9,
+    14
+   ],
+   "can_flip": 2,
+   "flipping_columns": {
+    "timearrive": 6,
+    "timedispatch": 5
+   }
+  },
+  "norfolk_permits": {
+   "pairs": 8,
+   "different_sets": 3,
+   "columns_per_case": [
+    8,
+    9
+   ],
+   "can_flip": 1,
+   "flipping_columns": {
+    "permit_issue_date": 8
+   }
+  },
+  "seattle_police_complaints": {
+   "pairs": 8,
+   "different_sets": 4,
+   "columns_per_case": [
+    6,
+    9
+   ],
+   "can_flip": 1,
+   "flipping_columns": {
+    "investigation_begin_date": 8
+   }
+  },
+  "sf_inspections": {
+   "pairs": 8,
+   "different_sets": 4,
+   "columns_per_case": [
+    6,
+    10
+   ],
+   "can_flip": 2,
+   "flipping_columns": {
+    "invoice_date": 8,
+    "invoice_amount": 8
+   }
+  },
+  "sf_medical_calls": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    9,
+    12
+   ],
+   "can_flip": 6,
+   "flipping_columns": {
+    "response_dttm": 6,
+    "on_scene_dttm": 6,
+    "unit_type": 5,
+    "dispatch_dttm": 5,
+    "entry_dttm": 5,
+    "als_unit": 4
+   }
+  },
+  "sf_permits": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    10,
+    17
+   ],
+   "can_flip": 3,
+   "flipping_columns": {
+    "revised_cost": 6,
+    "approved_date": 5,
+    "issued_date": 4
+   }
+  },
+  "storage_incentives": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    9,
+    14
+   ],
+   "can_flip": 3,
+   "flipping_columns": {
+    "incentive_step": 6,
+    "approval_date": 6,
+    "energize_date": 5
+   }
+  },
+  "student_dropout": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    9,
+    19
+   ],
+   "can_flip": 8,
+   "flipping_columns": {
+    "Curricular units 1st sem (evaluations)": 6,
+    "Curricular units 1st sem (grade)": 6,
+    "Curricular units 1st sem (without evaluations)": 4,
+    "Curricular units 1st sem (approved)": 4,
+    "Curricular units 2nd sem (without evaluations)": 3,
+    "Curricular units 2nd sem (grade)": 3,
+    "Curricular units 2nd sem (approved)": 3,
+    "Curricular units 2nd sem (evaluations)": 3
+   }
+  },
+  "student_performance": {
+   "pairs": 8,
+   "different_sets": 8,
+   "columns_per_case": [
+    9,
+    17
+   ],
+   "can_flip": 2,
+   "flipping_columns": {
+    "G1": 6,
+    "G2": 4
+   }
+  }
+ },
+ "checks": {
+  "without the goal, flipping columns": {
+   "trained_on_plain_training_cases": 0.5,
+   "trained_inside_the_timing_set": 0.5,
+   "auc": 0.5,
+   "columns": 436,
+   "limit": [
+    0.45,
+    0.55
+   ],
+   "passed": true
+  },
+  "note style, position and name length": {
+   "trained_on_plain_training_cases": 0.4391,
+   "trained_inside_the_timing_set": 0.4615,
+   "auc": 0.4391,
+   "columns": 1844,
+   "limit": [
+    0.4,
+    0.6
+   ],
+   "passed": true
+  }
+ },
+ "go_ahead": true
+}
