@@ -43,18 +43,18 @@ TOOLS = [
 
 
 class Server:
-    def __init__(self, url="http://127.0.0.1:8091", thinking=False, limit=400):
-        self.url, self.thinking, self.limit = url, thinking, limit
+    def __init__(self, url="http://127.0.0.1:8091", thinking=False, limit=400, cache=True):
+        self.url, self.thinking, self.limit, self.cache = url, thinking, limit, cache
         self.tokens = {"prompt": 0, "answer": 0}
 
     def chat(self, messages, tools=None):
-        body = {"messages": messages, "temperature": 0, "seed": 0, "max_tokens": self.limit, "cache_prompt": True,
+        body = {"messages": messages, "temperature": 0, "seed": 0, "max_tokens": self.limit, "cache_prompt": self.cache,
                 "chat_template_kwargs": {"enable_thinking": self.thinking}}
         if tools:
             body["tools"] = tools
         request = urllib.request.Request(self.url + "/v1/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"})
         with urllib.request.urlopen(request, timeout=7200) as r:
-            reply = json.load(r)
+            self.reply = reply = json.load(r)
         self.tokens["prompt"] += reply["usage"]["prompt_tokens"]
         self.tokens["answer"] += reply["usage"]["completion_tokens"]
         return reply["choices"][0]["message"]

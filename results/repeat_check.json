@@ -1,0 +1,462 @@
+{
+ "limit": 2500,
+ "cases": [
+  {
+   "model": "1.7b",
+   "case": "one-shot thinking/original/dev-v1-animal_shelter-p18-early",
+   "submitted": {
+    "saved": [
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ],
+    "A": [
+     "returned_by_finder",
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ],
+    "B1": [
+     "returned_by_finder",
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ],
+    "B2": [
+     "returned_by_finder",
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 1706,
+    "A": 1012,
+    "B1": 766,
+    "B2": 766
+   },
+   "seconds": {
+    "A": 79.7,
+    "B1": 52.1,
+    "B2": 50.8
+   },
+   "A_same_final_text": false,
+   "A_same_answer": false,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "1.7b",
+   "case": "one-shot thinking/plain/plain-dev-v1-uk_collisions-s1",
+   "submitted": {
+    "saved": [],
+    "A": [],
+    "B1": [],
+    "B2": []
+   },
+   "answer_tokens": {
+    "saved": 1249,
+    "A": 1340,
+    "B1": 1017,
+    "B2": 1017
+   },
+   "seconds": {
+    "A": 114.8,
+    "B1": 71.9,
+    "B2": 66.9
+   },
+   "A_same_final_text": true,
+   "A_same_answer": true,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "1.7b",
+   "case": "one-shot thinking/original/dev-v1-uk_collisions-s11",
+   "submitted": {
+    "saved": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost",
+     "road_closed",
+     "injuries_winter",
+     "debris_length_m"
+    ],
+    "A": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost"
+    ],
+    "B1": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost",
+     "road_surface",
+     "road_closed"
+    ],
+    "B2": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost",
+     "road_surface",
+     "road_closed"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 1923,
+    "A": 1179,
+    "B1": 1212,
+    "B2": 1212
+   },
+   "seconds": {
+    "A": 103.4,
+    "B1": 91.5,
+    "B2": 80.4
+   },
+   "A_same_final_text": false,
+   "A_same_answer": false,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "4b",
+   "case": "one-shot thinking/original/dev-v1-uk_collisions-s11",
+   "submitted": {
+    "saved": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost",
+     "injuries_winter",
+     "debris_length_m"
+    ],
+    "A": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost"
+    ],
+    "B1": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost"
+    ],
+    "B2": [
+     "airbags_fired",
+     "form_pages",
+     "recovery_cost"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 593,
+    "A": 1237,
+    "B1": 268,
+    "B2": 268
+   },
+   "seconds": {
+    "A": 198.7,
+    "B1": 34.6,
+    "B2": 29.6
+   },
+   "A_same_final_text": false,
+   "A_same_answer": false,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "4b",
+   "case": "one-shot thinking/plain/plain-dev-v1-uk_collisions-s1",
+   "submitted": {
+    "saved": [
+     "did_police_officer_attend_scene_of_accident"
+    ],
+    "A": [
+     "did_police_officer_attend_scene_of_accident",
+     "pedestrian_crossing_human_control_historic",
+     "pedestrian_crossing_physical_facilities_historic"
+    ],
+    "B1": [],
+    "B2": []
+   },
+   "answer_tokens": {
+    "saved": 883,
+    "A": 1594,
+    "B1": 1419,
+    "B2": 1419
+   },
+   "seconds": {
+    "A": 240.4,
+    "B1": 163.3,
+    "B2": 155.2
+   },
+   "A_same_final_text": false,
+   "A_same_answer": false,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "4b",
+   "case": "all-evidence thinking/original/dev-v1-animal_shelter-p18-early",
+   "submitted": {
+    "saved": [
+     "weight_change_lb"
+    ],
+    "A": [
+     "weight_change_lb"
+    ],
+    "B1": [
+     "weight_change_lb"
+    ],
+    "B2": [
+     "weight_change_lb"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 1053,
+    "A": 1258,
+    "B1": 976,
+    "B2": 976
+   },
+   "seconds": {
+    "A": 202.2,
+    "B1": 128.2,
+    "B2": 121.8
+   },
+   "A_same_final_text": true,
+   "A_same_answer": true,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "8b",
+   "case": "one-shot thinking/original/dev-v1-animal_shelter-p18-early",
+   "submitted": {
+    "saved": [
+     "adopted_before",
+     "returned_by_finder",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ],
+    "A": [
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ],
+    "B1": [
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ],
+    "B2": [
+     "adopted_before",
+     "weight_change_lb",
+     "weight_lb",
+     "brought_by",
+     "collar_present"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 993,
+    "A": 1256,
+    "B1": 1122,
+    "B2": 1122
+   },
+   "seconds": {
+    "A": 296.8,
+    "B1": 212.3,
+    "B2": 205.9
+   },
+   "A_same_final_text": false,
+   "A_same_answer": false,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "8b",
+   "case": "one-shot thinking/plain/plain-dev-v1-uk_collisions-s1",
+   "submitted": {
+    "saved": [
+     "police_force"
+    ],
+    "A": [
+     "police_force",
+     "did_police_officer_attend_scene_of_accident"
+    ],
+    "B1": [
+     "police_force"
+    ],
+    "B2": [
+     "police_force"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 1219,
+    "A": 1027,
+    "B1": 1219,
+    "B2": 1219
+   },
+   "seconds": {
+    "A": 254.8,
+    "B1": 225.6,
+    "B2": 219.6
+   },
+   "A_same_final_text": false,
+   "A_same_answer": false,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  },
+  {
+   "model": "8b",
+   "case": "all-evidence thinking/original/dev-v1-animal_shelter-p18-early",
+   "submitted": {
+    "saved": [
+     "weight_change_lb"
+    ],
+    "A": [
+     "weight_change_lb"
+    ],
+    "B1": [
+     "weight_change_lb"
+    ],
+    "B2": [
+     "weight_change_lb"
+    ]
+   },
+   "answer_tokens": {
+    "saved": 641,
+    "A": 1028,
+    "B1": 762,
+    "B2": 762
+   },
+   "seconds": {
+    "A": 256.1,
+    "B1": 148.8,
+    "B2": 159.3
+   },
+   "A_same_final_text": true,
+   "A_same_answer": true,
+   "B_same_full_text": true,
+   "B_same_answer": true
+  }
+ ],
+ "B_repeats_exactly": true,
+ "rule_picks": "one at a time",
+ "estimate_for_the_higher_limit": [
+  {
+   "model": "1.7b",
+   "setting": "one-shot thinking",
+   "slice": "original",
+   "cases": 40,
+   "cut_off_before": 4,
+   "tokens_per_second": 14.48,
+   "hours": {
+    "low": 1.11,
+    "middle": 1.26,
+    "high": 1.41
+   }
+  },
+  {
+   "model": "1.7b",
+   "setting": "one-shot thinking",
+   "slice": "plain",
+   "cases": 100,
+   "cut_off_before": 7,
+   "tokens_per_second": 14.48,
+   "hours": {
+    "low": 2.36,
+    "middle": 2.62,
+    "high": 2.89
+   }
+  },
+  {
+   "model": "4b",
+   "setting": "one-shot thinking",
+   "slice": "original",
+   "cases": 40,
+   "cut_off_before": 6,
+   "tokens_per_second": 8.42,
+   "hours": {
+    "low": 1.83,
+    "middle": 2.22,
+    "high": 2.61
+   }
+  },
+  {
+   "model": "4b",
+   "setting": "one-shot thinking",
+   "slice": "plain",
+   "cases": 100,
+   "cut_off_before": 20,
+   "tokens_per_second": 8.42,
+   "hours": {
+    "low": 4.36,
+    "middle": 5.67,
+    "high": 6.99
+   }
+  },
+  {
+   "model": "4b",
+   "setting": "all-evidence thinking",
+   "slice": "original",
+   "cases": 40,
+   "cut_off_before": 15,
+   "tokens_per_second": 8.42,
+   "hours": {
+    "low": 2.66,
+    "middle": 3.64,
+    "high": 4.63
+   }
+  },
+  {
+   "model": "8b",
+   "setting": "one-shot thinking",
+   "slice": "original",
+   "cases": 40,
+   "cut_off_before": 7,
+   "tokens_per_second": 5.3,
+   "hours": {
+    "low": 3.23,
+    "middle": 3.96,
+    "high": 4.69
+   }
+  },
+  {
+   "model": "8b",
+   "setting": "one-shot thinking",
+   "slice": "plain",
+   "cases": 100,
+   "cut_off_before": 7,
+   "tokens_per_second": 5.3,
+   "hours": {
+    "low": 5.66,
+    "middle": 6.39,
+    "high": 7.12
+   }
+  },
+  {
+   "model": "8b",
+   "setting": "all-evidence thinking",
+   "slice": "original",
+   "cases": 40,
+   "cut_off_before": 11,
+   "tokens_per_second": 5.3,
+   "hours": {
+    "low": 3.75,
+    "middle": 4.9,
+    "high": 6.04
+   }
+  }
+ ]
+}

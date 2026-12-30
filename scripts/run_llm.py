@@ -54,10 +54,10 @@ def free():
     return shutil.disk_usage(FOLDER).free
 
 
-def start(model):
+def start(model, slots=SLOTS, cache=True):
     log = open(FOLDER / "server.log", "w")
     server = subprocess.Popen([str(FOLDER / "vulkan" / "llama-server.exe"), "-m", str(FOLDER / model), "-ngl", "99", "--port", str(PORT), "--host", "127.0.0.1",
-                               "-c", str(CONTEXT * SLOTS), "-np", str(SLOTS), "--jinja"], stdout=log, stderr=log)
+                               "-c", str(CONTEXT * slots), "-np", str(slots), "--jinja", *([] if cache else ["--no-cache-prompt", "--cache-ram", "0"])], stdout=log, stderr=log)
     for _ in range(120):
         try:
             if json.load(urllib.request.urlopen(f"http://127.0.0.1:{PORT}/health", timeout=2)).get("status") == "ok":
@@ -79,7 +79,7 @@ def read_runs(path):
     return {r["id"]: r for r in map(json.loads, whole.decode("utf-8").splitlines())}
 
 
-def run_cases(todo, play, launch, path, may_go_on=lambda: True, new_guard=Guard):
+def run_cases(todo, play, launch, path, may_go_on=lambda: True, new_guard=Guard, at_once=SLOTS):
     """Play the cases and save each one to disk as soon as it is finished.
 
     `play(case)` returns a result, `launch()` starts the server. Returns the finished cases
@@ -106,7 +106,7 @@ def run_cases(todo, play, launch, path, may_go_on=lambda: True, new_guard=Guard)
                 return {"id": case.id, **result} if guard.check() else None
 
             try:
-                with ThreadPoolExecutor(SLOTS) as pool, open(path, "a", encoding="utf-8", newline="\n") as f:
+                with ThreadPoolExecutor(at_once) as pool, open(path, "a", encoding="utf-8", newline="\n") as f:
                     for finished in as_completed([pool.submit(work, c) for c in left]):
                         if r := finished.result():
                             done[r["id"]] = r
