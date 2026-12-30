@@ -25,18 +25,31 @@ Scoring takes 14 s per case. The 20 development cases scored 0.28 on original an
 | after worked examples | 20 | 20 | 20 |
 | after reinforcement learning | 20 | 20 | 20 |
 
-## New GPU budget
+## Hours used so far
 
 Kaggle counts the hours of a session, which has two T4 cards.
 
-| Milestone | Hours | How |
+| What | Hours used | How |
 |---|---|---|
-| 3: training test | 0.7 (used) | two sessions |
-| Untrained models, 500 thinking cases | 3.0 (used) | failed start 0.02 h, all cases 2.33 h, pilot 0.66 h. Approved apart, up to 10 h |
+| 3: training test | 0.73 | two sessions |
+| Untrained models, 500 thinking cases | 3.02 | failed start 0.02 h, all cases 2.33 h, pilot 0.66 h. Approved apart, up to 10 h |
+| Untrained models, timing set | 2.77 | 528 answers, 3 models. Approved apart, up to 4 h |
+| **Used so far** | **6.52** |  |
+
+## Hours planned for the training route
+
+None of these hours has been used. Training is on hold.
+
+| Milestone | Hours planned | How |
+|---|---|---|
 | 4: worked examples | 5.4 | 2 settings, each 1,940 examples x 3 passes (1.9 h) and 400 development cases (0.9 h) |
 | 5: reinforcement learning | up to 10 | about 3,615 investigations at the usual speed, 1,960 if slow steps stay as common as in the test |
-| 6: locked tests | 2.4 or more | 548 cases for the final model and the Milestone 4 model. Qwen3-8B is not measured and comes on top. The untrained rivals can run on the laptop |
-| **Total** | **about 22 or more** | the hard cap is 20. Without the 3.0 h for the untrained models: about 19 |
+| 6: locked tests | 2.4 or more | 548 cases for the final model and the Milestone 4 model. Qwen3-8B on these cases is not planned in and comes on top. The untrained rivals can run on the laptop |
+| **Planned** | **about 17.8** |  |
+
+## Does the plan fit?
+
+**No. The plan no longer fits the 20-hour cap.** 6.5 hours are used and about 17.8 are planned, which makes about 24. Under the cap, 13.5 hours are left, about 4 too few. Before any training starts, the plan has to shrink or the cap has to change.
 
 ## Assumed, not measured
 

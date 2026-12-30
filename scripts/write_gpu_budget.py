@@ -51,14 +51,23 @@ out = ["# Training test and GPU budget", "", "Written by `scripts/write_gpu_budg
        f"Scoring takes {each:.0f} s per case. The {train['score_sft']['cases']} development cases scored {train['score_sft']['score_original']:.2f} on original and {train['score_sft']['score_plain']:.2f} on plain cases after {sft['steps']} steps. That only shows that the machinery works. It is not a result.", "",
        "## Save, reload and score in a new session", "", "| Model | Cases | Every word identical | Same answer |", "|---|---|---|---|"]
 out += [row({"sft": "after worked examples", "grpo": "after reinforcement learning"}[k], v["cases"], v["cases_with_identical_words"], v["cases_with_the_same_answer"]) for k, v in check.items()]
-total = lambda rl_hours: used + sum(scoring.values()) + m4 + rl_hours + m6
-out += ["", "## New GPU budget", "", "Kaggle counts the hours of a session, which has two T4 cards.", "", "| Milestone | Hours | How |", "|---|---|---|",
-        row("3: training test", f"{used:.1f} (used)", "two sessions"),
-        *([row("Untrained models, 500 thinking cases", f"{sum(scoring.values()):.1f} (used)", ", ".join(f"{k} {v:.2f} h" for k, v in scoring.items()) + ". Approved apart, up to 10 h")] if scoring else []),
+timing = json.loads(Path("results/timing_scores.json").read_text("utf-8"))["session_hours"] if Path("results/timing_scores.json").exists() else []
+spent = {"3: training test": (used, "two sessions")}
+if scoring:
+    spent["Untrained models, 500 thinking cases"] = (sum(scoring.values()), ", ".join(f"{k} {v:.2f} h" for k, v in scoring.items()) + ". Approved apart, up to 10 h")
+if timing:
+    spent["Untrained models, timing set"] = (sum(timing), "528 answers, 3 models. Approved apart, up to 4 h")
+done, planned = sum(h for h, _ in spent.values()), m4 + RL_CAP + m6
+out += ["", "## Hours used so far", "", "Kaggle counts the hours of a session, which has two T4 cards.", "", "| What | Hours used | How |", "|---|---|---|",
+        *(row(k, f"{h:.2f}", how) for k, (h, how) in spent.items()), row("**Used so far**", f"**{done:.2f}**", ""), "",
+        "## Hours planned for the training route", "", "None of these hours has been used. Training is on hold.", "", "| Milestone | Hours planned | How |", "|---|---|---|",
         row("4: worked examples", f"{m4:.1f}", f"{SETTINGS} settings, each {examples:,} examples x {EPOCHS} passes ({learn:.1f} h) and 400 development cases ({dev_hours:.1f} h)"),
         row("5: reinforcement learning", f"up to {RL_CAP}", f"about {RL_CAP * 3600 / usual * CARDS * tries:,.0f} investigations at the usual speed, {RL_CAP * 3600 / average * CARDS * tries:,.0f} if slow steps stay as common as in the test"),
-        row("6: locked tests", f"{m6:.1f} or more", f"{exam} cases for the final model and the Milestone 4 model. Qwen3-8B is not measured and comes on top. The untrained rivals can run on the laptop"),
-        row("**Total**", f"**about {total(RL_CAP):.0f} or more**", f"the hard cap is {HARD_CAP}" + (f". Without the {sum(scoring.values()):.1f} h for the untrained models: about {total(RL_CAP) - sum(scoring.values()):.0f}" if scoring else "")), "",
+        row("6: locked tests", f"{m6:.1f} or more", f"{exam} cases for the final model and the Milestone 4 model. Qwen3-8B on these cases is not planned in and comes on top. The untrained rivals can run on the laptop"),
+        row("**Planned**", f"**about {planned:.1f}**", ""), "",
+        "## Does the plan fit?", "",
+        f"**{'No. The plan no longer fits' if done + planned > HARD_CAP else 'Yes. The plan fits'} the {HARD_CAP}-hour cap.** {done:.1f} hours are used and about {planned:.1f} are planned, which makes about {done + planned:.0f}. "
+        f"Under the cap, {HARD_CAP - done:.1f} hours are left" + (f", about {done + planned - HARD_CAP:.0f} too few. Before any training starts, the plan has to shrink or the cap has to change." if done + planned > HARD_CAP else "."), "",
         "## Assumed, not measured", "", f"- Two cards do the work of {CARDS}. The test used one.", f"- {EPOCHS} passes over the worked examples and {SETTINGS} settings.",
         f"- {examples:,} worked examples: the cap allows {plain} plain ones, and they should be about 40%.", "- The time Kaggle needs to start a session and install packages is not included."]
 Path("results/GPU_BUDGET.md").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
